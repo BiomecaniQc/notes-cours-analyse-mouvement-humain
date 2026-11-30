@@ -123,7 +123,7 @@ Cette expression de $t$ remplace $t$ dans l'équation $y$:
 $
   y = v_i sin(theta) (x / (v_i cos(theta))) + (-9.81)/2 (x / (v_i cos(theta)))^2 \
   y = (sin(theta) x) / cos(theta) + (-9.81 x^2) / (2 v_i^2 cos^2(theta))\
-  y = tan(theta) x + (-9.81 x^2) / (2 v_i^2 cos^2(theta))
+  y = tan(theta) x + (-9.81) / (2 v_i^2 cos^2(theta)) x^2
 $
 
 Ce qu'il faut remarquer c'est que l'équation est de la forme $y = a x^2 + b x$.

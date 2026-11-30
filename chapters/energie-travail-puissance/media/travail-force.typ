@@ -31,7 +31,13 @@
   let a = (0, box-h / 2) // point d'application de la force (face arrière)
   let b = (travel, box-h / 2)
   for (corner, alpha) in (((0, 0), 60%), ((travel, 0), 0%)) {
-    rect(corner, add(corner, (box-w, box-h)), radius: 0.05, fill: palette.blue.fill.transparentize(alpha), stroke: 1.2pt + palette.blue.line.transparentize(alpha))
+    rect(
+      corner,
+      add(corner, (box-w, box-h)),
+      radius: 0.05,
+      fill: palette.blue.fill.transparentize(alpha),
+      stroke: 1.2pt + palette.blue.line.transparentize(alpha),
+    )
   }
 
   // Force appliquée au même point de l'objet, en A puis en B
@@ -43,12 +49,25 @@
       stroke: force.line.transparentize(alpha),
       scale: 1.2,
     ))
-    content(tail, anchor: "south-east", padding: 0.05, text(size: 13pt, fill: force.text.transparentize(alpha))[$arrow(F)$])
+    content(tail, anchor: "south-east", padding: 0.05, text(
+      size: 13pt,
+      fill: force.text.transparentize(alpha),
+    )[$arrow(F)$])
   }
 
   // Déplacement u, de A à B
-  line(a, b, stroke: 2.4pt + disp.line, mark: (end: "stealth", fill: disp.line, stroke: disp.line, scale: 1.2))
-  content(((a.at(0) + b.at(0)) / 2 + box-w / 2, a.at(1)), anchor: "south", padding: 0.12, text(size: 13pt, fill: disp.text)[$arrow(u)$])
+  line(a, b, stroke: 2.4pt + disp.line, mark: (
+    end: "stealth",
+    fill: disp.line,
+    stroke: disp.line,
+    scale: 1.2,
+  ))
+  content(
+    ((a.at(0) + b.at(0)) / 2 + box-w / 4, a.at(1)),
+    anchor: "south",
+    padding: 0.12,
+    text(size: 13pt, fill: disp.text)[$arrow(d)$],
+  )
 
   // Angle θ entre F et u, en B : prolongement pointillé de F et de u dans
   // l'objet, et l'arc entre les deux
@@ -58,11 +77,19 @@
   line(b, add(b, (r + 0.3, 0)), stroke: ext)
   let arc = range(0, 21).map(i => add(b, polar(r, f-angle * i / 20)))
   line(..arc, stroke: 1pt + ink)
-  content(add(b, polar(r + 0.25, f-angle / 2)), text(size: 12pt, fill: ink)[$theta$])
+  content(add(b, polar(r + 0.25, f-angle / 2)), text(
+    size: 12pt,
+    fill: ink,
+  )[$theta$])
 
   // Points A et B
   for (p, name) in ((a, $A$), (b, $B$)) {
     circle(p, radius: 0.08, fill: ink, stroke: 1pt + white)
-    content(p, anchor: "north-west", padding: 0.12, text(size: 13pt, weight: "bold", fill: ink, name))
+    content(p, anchor: "north-west", padding: 0.12, text(
+      size: 13pt,
+      weight: "bold",
+      fill: ink,
+      name,
+    ))
   }
 })

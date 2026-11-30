@@ -21,6 +21,7 @@
   - Valider la cohérence des couleurs (doré => résultats, gris => neutre, autres couleurs pour les informations)
   - Valider les couleurs ne posent pas de problèmes pour les daltoniens
   - Corriger le français de façon générale
+  - remplacer $arrow(x_i)$ par $arrow(x)_i$
 ]
 
 #outlines()

@@ -23,7 +23,11 @@
 
   // Trajectoire réelle (courbe) en arrière-plan
   // En bleu, comme les déplacements des autres figures du chapitre
-  hobby(..path, stroke: (paint: palette.blue.line.lighten(55%), thickness: 5pt, cap: "round"))
+  hobby(..path, stroke: (
+    paint: palette.blue.line.lighten(55%),
+    thickness: 5pt,
+    cap: "round",
+  ))
 
   // Objet déplacé : bloc bleu, estompé au départ (A), plein à l'arrivée (B);
   // dessiné sous les flèches
@@ -51,7 +55,9 @@
     let du = (q.at(0) - p.at(0), q.at(1) - p.at(1))
     let f = polar(f-len, force-angles.at(k))
     let work = f.at(0) * du.at(0) + f.at(1) * du.at(1)
-    let shade = if work > 0.05 { palette.green } else if work < -0.05 { palette.red } else { palette.neutral }
+    let shade = if work > 0.05 { palette.green } else if work < -0.05 {
+      palette.red
+    } else { palette.neutral }
     // Déplacement élémentaire, coloré selon le signe du travail
     // Second repère que la couleur (daltonisme) : pointe pleine si le travail
     // est positif, creuse s'il est négatif
@@ -60,7 +66,10 @@
     let n = calc.sqrt(du.at(0) * du.at(0) + du.at(1) * du.at(1))
     let below = (du.at(1) / n * 0.5, -du.at(0) / n * 0.5)
     let mid = ((p.at(0) + q.at(0)) / 2, (p.at(1) + q.at(1)) / 2)
-    content(add(mid, below), text(size: 12pt, fill: shade.text)[$Delta arrow(u)_#k$])
+    content(add(mid, below), text(
+      size: 12pt,
+      fill: shade.text,
+    )[$Delta arrow(d)_#k$])
     // Force au début du déplacement, avec son nom au bout
     line(p, add(p, f), stroke: 1.4pt + palette.neutral.line, mark: (
       end: "stealth",
@@ -68,7 +77,10 @@
       stroke: palette.neutral.line,
       scale: 0.8,
     ))
-    content(add(p, polar(f-len + 0.35, force-angles.at(k))), text(size: 12pt, fill: palette.neutral.text)[$arrow(F)_#k$])
+    content(add(p, polar(f-len + 0.35, force-angles.at(k))), text(
+      size: 12pt,
+      fill: palette.neutral.text,
+    )[$arrow(F)_#k$])
   }
   // Travail élémentaire (formule générale)
   content((8.85, 2.3), anchor: "west", box(
@@ -76,18 +88,29 @@
     stroke: 0.8pt + palette.neutral.line,
     inset: 4pt,
     radius: 3pt,
-    text(size: 11pt, fill: ink)[$Delta W_t = arrow(F)_t dot Delta arrow(u)_t$],
+    text(size: 11pt, fill: ink)[$Delta W_t = arrow(F)_t dot Delta arrow(d)_t$],
   ))
 
   // Points A et B
-  for (p, name, anchor) in ((path.first(), $A$, "east"), (path.last(), $B$, "west")) {
+  for (p, name, anchor) in (
+    (path.first(), $A$, "east"),
+    (path.last(), $B$, "west"),
+  ) {
     circle(p, radius: 0.07, fill: ink, stroke: 1pt + white)
-    content(p, anchor: anchor, padding: 0.35, text(size: 14pt, weight: "bold", fill: ink, name))
+    content(p, anchor: anchor, padding: 0.35, text(
+      size: 14pt,
+      weight: "bold",
+      fill: ink,
+      name,
+    ))
   }
 
   // Légende
   let legend(y, shade, body, sign) = {
-    line((8.9, y), (9.7, y), stroke: 2.6pt + shade.line, mark: head(shade, sign == $+$))
+    line((8.9, y), (9.7, y), stroke: 2.6pt + shade.line, mark: head(
+      shade,
+      sign == $+$,
+    ))
     content((9.85, y), anchor: "west", text(size: 11pt, fill: shade.text, body))
   }
   legend(1.6, palette.green, [$Delta W_t > 0$], $+$)
