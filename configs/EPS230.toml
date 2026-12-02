@@ -45,6 +45,7 @@ annexes-to-include = [
   "interesting-biomecanique-web-pages",
   "interesting-mathematiques-web-pages",
   "formules",
+  "exercices",
 ]
 
 [informations-preliminaires]

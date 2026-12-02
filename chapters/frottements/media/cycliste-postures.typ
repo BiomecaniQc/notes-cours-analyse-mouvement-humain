@@ -104,8 +104,10 @@
   )
 }
 
-/// Vélo simplifié (même géométrie que la figure de la transmission)
-#let bike(aero: none, rise: bar-rise) = {
+/// Vélo simplifié (même géométrie que la figure de la transmission). Origine :
+/// axe de la roue arrière ; le sol est à y = -wheel-r (unités du vélo × k).
+/// `ground` : dessine aussi le sol hachuré.
+#let bike(aero: none, rise: bar-rise, ground: true) = {
   import cetz.draw: *
   let ink = palette.neutral.text
   let metal = palette.neutral.line
@@ -114,10 +116,12 @@
   let p(q) = scl(q, k)
 
   // Sol
-  line(p((-4.4, -wheel-r)), p((13.9, -wheel-r)), stroke: 0.8pt + ink)
-  for i in range(int(18 / 0.6)) {
-    let x = -4.2 + i * 0.6
-    line(p((x, -wheel-r)), p((x - 0.45, -wheel-r - 0.45)), stroke: 0.4pt + ink.transparentize(40%))
+  if ground {
+    line(p((-4.4, -wheel-r)), p((13.9, -wheel-r)), stroke: 0.8pt + ink)
+    for i in range(int(18 / 0.6)) {
+      let x = -4.2 + i * 0.6
+      line(p((x, -wheel-r)), p((x - 0.45, -wheel-r - 0.45)), stroke: 0.4pt + ink.transparentize(40%))
+    }
   }
   // Roues
   for c in ((0, 0), (9.8, 0)) {

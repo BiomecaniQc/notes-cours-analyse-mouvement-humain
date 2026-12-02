@@ -88,37 +88,75 @@
 })
 #let resultant = momenta.fold((0, 0), (acc, m) => _add(acc, m.p))
 
+// Éléments de dessin partagés par la figure du chapitre et celle de
+// l'exercice (`momenta-figure`)
+#let vector(from, p, color, width: 2pt) = {
+  import cetz.draw: *
+  line(from, _add(from, p), stroke: (paint: color, thickness: width, cap: "round"), mark: (
+    end: "stealth",
+    fill: color,
+    stroke: color,
+    scale: 1,
+  ))
+}
+// Sol : juste un peu au-delà des pieds
+#let ground(o) = {
+  import cetz.draw: *
+  rect(_add(o, (-1.0, -0.2)), _add(o, (1.5, 0)), fill: palette.neutral.fill, stroke: none)
+  line(_add(o, (-1.0, 0)), _add(o, (1.5, 0)), stroke: 1pt + palette.neutral.line)
+}
+// Nom de chaque vecteur, au bout de sa flèche, du côté où elle pointe
+// `backdrop` : fond blanc sous le nom, quand il croise un autre vecteur
+#let names(o, values, backdrop: false) = {
+  import cetz.draw: *
+  for (m, body) in momenta.zip(values) {
+    let anchor = if m.p.at(0) < 0 { "east" } else { "west" }
+    let label = text(size: 10pt, fill: m.color.darken(20%), body)
+    content(_add(o, _add(m.at, m.p)), anchor: anchor, padding: 0.12, if backdrop {
+      box(fill: white.transparentize(15%), inset: 1.5pt, radius: 2pt, label)
+    } else { label })
+  }
+}
+// Centre de masse : anneau noir bien visible sur le mannequin estompé
+// `backdrop` : fond léger sous la lettre G, quand elle croise le mannequin
+#let mark-g(g, backdrop: false) = {
+  import cetz.draw: *
+  circle(g, radius: 0.15, fill: white, stroke: 2pt + black)
+  circle(g, radius: 0.05, fill: black, stroke: none)
+  let label = text(size: 13pt, weight: "bold")[$bold(G)$]
+  content(g, anchor: "east", padding: if backdrop { 0.22 } else { 0.28 }, if backdrop {
+    box(fill: white.transparentize(15%), inset: 1.5pt, radius: 2pt, label)
+  } else { label })
+}
+
+/// Figure de l'exercice : à l'instant t2, quantité de mouvement de chaque
+/// segment (en son centre de masse) et quantité de mouvement du corps entier
+/// M v_G (en G), égale à leur somme.
+#let momenta-figure = cetz.canvas(length: 1cm, {
+  import cetz.draw: *
+  let f2 = _frames.at(1)
+  let o = (0, 0)
+  ground(o)
+  mannequin(size: size, origin: f2.origin, view: view, pose: f2.pose, color: rgb("#5c6bc0").lighten(25%))
+  // Quantité de mouvement du corps d'abord : les vecteurs des segments et leurs
+  // noms passent par-dessus
+  let g = (f2.screen)(f2.points.com)
+  vector(g, resultant, palette.gold.line, width: 3pt)
+  for m in momenta {
+    vector(m.at, m.p, m.color)
+    circle(m.at, radius: 0.07, fill: m.color, stroke: 0.6pt + white)
+  }
+  names(o, ($m_t arrow(v_t)$, $m_c arrow(v_c)$, $m_j arrow(v_j)$), backdrop: true)
+  mark-g(g, backdrop: true)
+  content(_add(g, resultant), anchor: "west", padding: 0.12, text(size: 11pt, fill: palette.gold.text)[$M arrow(v)_G$])
+})
+
 #cetz.canvas(length: 1cm, {
   import cetz.draw: *
-
-  let vector(from, p, color, width: 2pt) = line(
-    from,
-    _add(from, p),
-    stroke: (
-      paint: color,
-      thickness: width,
-      cap: "round",
-    ),
-    mark: (end: "stealth", fill: color, stroke: color, scale: 1),
-  )
 
   let (f1, f2) = _frames
   // Panneaux côte à côte
   let origin-of(i) = (i * 4.5, 0)
-  // Sol : juste un peu au-delà des pieds
-  let ground(o) = {
-    rect(
-      _add(o, (-1.0, -0.2)),
-      _add(o, (1.5, 0)),
-      fill: palette.neutral.fill,
-      stroke: none,
-    )
-    line(
-      _add(o, (-1.0, 0)),
-      _add(o, (1.5, 0)),
-      stroke: 1pt + palette.neutral.line,
-    )
-  }
   let panel-label(o, body) = content(
     _add(o, (0.25, -0.4)),
     anchor: "north",
@@ -134,25 +172,6 @@
   )
   // B et C montrent le même instant que t2 : même couleur que t2 en A
   let ghost-color = rgb("#5c6bc0")
-  // Nom de chaque vecteur, au bout de sa flèche, du côté où elle pointe
-  let names(o, values) = for (m, body) in momenta.zip(values) {
-    let anchor = if m.p.at(0) < 0 { "east" } else { "west" }
-    content(_add(o, _add(m.at, m.p)), anchor: anchor, padding: 0.12, text(
-      size: 10pt,
-      fill: m.color.darken(20%),
-      body,
-    ))
-  }
-  // Centre de masse : anneau noir bien visible sur le mannequin estompé
-  let mark-g(g) = {
-    circle(g, radius: 0.15, fill: white, stroke: 2pt + black)
-    circle(g, radius: 0.05, fill: black, stroke: none)
-    content(g, anchor: "east", padding: 0.28, text(
-      size: 13pt,
-      weight: "bold",
-    )[$bold(G)$])
-  }
-
   // ---- A) Quantité de mouvement des segments ----
   // Le déplacement du centre de masse entre t1 (cercle vide) et t2 (point
   // plein) donne la direction de la vitesse, donc de m v.

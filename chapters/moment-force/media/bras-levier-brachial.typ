@@ -9,7 +9,30 @@
 
 #let resistance-arm = 3.0 // 30 cm
 
-#let subject(insertion-mm) = cetz.canvas(length: 1cm, {
+/// Personnage tenant une charge, avant-bras à l'horizontale (levier inter-moteur).
+/// Réutilisé par l'exercice sur le biceps (exercices/media/levier-biceps.typ).
+///
+/// - insertion-mm (int): distance coude - insertion du muscle (mm).
+/// - force (content): étiquette de la force musculaire.
+/// - load (content): étiquette du poids de la charge.
+/// - insertion-label (auto|content): cote de l'insertion (auto : en mm).
+/// - resistance-label (content): cote du bras de levier résistant.
+/// - pivot-label (none|content): nom du pivot (coude).
+/// - object (str): charge tenue, `"cube"` ou `"ball"`.
+/// - vertical-force (bool): place l'épaule pour que la force musculaire soit
+///   verticale (origine du muscle à l'aplomb de son insertion) ; le tronc se
+///   penche vers l'avant, l'avant-bras reste horizontal.
+/// -> content
+#let subject(
+  insertion-mm,
+  force: $arrow(F)$,
+  load: $arrow(P)$,
+  insertion-label: auto,
+  resistance-label: qty[30][cm],
+  pivot-label: none,
+  object: "cube",
+  vertical-force: false,
+) = cetz.canvas(length: 1cm, {
   import cetz.draw: *
 
   let ink = palette.neutral.text
@@ -21,20 +44,46 @@
   // Personnage en bâtons, debout, regard vers la droite
   // Proportions réelles (bras et avant-bras ≈ 30 cm) : on ne montre que le
   // haut du corps, coupé aux hanches
-  circle((-0.75, 4.75), radius: 1.0, fill: white, stroke: stick) // tête
-  line((-0.75, 3.75), (-0.75, 3.2), stroke: stick) // cou
-  line((-0.75, 3.2), (-0.9, -2.4), stroke: stick) // tronc
-  let shoulder = (-0.76, 3.0) // sur le tronc
+  // L'origine du muscle est sur l'humérus, aux 3/5 de l'épaule vers le coude
+  // (fraction 0.42 depuis le coude)
+  let origin-ratio = 0.42
+  if vertical-force {
+    // Origine à l'aplomb de l'insertion : l'épaule est en avant du coude, le
+    // tronc penché vers l'avant (de la hanche à l'épaule)
+    let humerus = 3.0
+    let sx = d / origin-ratio
+    let shoulder = (sx, calc.sqrt(humerus * humerus - sx * sx))
+    let hip = (-1.6, -2.2)
+    let (ux, uy) = (shoulder.at(0) - hip.at(0), shoulder.at(1) - hip.at(1))
+    let n = calc.sqrt(ux * ux + uy * uy)
+    let u = (ux / n, uy / n)
+    let neck = (shoulder.at(0) + 0.25 * u.at(0), shoulder.at(1) + 0.25 * u.at(1))
+    let head = (neck.at(0) + 1.5 * u.at(0), neck.at(1) + 1.5 * u.at(1))
+    circle(head, radius: 1.0, fill: white, stroke: stick) // tête
+    line(hip, neck, (neck.at(0) + 0.5 * u.at(0), neck.at(1) + 0.5 * u.at(1)), stroke: stick) // tronc et cou
+  } else {
+    circle((-0.75, 4.75), radius: 1.0, fill: white, stroke: stick) // tête
+    line((-0.75, 3.75), (-0.75, 3.2), stroke: stick) // cou
+    line((-0.75, 3.2), (-0.9, -2.4), stroke: stick) // tronc
+  }
+  let shoulder = if vertical-force {
+    let sx = d / origin-ratio
+    (sx, calc.sqrt(9 - sx * sx))
+  } else { (-0.76, 3.0) } // sur le tronc
   line(shoulder, elbow, hand, stroke: stick) // bras (humérus) et avant-bras
   // Origine du brachial : sur l'humérus, aux 3/5 de l'épaule vers le coude
-  let origin = (shoulder.at(0) * 0.42, shoulder.at(1) * 0.42)
+  let origin = (shoulder.at(0) * origin-ratio, shoulder.at(1) * origin-ratio)
 
   // Brachial : de l'humérus à l'insertion sur l'avant-bras
   line(origin, (d, 0.02), stroke: (paint: palette.red.line.lighten(55%), thickness: 6pt, cap: "round"))
 
-  // Cube tenu dans la main
-  let side = 1.0 // cube de 10 cm de côté (énoncé de l'exercice)
-  rect((hand.at(0) - side / 2, 0.05), (hand.at(0) + side / 2, 0.05 + side), fill: palette.green.fill, stroke: 1pt + palette.green.line)
+  // Charge tenue dans la main : cube de 10 cm de côté ou ballon
+  let side = 1.0
+  if object == "ball" {
+    circle((hand.at(0), 0.05 + side / 2), radius: side / 2, fill: palette.green.fill, stroke: 1pt + palette.green.line)
+  } else {
+    rect((hand.at(0) - side / 2, 0.05), (hand.at(0) + side / 2, 0.05 + side), fill: palette.green.fill, stroke: 1pt + palette.green.line)
+  }
 
   // Forces : force musculaire le long du muscle, poids du cube
   let (mx, my) = (origin.at(0) - d, origin.at(1))
@@ -46,7 +95,7 @@
     stroke: palette.red.line,
     scale: 1.2,
   ))
-  content((d + 1.5 * u.at(0), 1.5 * u.at(1)), anchor: "south-west", padding: 0.05, text(size: 13pt, fill: palette.red.text)[$arrow(F)$])
+  content((d + 1.5 * u.at(0), 1.5 * u.at(1)), anchor: "south-west", padding: 0.05, text(size: 13pt, fill: palette.red.text, force))
   let c = (hand.at(0), 0.05 + side / 2)
   line(c, (hand.at(0), -1.6), stroke: 2.6pt + palette.blue.line, mark: (
     end: "stealth",
@@ -54,10 +103,13 @@
     stroke: palette.blue.line,
     scale: 1.2,
   ))
-  content((hand.at(0), -1.6), anchor: "north", padding: 0.1, text(size: 13pt, fill: palette.blue.text)[$arrow(P)$])
+  content((hand.at(0), -1.6), anchor: "north", padding: 0.1, text(size: 13pt, fill: palette.blue.text, load))
 
   // Coude (pivot)
   circle(elbow, radius: 0.12, fill: palette.gold.line, stroke: 1pt + white)
+  if pivot-label != none {
+    content(elbow, anchor: "south-east", padding: 0.15, text(size: 13pt, weight: "bold", pivot-label))
+  }
 
   // Bras de levier
   let guide = (paint: ink.transparentize(50%), thickness: 0.6pt, dash: "dotted")
@@ -71,8 +123,9 @@
       content((x1 / 2, y), anchor: "north", padding: 0.08, text(size: 11pt, fill: shade.text, label))
     }
   }
-  dim(d, -0.4, palette.red, qty[#insertion-mm][mm], beside: true)
-  dim(resistance-arm, -0.85, palette.blue, qty[30][cm])
+  let insertion-label = if insertion-label == auto { qty[#insertion-mm][mm] } else { insertion-label }
+  dim(d, -0.4, palette.red, insertion-label, beside: true)
+  dim(resistance-arm, -0.85, palette.blue, resistance-label)
 })
 
 #grid(

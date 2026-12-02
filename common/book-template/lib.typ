@@ -9,4 +9,7 @@
 )
 #import "image-formatter.typ": scaled-include
 #import "outlines.typ": outlines
-#import "question-and-answer.typ": MultipleChoiceAnswer, multiple-choice
+#import "question-and-answer.typ": (
+  MultipleChoiceAnswer, answers, multiple-choice, set-question-section,
+  true-or-false, written-question,
+)

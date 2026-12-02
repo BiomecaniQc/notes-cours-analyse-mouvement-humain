@@ -22,6 +22,7 @@
   - Valider les couleurs ne posent pas de problèmes pour les daltoniens
   - Corriger le français de façon générale
   - remplacer $arrow(x_i)$ par $arrow(x)_i$
+  - Valider que X est rouge, Y est vert et Z est bleu
 ]
 
 #outlines()

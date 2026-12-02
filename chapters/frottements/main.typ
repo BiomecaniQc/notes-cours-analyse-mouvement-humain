@@ -88,35 +88,41 @@ Le tableau suivant illustre quelques valeurs de coefficients de frottement.
   )),
 )
 
+
 #interesting-note[
-  + #multiple-choice(
-      [
-        Un livre repose sur une table que l'on incline petit à petit.
-        Tant que le livre est immobile, quel est le frottement qui intervient?
-      ],
-      (
-        MultipleChoiceAnswer([Frottement statique], is-right: true),
-        MultipleChoiceAnswer([Frottement #coefficient-cinetique.name]),
-      ),
-    )
-  + #multiple-choice(
-      [
-        Quel est le frottement qui permet à une personne de marcher sur une surface rugueuse sans glisser?
-      ],
-      (
-        MultipleChoiceAnswer([Frottement statique], is-right: true),
-        MultipleChoiceAnswer([Frottement #coefficient-cinetique.name]),
-      ),
-    )
-  + #multiple-choice(
-      [
-        Dans quelle direction est ce frottement?
-      ],
-      (
-        MultipleChoiceAnswer([Vers l'avant], is-right: true),
-        MultipleChoiceAnswer([Vers l'arrière]),
-      ),
-    )
+  *Question*
+  #set-question-section("frottement")
+  #multiple-choice(
+    [
+      Un livre repose sur une table que l'on incline petit à petit.
+      Tant que le livre est immobile, quel est le frottement qui intervient?
+    ],
+    (
+      MultipleChoiceAnswer([Frottement statique], is-right: true),
+      MultipleChoiceAnswer([Frottement #coefficient-cinetique.name]),
+    ),
+  )
+  #multiple-choice(
+    [
+      Quel est le frottement qui permet à une personne de marcher sur une surface rugueuse sans glisser?
+    ],
+    (
+      MultipleChoiceAnswer([Frottement statique], is-right: true),
+      MultipleChoiceAnswer([Frottement #coefficient-cinetique.name]),
+    ),
+  )
+  #multiple-choice(
+    [
+      Dans quelle direction est ce frottement?
+    ],
+    (
+      MultipleChoiceAnswer([Vers l'avant], is-right: true),
+      MultipleChoiceAnswer([Vers l'arrière]),
+    ),
+  )
+
+  *Réponses*
+  #block(answers("frottement"))
 
   Pour les deux premières questions, comme il n'y a pas de glissement, on parle de frottement statique.
 
