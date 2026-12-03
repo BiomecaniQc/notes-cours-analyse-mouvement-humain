@@ -76,7 +76,7 @@
   ))
   content(polar(r, theta-a + 12deg), anchor: "west", padding: 0.2, text(
     size: 13pt,
-  )[$arrow(v) = r Delta theta$])
+  )[$arrow(v) = (r Delta theta) / (Delta t)$])
 
   // Tangente et vitesse au milieu M de l'arc
   let m = polar(r, theta-m)
