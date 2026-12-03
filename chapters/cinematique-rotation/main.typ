@@ -78,10 +78,10 @@ Nous notons les vitesses et accélérations angulaires instantanées par $omega 
 L'utilisation d'une caméra vidéo permet de faire des premiers calculs car nous disposons à la fois du temps (une caméra capture un nombre défini d'images par seconde) et de l'image ce qui permet d'estimer la position linéaire et angulaire.
 
 #interesting-note[
-
-  #video-figure(caption: [Quadruple salto arrière au trapèze])[
-    #todo[https://www.youtube.com/watch?v=RyS6Z7qoXrE]
-  ]
+  #video-figure(
+    caption: [Quadruple salto arrière au trapèze.],
+    url: "https://www.youtube.com/watch?v=RyS6Z7qoXrE",
+  )
 
   Par exemple, calculons la vitesse moyenne pour ce quadruple salto arrière.
   Il ya $18$ images espacées de #qty[0.1][s].
@@ -168,10 +168,14 @@ Il est alors important de travailler la gestion des trajectoires sur des mouveme
 Il ne faut pas oublier que plus le mouvement de rotation est rapide pour augmenter la performance, plus une erreur sur l'instant du lâcher aura des conséquences sur la trajectoire.
 Il faut alors laisser suffisamment d'espace entre les lanceurs et les placer avec un léger décalage antéropostérieur les uns par rapport aux autres.
 
-#video-figure(caption: [Lancer de marteau et de disque])[
-  #todo[https://www.youtube.com/watch?v=GJHAdSqCjuk&feature=related]
-  #todo[https://www.youtube.com/watch?v=Lh50gF5l0dw]
-]
+#video-figure(
+  caption: [Lancer de marteau.],
+  url: "https://www.youtube.com/watch?v=GJHAdSqCjuk",
+)
+#video-figure(
+  caption: [Lancer de disque.],
+  url: "https://www.youtube.com/watch?v=Lh50gF5l0dw",
+)
 
 Les records en disque sont de #qty[74.08][m] ($"masse" = #qty[2][kg]$) chez les hommes par Jürgen Schult en 1986 et #qty[76.80][m] ($"masse" = #qty[1][kg]$) chez les femmes par Gabriele Reinsch en 1988 ce qui correspond à des vitesses d'éjection supérieures à #qty[25][m / s].
 

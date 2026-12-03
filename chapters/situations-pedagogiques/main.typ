@@ -52,11 +52,9 @@ Une façon rapide d'augmenter le moment cinétique est de courir plus vite pour 
 Une autre raison est l'absence de repère visuel lors de la réception qui oblige à faire de nombreuses répétitions pour se réceptionner sur les pieds.
 
 #video-figure(
-  caption: [Exemple d'un saut de main réalisé par un débutant et par un expert],
-)[
-  #todo["https://www.youtube.com/watch?v=xQ-X83Z3fwA"]
-  #todo["https://www.youtube.com/watch?v=MSXhnkZNexk"]
-]
+  caption: [Exemple d'éducatifs pour l'enseignement du _saut de main_.],
+  url: "https://www.youtube.com/watch?v=96WU_77oRiM",
+)
 
 == Le mouvement se conserve en l'absence de forces extérieures
 
@@ -186,7 +184,7 @@ Lorsque l'on met en place du matériel, il faut s'assurer qu'il est en équilibr
 Dans l'eau ce principe d'équilibre avec un moment résultant nul est mis en en évidence lorsque le corps se met à tourner alors que le poids et la poussée d'Archimède sont de mêmes normes.
 Tant que leurs points d'application ne sont pas alignés, le corps n'est pas en équilibre car il y a des moments.
 
-Alors comment fait-on pour maintenir un "drapeau" comme les artistes de cirque?
+Alors comment fait-on pour maintenir un "drapeau humain" comme les artistes de cirque?
 En effet les points d'application du poids et des forces de contact font qu'il peut y avoir un moment résultant.
 Le poids est une force dirigée vers le bas.
 Il faut tout d'abord que la force appliquée par le poteau sur les mains soit vers le haut.
@@ -194,9 +192,10 @@ Ensuite il faut que la main du haut tire sur le mât et celle du bas pousse.
 Ces deux forces crée un moment de force qui s'oppose au moment du poids et permet de conserver l'équilibre.
 C'est pour ça que les artistes ont les bras écartés pour que les forces de contact produisent un plus grand moment de force.
 
-#video-figure(caption: [Canadian flag.])[
-  #todo[https://www.youtube.com/watch?v=JmHtLycyIvQ&feature=related]
-]
+#video-figure(
+  caption: [Record Guinness du drapeau humain.],
+  url: "https://www.youtube.com/watch?v=JmHtLycyIvQ",
+)
 
 == L'énergie dépend de la vitesse au carré, de la masse et de la hauteur
 En faisant appel à l'énergie potentielle de pesanteur et l'énergie cinétique de translation, les paramètres qui ressortent sont la masse, la hauteur et la vitesse au carré.

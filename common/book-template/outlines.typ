@@ -24,6 +24,8 @@
   }
 
   #if show-videos {
+    // L'adresse ajoutée aux légendes par `video-figure` n'a pas sa place ici
+    show <video-figure-url>: none
     outline(title: "Table des vidéos", target: figure.where(kind: "video"))
   }
 ]

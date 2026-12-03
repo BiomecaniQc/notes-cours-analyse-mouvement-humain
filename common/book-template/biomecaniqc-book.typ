@@ -1,6 +1,7 @@
 #import "@preview/citesugar:0.1.0": citesugar
 #import "@preview/fancy-units:0.1.1": fancy-units-configure, num, qty, unit
 #import "formatters.typ": authors-header, long-date-display
+#import "../palette.typ": palette
 
 #let _title = title
 #let _annexe-supplement = [Annexe]
@@ -185,6 +186,15 @@
         it
       }
     }
+
+    // Cadre doré des vidéos (voir common/video-figure.typ)
+    show figure.where(kind: "video"): it => align(center, block(
+      fill: palette.gold.fill,
+      inset: 12pt,
+      width: 75%,
+      radius: 12pt,
+      it,
+    ))
 
     show quote: it => [
       _#align(center, box(width: 80%)[#align(left, it)])_

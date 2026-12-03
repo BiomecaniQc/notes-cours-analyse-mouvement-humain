@@ -44,9 +44,10 @@ Le vecteur est une force avec sa direction, son sens et sa norme.
 Il est possible avec des outils appelés plateforme de force de mesurer la force d'action d'une personne sur le sol.
 La plateforme mesure cette force pour les trois directions de l'espace et avec des fréquences très élevées: #eg, #qty[1000][Hz] ($1000$ valeurs de force par seconde).
 
-#video-figure(caption: [Plateforme de force (anglais)])[
-  #todo[https://www.youtube.com/watch?v=-1CqNEMj_iU]
-]
+#video-figure(
+  caption: [Plateforme de force (anglais)],
+  url: "https://www.youtube.com/watch?v=-1CqNEMj_iU",
+)
 
 Comme les composantes de la force ($F_x$, $F_y$ et $F_z$) sont connues, la norme de la force ainsi que la direction peuvent être calculée en utilisant respectivement le théorème de Pythagore et l'arc-tangente.
 
@@ -284,9 +285,10 @@ La vitesse de la course d'élan en saut en longueur à l'approche de la planche 
 A cette vitesse la durée de chaque appui est très courte et rend difficile la création d'une vitesse verticale, paramètre déterminant dans la performance en saut en longueur.
 Le pré-appel a pour objectif de préparer l'appel en abaissant le centre de masse.
 
-#figure(caption: [Saut en longueur.])[
-  #todo[https://www.youtube.com/watch?v=9N7qMqx9rNs&feature=related]
-]
+#video-figure(
+  caption: [Record du monde de saut en longueur chez les hommes.],
+  url: "https://www.youtube.com/watch?v=9N7qMqx9rNs",
+)
 
 Si l'athlète ralentit légèrement durant cette phase, il arrivera sur la planche avec la jambe d'appel plus fléchie.
 Il aura ainsi plus de temps pour créer une force verticale, ainsi augmenter son impulsion et par conséquent sa performance.

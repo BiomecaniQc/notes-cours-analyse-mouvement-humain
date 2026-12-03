@@ -15,10 +15,10 @@ En effet, la chute libre ne signifie pas uniquement les activités avec de longu
 De ce fait la course est une succession de phases de contact et de chutes libres, un lancer en athlétismes ou dans un sport collectif est également une phase de chute libre pour le projectile, etc.
 Nous allons voir que, malgré le sens commun, tous les objets se comportent de la même façon en chute libre et que seuls les paramètres au décollage déterminent la cinématique... s'il n'y avait pas de frottement avec l'air.
 
-#video-figure(caption: [Exemples de chute libre])[
-  #todo[https://www.youtube.com/watch?v=_MbqxJx_ups]
-  #todo[https://www.youtube.com/watch?v=CGfPeL2K10I]
-]
+#video-figure(
+  caption: [Démonstration d'une chute et d'une chute libre (sans résistance de l'air).],
+  url: "https://www.youtube.com/watch?v=E43-CfukEgs",
+)
 
 #interesting-note[
   Par exemple, prenons tout d'abord deux pièces une de #qty[2][\$] et une de #qty[0.10][\$].
@@ -148,9 +148,10 @@ Il est assez facile d'augmenter la performance avec des élèves juste en travai
 L'angle d'éjection a également beaucoup d'importance.
 Si théoriquement l'angle optimal est 40-45 degrés, les angles utilisés en saut en longueur varient entre 18 et 24 degrés et pour le lancer de poids autour de 40 degrés.
 
-#video-figure(caption: [Lancer de poids])[
-  #todo[https://www.youtube.com/watch?v=qPZwXF1Xcpw]
-]
+#video-figure(
+  caption: [Angle optimal au lancer de poids.],
+  url: "https://www.youtube.com/shorts/f5T1OJ3IdeA",
+)
 
 En saut en hauteur et saut à la perche, les athlètes cherchent à atteindre la plus grande *hauteur*.
 Les facteurs les plus importants sont la vitesse verticale d'éjection et la hauteur initiale.
@@ -181,6 +182,7 @@ Il faut rechercher un angle autour de 40 degrés.
   caption: [Effet de la vitesse et de l'angle de lâcher sur la performance en lancer de poids (même lancer de référence). Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de quelques centimètres.],
 )
 
-#video-figure(caption: [Animation sur l'effet de l'angle])[
-  #todo[https://www.youtube.com/watch?v=N0H-rv9XFHk&feature=related]
-]
+#video-figure(
+  caption: [Animation sur l'effet de l'angle.],
+  url: "https://www.youtube.com/shorts/IhDTvF1GU_Y",
+)

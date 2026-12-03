@@ -61,7 +61,7 @@ Il ne possède pas initialement une quantité de mouvement horizontale car il do
 Il doit alors mettre ses segments en rotation et accélérer les segments distaux (membres supérieurs et tronc) lors de la phase de contact.
 
 #video-figure(caption: [Rotation mise en rotation des segments.])[
-  #todo[https://fr.youtube.com/watch?v=S_Nns4CRknY&feature=related]
+  #todo[https://www.youtube.com/watch?v=S_Nns4CRknY]
 ]
 
 Lors d'un salto avant à l'arrêt, que l'on peut comparer à celui avec élan, on remarque que les segments distaux sont mis en rotation et balayent une large amplitude pour créer #moment-cinetique.le nécessaire à réaliser une rotation.
@@ -143,10 +143,9 @@ La rotation se produit selon un axe vertical.
 Le rapprochement des bras le long de l'axe de rotation augmente la vitesse de rotation.
 
 #video-figure(
-  caption: [#moment-cinetique.Name sur un pivot parfait],
-)[
-  #todo[https://www.youtube.com/watch?v=UZlW1a63KZs&feature=related]
-]
+  caption: [Exemples de conservation #moment-cinetique.du],
+  url: "https://www.youtube.com/watch?v=UZlW1a63KZs",
+)
 
 
 === Analyse du saut en longueur

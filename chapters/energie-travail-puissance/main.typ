@@ -138,9 +138,10 @@ $
   Prenons l'exemple d'un pendule illustré par la @vid:dropping-ball ci-dessous.
   Le boulet du pendule est lâché sans vitesse dans une position donnée.
   A cet instant, le boulet possède uniquement de l'énergie potentielle de pesanteur et aucune énergie cinétique.
-  #video-figure(caption: [Exemple de conservation de l'énergie, le pendule.])[
-    #todo[https://www.youtube.com/watch?v=6XZPhUn5BN4&feature=related]
-  ]<vid:dropping-ball>
+  #video-figure(
+    caption: [Exemple de conservation de l'énergie, le pendule.],
+    url: "https://www.youtube.com/watch?v=77ZF50ve6rs",
+  )<vid:dropping-ball>
   Une fois lâché, l'énergie potentielle se transforme progressivement en l'énergie cinétique pour revenir en énergie potentielle.
   En l'absence de frottement avec l'air, le boulet effectuerait ce mouvement de pendule indéfiniment passant d'énergie potentielle en énergie cinétique.
   Ainsi, on note qu'une force de frottement produit un travail négatif qui réduit l'énergie du système jusqu'à l'arrêt de celui-ci.

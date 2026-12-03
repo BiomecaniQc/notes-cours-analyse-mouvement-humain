@@ -144,9 +144,10 @@ De ce fait les chances de glisser sont plus importantes lorsque la force antéro
 En d'autres termes, on glisse sur la glace dès lors qu'on cherche à produire trop de force vers l'avant (phase de contact avec le talon) ou l'arrière (phase de poussée) alors que l'appui n'est pas chargé, notre poids est encore sur le second pied par exemple.
 La technique consiste alors à faire de plus petits pas pour réduire l'intensité de la force antéropostérieure et de marcher les pieds à plat pour limiter les phases d'attaque du talon avec une grande enjambée et phase de poussée jusqu'au bout des orteils, où la force verticale serait trop faible pour éviter le glissement.
 
-#video-figure(caption: [Exemple de course sur la glace])[
-  #todo[https://www.youtube.com/watch?v=sFhoDQbWlk4]
-]
+#video-figure(
+  caption: [Exemple de course et de course sur la glace.],
+  url: "https://www.youtube.com/watch?v=sFhoDQbWlk4",
+)
 
 == Aérodynamique
 Dans ces sections concernant la #link("https://fr.wikipedia.org/wiki/Dynamique_des_fluides")[dynamique des fluides], nous nous intéressons spécifiquement aux forces générées par l'air et l'eau.
@@ -279,9 +280,10 @@ Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_M
   caption: [L'effet Magnus permet de modifier la trajectoire d'un ballon. Frappé avec une rotation, le ballon part presque en ligne droite (étape turbulente) puis sa trajectoire s'incurve en fin de course (étape laminaire), ce qui lui permet de contourner le mur.],
   scaled-include(path("media/effet-magnus-soccer.typ"), width: 50%),
 )
-#video-figure(caption: [L'effet Magnus en soccer.])[
-  #todo[https://www.youtube.com/watch?v=ZmbxkhhiV6A]
-]
+#video-figure(
+  caption: [Démonstration de l'effet Magnus dans divers contextes.],
+  url: "https://www.youtube.com/watch?v=2OSrvzNW9FE",
+)
 
 Ce changement de trajectoire implique une force et comme le ballon n'est en contact qu'avec l'air, c'est une force aérodynamique.
 L'explication est la suivante:

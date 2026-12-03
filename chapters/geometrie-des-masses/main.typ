@@ -264,9 +264,10 @@ La performance dépend de trois paramètres:
 + l'élévation du centre de gravité après le décollage: il faut la maximiser;
 + la différence de hauteur entre la barre et le centre de masse: il faut la minimiser sans qu'une partie du corps ne touche la barre au point de la faire tomber.
 
-#video-figure(caption: [Saut en hauteur])[
-  #todo[https://www.youtube.com/watch?v=IclEQA48IOE]
-]
+#video-figure(
+  caption: [Record du monde féminin de saut en hauteur.],
+  url: "https://www.youtube.com/watch?v=P4Gph2C2I94",
+)
 
 Il faut également que l'apex, #ie, le point le plus haut, de la trajectoire se produise au niveau de la barre (dans le plan horizontal).
 Cette succincte analyse du mouvement permet de montrer que la position du corps lors du franchissement est un facteur important de la performance pour minimiser la distance entre la barre et le centre de masse.
