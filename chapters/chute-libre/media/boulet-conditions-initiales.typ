@@ -86,7 +86,7 @@
   vector(tip, palette.gold, width: 2.8pt)
   content((px + vx, py), anchor: "north-west", padding: 0.12, text(size: 12pt, fill: palette.green.text, $v_x_i$))
   content((px, py + vy), anchor: "east", padding: 0.15, text(size: 12pt, fill: palette.red.text, $v_y_i$))
-  content(tip, anchor: "south-west", padding: 0.12, text(size: 12pt, fill: palette.gold.text, $arrow(v_i)$))
+  content(tip, anchor: "south-west", padding: 0.12, text(size: 12pt, fill: palette.gold.text, $arrow(v)_i$))
 
   // Poids
   line(p, (px, py - 1.6), stroke: (paint: palette.dark.line, thickness: 2.4pt), mark: (

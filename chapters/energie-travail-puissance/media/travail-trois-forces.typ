@@ -78,7 +78,7 @@
     (-f-len, box-h * 0.75),
     (0, box-h * 0.75),
     palette.green,
-    $arrow(F_1)$,
+    $arrow(F)_1$,
     $W_1 > 0$,
     "east",
   )
@@ -87,7 +87,7 @@
     (box-w + f-len, box-h * 0.25),
     (box-w, box-h * 0.25),
     palette.red,
-    $arrow(F_2)$,
+    $arrow(F)_2$,
     $W_2 < 0$,
     "west",
   )
@@ -96,7 +96,7 @@
     (box-w / 2, box-h + f-len / 2),
     (box-w / 2, box-h),
     palette.neutral,
-    $arrow(F_3)$,
+    $arrow(F)_3$,
     $W_3 = 0$,
     "south",
   )

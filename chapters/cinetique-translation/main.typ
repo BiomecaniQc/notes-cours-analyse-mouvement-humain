@@ -81,24 +81,24 @@ Comme les composantes de la force ($F_x$, $F_y$ et $F_z$) sont connues, la norme
   $
 ]
 
-Selon le principe fondamental de la dynamique, l'accélération subie par un corps de masse $m$ dans un référentiel galiléen est proportionnelle à la résultante des forces qu'il subit, et inversement proportionnelle à sa masse: $sum_k arrow(F_k) = m arrow(a)$.
+Selon le principe fondamental de la dynamique, l'accélération subie par un corps de masse $m$ dans un référentiel galiléen est proportionnelle à la résultante des forces qu'il subit, et inversement proportionnelle à sa masse: $sum_k arrow(F)_k = m arrow(a)$.
 Comme ce sont des égalités vectorielles, l'accélération a la même direction que la force appliquée.
 En cinématique, l'accélération est une grandeur vectorielle qui indique pour un mouvement, si sa vitesse est constante, croissante ou décroissante.
 L'accélération moyenne est la variation de vitesse ($Delta v$) divisée par le temps écoulé ($Delta t$) pour changer cette vitesse: $overline(a) = (Delta v) / (Delta t)$ (voir @sec:acceleration-lineaire).
 En appliquant ceci à l'équation associée au principe fondamental de la dynamique, nous avons:
 $
-  sum_k arrow(F_k) = m (Delta arrow(v)) / (Delta t).
+  sum_k arrow(F)_k = m (Delta arrow(v)) / (Delta t).
 $
 Pour un exemple simple d'un athlète en contact avec le sol, la somme des forces extérieure sera la force de réaction du sol sur l'athlète plus le poids de l'athlète.
 
 Une #link("https://fr.wikipedia.org/wiki/Force_%28physique%29")[force] est toujours appliquée sur une durée.
 Le produit d'une force par son temps d'application est appelé *impulsion*.
 Le terme _impulsion_ ne caractérise donc pas la phase de contact lors d'un saut mais une grandeur mécanique définie par l'équation $F Delta t$.
-En réorganisant l'équation précédente en envoyant $Delta t$ de l'autre côté$ sum_k arrow(F_k) Delta t = m Delta arrow(v), $on retrouve l'impulsion ($F Delta t$).
+En réorganisant l'équation précédente en envoyant $Delta t$ de l'autre côté$ sum_k arrow(F)_k Delta t = m Delta arrow(v), $on retrouve l'impulsion ($F Delta t$).
 En outre, le produit de la masse par la vitesse ($m arrow(v)$) est appelé #link("https://fr.wikipedia.org/wiki/Quantit%C3%A9_de_mouvement")[*quantité de mouvement*].
 L'expression se lit donc:
 #quote[L'impulsion de la somme des forces extérieures est égale à la variation de quantité de mouvement.]
-La variation de vitesse peut tout autant s'écrire comme la différence entre la vitesse finale moins la vitesse initiale: $sum_k arrow(F_k) Delta t = m Delta (arrow(v_f) - arrow(v_i))$.
+La variation de vitesse peut tout autant s'écrire comme la différence entre la vitesse finale moins la vitesse initiale: $sum_k arrow(F)_k Delta t = m Delta (arrow(v)_f - arrow(v)_i)$.
 Il est donc possible de calculer la variation de quantité de mouvement en mesurant la force externe.
 À l'inverse, une variation de quantité de mouvement nécessite la création de force.
 
@@ -265,7 +265,7 @@ Un sportif peut partir avec les genoux très fléchis et avoir une extension de 
   L'étape qui vient alors est d'estimer la vitesse au décollage: $arrow(F) Delta t = m Delta arrow(v) = #qty[195][N s]$.
   La variation de vitesse s'exprime comme l'impulsion divisée par la masse:
   $Delta arrow(v) = q / m = 195 / 70 approx #qty[2.786][m /s]$.
-  Comme la vitesse avant d'entamer l'impulsion est nulle $arrow(v_i) = 0$, la vitesse finale au décollage sera de: $Delta arrow(v) = arrow(v_f) - arrow(v_i) = 2.786 - 0 = #qty[2.786][m /s]$.
+  Comme la vitesse avant d'entamer l'impulsion est nulle $arrow(v)_i = 0$, la vitesse finale au décollage sera de: $Delta arrow(v) = arrow(v)_f - arrow(v)_i = 2.786 - 0 = #qty[2.786][m /s]$.
 
   #figure(
     scaled-include(path("media/impulsions-equivalentes.typ"), width: 80%),
@@ -309,7 +309,7 @@ Il en résulte un angle d'éjection autour de #to-degree(20).
 === Quantités de mouvement et d'accélération
 L'expression de la position du centre de masse avait mis en évidence que chaque segment contribue en fonction de sa masse et sa position: $ m arrow(O G)= sum_(k=1)^n m_k arrow(O G_k). $
 Le centre de masse est donc un point mobile.
-Si on dérive cette expression pour obtenir le produit de la masse par la vitesse du centre de masse, en d'autres termes la quantité de mouvement du corps, nous obtenons l'expression suivante:$ m arrow(v)= sum_(k=1)^n m_k arrow(v_k), $
+Si on dérive cette expression pour obtenir le produit de la masse par la vitesse du centre de masse, en d'autres termes la quantité de mouvement du corps, nous obtenons l'expression suivante:$ m arrow(v)= sum_(k=1)^n m_k arrow(v)_k, $
 qui se lit
 #quote[la quantité de mouvement du corps, ou résultante cinétique, est égale à la somme des quantités de mouvement de chacun des segments.]
 Une fois de plus on remarque que chaque segment contribue en fonction de sa masse et la vitesse de son centre de masse.
@@ -317,7 +317,7 @@ Par exemple, si je réalise un squat jump sans ou avec les bras, la performance 
 Dans de nombreuses activités la vitesse peut être augmentée juste en utilisant les segments libres: #eg, lancer les bras pour sauter, lancer le genou vers le haut lors d'un saut sur une jambe, lancer ses bras vers l'avant lors de la course.
 Comme le tronc représente plus de $50%$ de la masse totale, il est important de donner des consignes sur son mouvement, sa vitesse qui conditionne grandement la performance des mouvements en translation.
 
-Il en est de même pour les quantités d'accélération, produit de la masse par l'accélération; la quantité d'accélération du corps (ou la somme des forces extérieures d'après le principe fondamental de la dynamique) est égale à la somme des quantités d'accélération segmentaires:$ m arrow(a)= sum_(k=1)^n m_k arrow(a_k). $
+Il en est de même pour les quantités d'accélération, produit de la masse par l'accélération; la quantité d'accélération du corps (ou la somme des forces extérieures d'après le principe fondamental de la dynamique) est égale à la somme des quantités d'accélération segmentaires:$ m arrow(a)= sum_(k=1)^n m_k arrow(a)_k. $
 
 L'analyse de la phase d'impulsion d'un saut vertical permet d'illustrer la résultante cinétique.
 Le modèle choisi ici est simplifié; l'athlète est modélisé par les pieds, les jambes, les cuisses et le complexe tronc-tête-membres supérieurs.
@@ -337,7 +337,7 @@ $
 $
 
 
-Pour connaître la quantité de mouvement de chaque segment ($arrow(p_k)$), il suffit de multiplier la masse du segment ($m_k$) par la vitesse de son centre de masse ($arrow(v_k)$).
+Pour connaître la quantité de mouvement de chaque segment ($arrow(p)_k$), il suffit de multiplier la masse du segment ($m_k$) par la vitesse de son centre de masse ($arrow(v)_k$).
 La quantité de mouvement, grandeur vectorielle, est le produit d'un scalaire positif (la masse) par un vecteur vitesse.
 Il aura de ce fait les mêmes direction et sens que le vecteur vitesse.
 Seule sa norme est différente.
@@ -398,20 +398,20 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
     m_"MS" = 64 times 5% times 2 = #qty[6.4][kg].
   $
   La quantité d'accélération du corps est la somme des quantités d'accélération segmentaires
-  $ m arrow(a)= sum_(k=1)^n m_k arrow(a_k). $
-  Dans cet exercice, seuls les membres supérieurs sont en mouvement, le reste du corps a une accélération nulle ($arrow(a_k) = 0$).
+  $ m arrow(a)= sum_(k=1)^n m_k arrow(a)_k. $
+  Dans cet exercice, seuls les membres supérieurs sont en mouvement, le reste du corps a une accélération nulle ($arrow(a)_k = 0$).
   De ce fait la somme des forces extérieures est égale à la quantité d'accélération des membres supérieurs:
   $
-    sum_j F_j = m arrow(a) = sum_(k=1)^n m_k arrow(a_k) = m_"MS" times arrow(a_"MS") + arrow(0) \
-    sum_j F_j = m_"MS" times arrow(a_"MS").
+    sum_j arrow(F)_j = m arrow(a) = sum_(k=1)^n m_k arrow(a)_k = m_"MS" times arrow(a)_"MS" + arrow(0) \
+    sum_j arrow(F)_j = m_"MS" times arrow(a)_"MS".
   $
 
   La résultante des forces ($sum_j F_j$) est la somme du poids ($arrow(W)$) et de la réaction au sol ($arrow(R)$) nous pouvons écrire:
-  $ arrow(W) + arrow(R) = m_"MS" arrow(a_"MS"). $
+  $ arrow(W) + arrow(R) = m_"MS" arrow(a)_"MS". $
   Pour obtenir l'intensité de la réaction au sol, le poids peut être soustrait des deux côtés de l'équation, et substituée (par $arrow(W) = m arrow(g)$, où "m" est la masse du corps et $g$ est $9.8$):
   $
-    arrow(R)=m_"MS" times arrow(a_"MS") - arrow(W) \
-    arrow(R)=m_"MS" times arrow(a_"MS") - m arrow(g)
+    arrow(R)=m_"MS" times arrow(a)_"MS" - arrow(W) \
+    arrow(R)=m_"MS" times arrow(a)_"MS" - m arrow(g)
   $
 
   Vous pouvez utiliser le @tab:raising-arms pour vous pratiquer.

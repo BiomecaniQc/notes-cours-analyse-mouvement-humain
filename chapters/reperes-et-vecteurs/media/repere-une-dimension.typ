@@ -125,7 +125,7 @@
       v: -100,
       facing: -1,
       shade: palette.blue,
-      label: $arrow(V_A)$,
+      label: $arrow(V)_A$,
     ),
     (
       km: 0,
@@ -133,7 +133,7 @@
       v: 100,
       facing: 1,
       shade: palette.red,
-      label: $arrow(V_B)$,
+      label: $arrow(V)_B$,
     ),
     (
       km: distance-mq / 2,
@@ -141,7 +141,7 @@
       v: -10,
       facing: 1,
       shade: palette.green,
-      label: $arrow(V_C)$,
+      label: $arrow(V)_C$,
     ),
   )
   for c in cars {

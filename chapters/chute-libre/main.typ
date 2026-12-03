@@ -40,7 +40,7 @@ On peut représenter tous ces paramètres dans le repère $x O y$ par le schéma
 
 #figure(
   scaled-include(path("media/boulet-conditions-initiales.typ"), width: 80%),
-  caption: [Conditions initiales d'un boulet en chute libre : position $(x_i, y_i)$, vitesse $arrow(v_i)$ et ses composantes, et poids $arrow(W)$.],
+  caption: [Conditions initiales d'un boulet en chute libre : position $(x_i, y_i)$, vitesse $arrow(v)_i$ et ses composantes, et poids $arrow(W)$.],
 )
 
 
@@ -70,8 +70,8 @@ $
 où $v$ est l'hypothénuse, $v_x$ est le côté adjacent et $v_y$ est le coté opposé.
 
 == Selon le principe fondamental de la dynamique
-D'après le Principe Fondamental de la Dynamique, la somme des forces extérieures est égale au produit de la masse $m$ par l'accélération $a$ du centre de masse du système: $sum_k arrow(F_k) = m arrow(a)$.
-La seule force appliquée au système étudié (on néglige les frottements aérodynamiques) est son poids ($arrow(W)$), soit $sum_k arrow(F_k) = arrow(W) = m arrow(g)$.
+D'après le Principe Fondamental de la Dynamique, la somme des forces extérieures est égale au produit de la masse $m$ par l'accélération $a$ du centre de masse du système: $sum_k arrow(F)_k = m arrow(a)$.
+La seule force appliquée au système étudié (on néglige les frottements aérodynamiques) est son poids ($arrow(W)$), soit $sum_k arrow(F)_k = arrow(W) = m arrow(g)$.
 Des deux équations précédentes on obtient $m arrow(a) = m arrow(g)$ ou $arrow(a) = arrow(g)$ après avoir simplifié la masse.
 L'accélération d'un corps en chute libre dépend donc uniquement de la gravité.
 La masse, la forme ou la couleur n'interviennent pas dans l'équation du mouvement.

@@ -158,11 +158,11 @@ nous obtenons $norm(arrow(A B)) = sqrt(x^2 + y^2 + z^2)$.
 
 #interesting-note[
   Par exemple, le vecteur force $F_1$ est défini par
-  $ arrow(F_1) = vec(40, -5, 10). $
+  $ arrow(F)_1 = vec(40, -5, 10). $
   Sa norme sera
   $
-    norm(arrow(F_1)) & = sqrt(40^2 + (-5)^2 + 10^2) = sqrt(1600 + 25 + 100) \
-    norm(arrow(F_1)) & approx #qty[41.5][N].
+    norm(arrow(F)_1) & = sqrt(40^2 + (-5)^2 + 10^2) = sqrt(1600 + 25 + 100) \
+    norm(arrow(F)_1) & approx #qty[41.5][N].
   $
   L'unité dépend de la nature du vecteur.
 

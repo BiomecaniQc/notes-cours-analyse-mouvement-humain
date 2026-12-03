@@ -196,12 +196,12 @@ En reprenant le #link("https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique
 
 Lorsque la force et le déplacement ont strictement la même direction et le même sens, le cosinus vaut~$1$; lorsque la force est perpendiculaire au déplacement, le cosinus est nul de ce fait tout le produit est nul.
 *Une force appliquée perpendiculairement au déplacement ne travaille pas.*
-Ces trois cas sont illustrés à la @fig:work-of-forces par les forces $arrow(F_1)$, $arrow(F_2)$ et $arrow(F_3)$ avec le déplacement $arrow(d)$ de $A$ vers $B$.
+Ces trois cas sont illustrés à la @fig:work-of-forces par les forces $arrow(F)_1$, $arrow(F)_2$ et $arrow(F)_3$ avec le déplacement $arrow(d)$ de $A$ vers $B$.
 Ce qui donne les expressions suivantes:
 $
-  W_1 = arrow(F_1) dot arrow(d) = norm(arrow(F_1)) cos(theta_(d,1)) times norm(arrow(d)) = norm(arrow(F_1)) &times & 1 &times norm(arrow(d)) \
-  W_2 = arrow(F_2) dot arrow(d) = norm(arrow(F_2)) cos(theta_(d,2)) times norm(arrow(d)) = norm(arrow(F_2)) &times -&1 & times norm(arrow(d)) \
-  W_3 = arrow(F_3) dot arrow(d) = norm(arrow(F_3)) cos(theta_(d,3)) times norm(arrow(d)) = norm(arrow(F_3)) &times & 0 &times norm(arrow(d))
+  W_1 = arrow(F)_1 dot arrow(d) = norm(arrow(F)_1) cos(theta_(d,1)) times norm(arrow(d)) = norm(arrow(F)_1) &times & 1 &times norm(arrow(d)) \
+  W_2 = arrow(F)_2 dot arrow(d) = norm(arrow(F)_2) cos(theta_(d,2)) times norm(arrow(d)) = norm(arrow(F)_2) &times -&1 & times norm(arrow(d)) \
+  W_3 = arrow(F)_3 dot arrow(d) = norm(arrow(F)_3) cos(theta_(d,3)) times norm(arrow(d)) = norm(arrow(F)_3) &times & 0 &times norm(arrow(d))
 $
 
 #figure(caption: [La force F1 produit un travail positif (moteur),
@@ -222,16 +222,16 @@ $
 soit la somme des produits des composantes.
 
 #interesting-note[
-  On pourrait, par exemple, reprendre les vecteurs ($arrow(F_1)$, $arrow(F_2)$, $arrow(F_3)$ et $arrow(d)$) de la figure précédente et leur donner des valeurs numériques:
+  On pourrait, par exemple, reprendre les vecteurs ($arrow(F)_1$, $arrow(F)_2$, $arrow(F)_3$ et $arrow(d)$) de la figure précédente et leur donner des valeurs numériques:
   $
-    arrow(F_1) = vec(100, 0, 0)", " arrow(F_2) = vec(-100, 0, 0)", " arrow(F_3) = vec(0, -50, 0) "et" arrow(d) = vec(2, 0, 0).
+    arrow(F)_1 = vec(100, 0, 0)", " arrow(F)_2 = vec(-100, 0, 0)", " arrow(F)_3 = vec(0, -50, 0) "et" arrow(d) = vec(2, 0, 0).
   $
 
   En appliquant le produit scalaire, on obtient les travaux suivant:
   $
-    arrow(F_1) dot arrow(d) = F_1_x d_x + F_1_y d_y + F_1_z d_z &= &100 &times 2 + &0 &times 0 + 0 times 0 = & 200 \
-    arrow(F_2) dot arrow(d) = F_2_x d_x + F_2_y d_y + F_2_z d_z &= -&100 &times 2 + &0 &times 0 + 0 times 0 = - & 200 \
-    arrow(F_3) dot arrow(d) = F_3_x d_x + F_3_y d_y + F_3_z d_z &= &0 &times 2 - &50& times 0 + 0 times 0 = & 0 \
+    arrow(F)_1 dot arrow(d) = F_1_x d_x + F_1_y d_y + F_1_z d_z &= &100 &times 2 + &0 &times 0 + 0 times 0 = & 200 \
+    arrow(F)_2 dot arrow(d) = F_2_x d_x + F_2_y d_y + F_2_z d_z &= -&100 &times 2 + &0 &times 0 + 0 times 0 = - & 200 \
+    arrow(F)_3 dot arrow(d) = F_3_x d_x + F_3_y d_y + F_3_z d_z &= &0 &times 2 - &50& times 0 + 0 times 0 = & 0 \
   $
 ]
 
@@ -245,9 +245,9 @@ Les deux représentations peuvent être utiles selon l'outil de mesure utilisé.
   Bien que les deux définitions semblent très différentes, elles arrivent tout de même au même résultat.
   Pour s'en convaincre, on peut reprendre encore une fois les valeurs de l'exemple précédent.
   $
-    arrow(F_1) dot arrow(d) = norm(arrow(F_1)) cos(theta_(F_1,d)) times norm(arrow(d)) &=& 100 &times &1 &times 2 = &200 \
-    arrow(F_2) dot arrow(d) = norm(arrow(F_2)) cos(theta_(F_2,d)) times norm(arrow(d)) &=& 100 &times -&1 &times 2 = -&200 \
-    arrow(F_3) dot arrow(d) = norm(arrow(F_3)) cos(theta_(F_3,d)) times norm(arrow(d)) &=& 50 &times &0 &times 2 = &0 \
+    arrow(F)_1 dot arrow(d) = norm(arrow(F)_1) cos(theta_(F_1,d)) times norm(arrow(d)) &=& 100 &times &1 &times 2 = &200 \
+    arrow(F)_2 dot arrow(d) = norm(arrow(F)_2) cos(theta_(F_2,d)) times norm(arrow(d)) &=& 100 &times -&1 &times 2 = -&200 \
+    arrow(F)_3 dot arrow(d) = norm(arrow(F)_3) cos(theta_(F_3,d)) times norm(arrow(d)) &=& 50 &times &0 &times 2 = &0 \
   $
 
 ]
@@ -277,7 +277,7 @@ Comme pour les analyses précédents, on va s'intéresser à des petits interval
 Dans le cas du travail, le travail calculé sur un petit intervalle de temps s'appelle travail élémentaire et se note: $Delta W = arrow(F) Delta arrow(d)$.
 Le travail total est la somme des travaux élémentaires, ou l'intégrale si $Delta arrow(d)$ est infiniment petit ($d arrow(d)$) :
 $
-  W = sum_(t=0)^T arrow(F_t) dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot d arrow(d).
+  W = sum_(t=0)^T arrow(F)_t dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot d arrow(d).
 $
 Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps.
 

@@ -8,7 +8,7 @@
 ))
 
 Le #link("https://fr.wikipedia.org/wiki/Moment_de_force_%28m%C3%A9canique%29")[*moment de force*] ($arrow(M)$) est l'aptitude d'une force à faire tourner un système mécanique autour d'un point donné qu'on nomme pivot.
-Il se calcule comme le produit vectoriel du bras de levier (vecteur $arrow(O M)$) et de la force ($arrow(F)$): $arrow(M_(arrow(F),O)) = arrow(O M) and arrow(F)$.
+Il se calcule comme le produit vectoriel du bras de levier (vecteur $arrow(O M)$) et de la force ($arrow(F)$): $arrow(M)_(arrow(F),O) = arrow(O M) and arrow(F)$.
 Le calcul de tous les moments (#eg, moment de la quantité de mouvement, moment de force) fait intervenir un
 #link("https://fr.wikipedia.org/wiki/Produit_vectoriel")[produit vectoriel].
 Cette notion sera donc utile par la suite.
@@ -191,9 +191,9 @@ On comprend aisément comment des différences interindividuelles sur les insert
     m = rho V \
     m = 0.001 times 3058 = #qty[3.058][kg]m
   $
-  Ceci équivaut à un poids de $arrow(W_"cube") = 3.058 times 9.891 = #qty[30][N]$.
+  Ceci équivaut à un poids de $arrow(W)_"cube" = 3.058 times 9.891 = #qty[30][N]$.
   Le moment du poids s'écrit donc:
-  $ M_"cube" = arrow(W_"cube") times d_"cube" = 30 times 0.3 = #qty[9][N m]. $
+  $ M_"cube" = arrow(W)_"cube" times d_"cube" = 30 times 0.3 = #qty[9][N m]. $
   On sait que $M_"cube"$ est égale à $M_"muscle"$ qui est le produit de la force musculaire $F_"muscle"$ par le bras de levier ($d_"muscle"$) soit :
   $
     "Pour le sujet 1:" M_2 = F_"muscle" times 0.024 = 9\

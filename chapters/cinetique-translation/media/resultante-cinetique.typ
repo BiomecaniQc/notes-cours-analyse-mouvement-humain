@@ -146,7 +146,7 @@
     vector(m.at, m.p, m.color)
     circle(m.at, radius: 0.07, fill: m.color, stroke: 0.6pt + white)
   }
-  names(o, ($m_t arrow(v_t)$, $m_c arrow(v_c)$, $m_j arrow(v_j)$), backdrop: true)
+  names(o, ($m_t arrow(v)_t$, $m_c arrow(v)_c$, $m_j arrow(v)_j$), backdrop: true)
   mark-g(g, backdrop: true)
   content(_add(g, resultant), anchor: "west", padding: 0.12, text(size: 11pt, fill: palette.gold.text)[$M arrow(v)_G$])
 })
@@ -196,7 +196,7 @@
     vector(_add(o, m.at), m.p, m.color)
     circle(_add(o, m.at), radius: 0.07, fill: m.color, stroke: 0.6pt + white)
   }
-  names(o, ($m_t arrow(v_t)$, $m_c arrow(v_c)$, $m_j arrow(v_j)$))
+  names(o, ($m_t arrow(v)_t$, $m_c arrow(v)_c$, $m_j arrow(v)_j$))
   content(
     _add(o, (f1.screen)(f1.points.head)),
     anchor: "north-west",
@@ -255,7 +255,7 @@
     size: 11pt,
     fill: palette.gold.text,
   )[
-    $sum m_k arrow(v_k)$
+    $sum m_k arrow(v)_k$
   ])
   panel-label(o, [C) Résultante \ cinétique])
 })

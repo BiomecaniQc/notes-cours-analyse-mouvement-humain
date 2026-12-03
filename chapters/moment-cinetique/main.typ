@@ -88,7 +88,7 @@ La relation est du même type avec des entités en rotation.
 La somme des moments des forces extérieures appliquées à un système et calculées au point O est égale au moment dynamique du système.
 Le moment dynamique est le produit du moment d'inertie avec l'accélération angulaire ou encore la dérivée par rapport au temps #moment-cinetique.du:
 $
-  sum_k arrow(M)_(O, arrow(F_"ext")) = I alpha = (dif arrow(#moment-cinetique.symbol)) / (dif t).
+  sum_k arrow(M)_(O, arrow(F)_"ext") = I alpha = (dif arrow(#moment-cinetique.symbol)) / (dif t).
 $
 
 En phase aérienne seul le poids est appliqué au système.
@@ -101,7 +101,7 @@ Comme le moment dynamique est la dérivée par rapport au temps #moment-cinetiqu
 
 $
   sum_k arrow(M)_(O, arrow(F)_k) = arrow(M)_(G, arrow(W)) = (dif arrow(#moment-cinetique.symbol))/(dif t) = arrow(0) \
-  "Si" (#moment-cinetique.symbol))/(dif t) = arrow(0) "alors" arrow(#moment-cinetique.symbol) = "Constante, donc" \
+  "Si" (dif arrow(#moment-cinetique.symbol))/(dif t) = arrow(0) "alors" arrow(#moment-cinetique.symbol) "est constant, donc" \
   arrow(#moment-cinetique.symbol) = I ω = "Constante".
 $
 
