@@ -8,6 +8,8 @@
 // colonne garde sa largeur : cela reste un quadrillage.
 // Entre A et B, les rues totalisent 5 km selon x et 3 km selon y : tout
 // trajet par les rues mesure 8 km, la ligne droite √34 ≈ 5.8 km.
+// Couleurs : axe et composante x en rouge, axe et composante y en vert,
+// déplacement en ligne droite (résultat) en or, autre trajet en bleu.
 
 #let theta = -30deg // inclinaison des rues
 #let rot((u, v)) = (
@@ -48,9 +50,10 @@
   import cetz.draw: *
 
   let ink = palette.neutral.text
-  let direct = palette.red
-  let streets-a = palette.blue
-  let streets-b = palette.gold
+  let direct = palette.gold
+  let x-shade = palette.red
+  let y-shade = palette.green
+  let streets-b = palette.blue
 
   // Fond (îlots) et rues découpées par le cadre
   rect((x-min, y-min), (x-max, y-max), fill: palette.neutral.line.transparentize(75%), stroke: none)
@@ -67,31 +70,32 @@
   rect((x-min, y-min), (x-max, y-max), fill: none, stroke: 0.8pt + palette.neutral.line)
 
   // Repère aligné sur les rues
-  let axis(to, label, anchor) = {
+  let axis(to, label, anchor, shade) = {
     line(
       rot(o),
       rot(to),
-      stroke: 2.4pt + palette.dark.line,
-      mark: (end: "stealth", fill: palette.dark.line, stroke: palette.dark.line, scale: 1.4),
+      stroke: 2.4pt + shade.line,
+      mark: (end: "stealth", fill: shade.line, stroke: shade.line, scale: 1.4),
     )
-    content(rot(to), anchor: anchor, padding: 0.12, text(size: 13pt, weight: "bold", label))
+    content(rot(to), anchor: anchor, padding: 0.12, text(size: 13pt, weight: "bold", fill: shade.text, label))
   }
-  axis((o.at(0) + 1.4, o.at(1)), $x$, "north")
-  axis((o.at(0), o.at(1) + 1.4), $y$, "south-east")
+  axis((o.at(0) + 1.4, o.at(1)), $x$, "north", x-shade)
+  axis((o.at(0), o.at(1) + 1.4), $y$, "south-east", y-shade)
   content(rot(o), anchor: "east", padding: 0.15, text(size: 13pt, weight: "bold")[O])
 
-  // Trajet 1 par les rues : selon -y puis selon x (les composantes)
+  // Trajet 1 par les rues : selon -y (vert) puis selon x (rouge), les composantes
   let corner = (a.at(0), b.at(1))
   let path-stroke(shade, dash) = (paint: shade.line, thickness: 2.4pt, dash: dash, join: "round")
-  line(rot(a), rot(corner), rot(b), stroke: path-stroke(streets-a, none))
+  line(rot(a), rot(corner), stroke: path-stroke(y-shade, none))
+  line(rot(corner), rot(b), stroke: path-stroke(x-shade, none))
   content(rot((a.at(0), (a.at(1) + corner.at(1)) / 2)), anchor: "east", padding: 0.2, text(
     size: 11pt,
-    fill: streets-a.text,
+    fill: y-shade.text,
     weight: "semibold",
   )[3 km])
   content(rot(((corner.at(0) + b.at(0)) / 2, corner.at(1))), anchor: "north", padding: 0.2, text(
     size: 11pt,
-    fill: streets-a.text,
+    fill: x-shade.text,
     weight: "semibold",
   )[5 km])
 
@@ -119,12 +123,18 @@
   let legend-y = y-max - 2.2
   let entries = (
     (direct, "dashed", [En ligne droite (2D) : \ $sqrt(5^2 + 3^2) approx$ 5.8 km]),
-    (streets-a, none, [Par les rues (2 × 1D) : \ 3 + 5 = 8 km]),
+    (none, none, [Par les rues (2 × 1D) : \ 3 + 5 = 8 km]),
     (streets-b, "dotted", [Autre trajet par les rues : \ 8 km aussi]),
   )
   for (k, (shade, dash, body)) in entries.enumerate() {
     let y = legend-y - k * 1.3
-    line((legend-x, y), (legend-x + 0.9, y), stroke: path-stroke(shade, dash))
+    if shade == none {
+      // Trajet en deux composantes : moitié verte (y), moitié rouge (x)
+      line((legend-x, y), (legend-x + 0.45, y), stroke: path-stroke(y-shade, dash))
+      line((legend-x + 0.45, y), (legend-x + 0.9, y), stroke: path-stroke(x-shade, dash))
+    } else {
+      line((legend-x, y), (legend-x + 0.9, y), stroke: path-stroke(shade, dash))
+    }
     content((legend-x + 1.1, y), anchor: "west", text(size: 11pt, fill: ink, body))
   }
 })

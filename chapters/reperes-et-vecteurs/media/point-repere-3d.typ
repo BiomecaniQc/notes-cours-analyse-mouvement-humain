@@ -79,13 +79,13 @@
   component((0, my, 0), $y$, "north", shades.y)
   component((0, 0, mz), $z$, "east", shades.z)
 
-  // Vecteur OM
+  // Vecteur OM (somme des composantes : or)
   line(
     o,
     proj(m),
-    stroke: (paint: palette.dark.line, thickness: 2.4pt),
-    mark: (end: "stealth", fill: palette.dark.line, stroke: palette.dark.line, scale: 1.5),
+    stroke: (paint: palette.gold.line, thickness: 2.4pt),
+    mark: (end: "stealth", fill: palette.gold.line, stroke: palette.gold.line, scale: 1.5),
   )
-  content(proj(m), anchor: "south-west", padding: 0.1, text(size: 12pt, weight: "bold")[M])
+  content(proj(m), anchor: "south-west", padding: 0.1, text(size: 12pt, weight: "bold", fill: palette.gold.text)[M])
   content(o, anchor: "south-east", padding: 0.15, text(size: 11pt, fill: ink)[O])
 })

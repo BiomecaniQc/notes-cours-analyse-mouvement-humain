@@ -6,9 +6,9 @@
 // une réaction R, décomposée en une composante normale R_n (opposée au
 // poids) et une composante tangentielle R_t (le frottement, opposé au
 // mouvement), avec ‖R_t‖ = μ ‖R_n‖.
-// Couleurs du chapitre précédent : le frottement s'oppose au déplacement
-// (travail négatif, rouge); la composante normale ne travaille pas (gris);
-// la réaction totale, résultat de la construction, en or.
+// Couleurs : les composantes suivent les axes (x rouge, y vert) : le
+// frottement, horizontal, en rouge; la composante normale, verticale, en
+// vert; la réaction totale, résultat de la construction, en or.
 
 #let mu = 0.45
 #let w-len = 2.4 // longueur dessinée du poids (et de la réaction normale)
@@ -52,8 +52,8 @@
   let r = (rt.at(0), rn.at(1))
   let guide = (paint: ink.transparentize(45%), thickness: 0.7pt, dash: "dashed")
   line(rn, r, rt, stroke: guide)
-  vec(c, rn, palette.neutral)
-  content(rn, anchor: "south-west", padding: 0.08, text(size: 13pt, fill: palette.neutral.text)[$arrow(R)_n_arrow(W)$])
+  vec(c, rn, palette.green)
+  content(rn, anchor: "south-west", padding: 0.08, text(size: 13pt, fill: palette.green.text)[$arrow(R)_n_arrow(W)$])
   vec(c, rt, palette.red)
   content(rt, anchor: "north-east", padding: 0.12, text(size: 13pt, fill: palette.red.text)[$arrow(R)_t_arrow(W)$])
   vec(c, r, palette.gold, width: 3pt)

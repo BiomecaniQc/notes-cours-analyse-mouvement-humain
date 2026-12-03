@@ -4,9 +4,10 @@
 
 // Un avion vole à vitesse constante et laisse tomber un objet en t_0 ; l'objet
 // touche le sol quand l'avion est en t_1. Cinq trajectoires possibles (A à E)
-// partent du point de largage ; toutes ont la même couleur pour ne pas donner
-// la réponse (E : parabole qui atterrit sous l'avion en t_1, car la vitesse
-// horizontale de l'objet reste celle de l'avion).
+// partent du point de largage ; toutes ont la même couleur (gris neutre) pour
+// ne pas donner la réponse (E : parabole qui atterrit sous l'avion en t_1, car
+// la vitesse horizontale de l'objet reste celle de l'avion). Vitesse de
+// l'avion en bleu.
 
 #let drop-height = 3 // hauteur du largage
 #let landings = (
@@ -53,7 +54,7 @@
   import cetz.draw: *
 
   let ink = palette.neutral.text
-  let path = palette.blue
+  let path = palette.neutral
   let drop = (0, drop-height)
 
   // Sol
@@ -83,9 +84,9 @@
   content((x-t1, drop-height + 0.75), anchor: "south")[$t_1$]
 
   // Vitesse constante de l'avion
-  line((1.4, drop-height + 0.2), (3.4, drop-height + 0.2), stroke: 2pt + palette.gold.line, mark: (
+  line((1.4, drop-height + 0.2), (3.4, drop-height + 0.2), stroke: 2pt + palette.blue.line, mark: (
     end: "stealth",
-    fill: palette.gold.line,
+    fill: palette.blue.line,
   ))
-  content((2.4, drop-height + 0.2), anchor: "south", padding: 0.1, text(fill: palette.gold.text)[$v(t) = k$])
+  content((2.4, drop-height + 0.2), anchor: "south", padding: 0.1, text(fill: palette.blue.text)[$v(t) = k$])
 })

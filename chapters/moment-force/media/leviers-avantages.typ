@@ -47,13 +47,13 @@
     (x(a) + 0.17, -0.3),
     (x(a), -0.03),
     close: true,
-    fill: palette.gold.fill,
-    stroke: 1pt + palette.gold.line,
+    fill: palette.dark.fill,
+    stroke: 1pt + palette.dark.line,
   )
   content((x(a), -0.3), anchor: "north", padding: 0.04, text(
     size: 10pt,
     weight: "bold",
-    fill: palette.gold.text,
+    fill: ink,
   )[A])
   arrow(f, f-up, palette.red, [F])
   arrow(r, false, palette.blue, [R])

@@ -44,12 +44,12 @@
     }
     for i in range(6) {
       let t = i * 0.2
-      line(at(t, y0), (at(t, y0).at(0), at(t, y0).at(1) - 0.08), stroke: 0.6pt + black)
+      line(at(t, y0), (at(t, y0).at(0), at(t, y0).at(1) - 0.08), stroke: 0.6pt + palette.neutral.text)
       content(at(t, y0), anchor: "north", padding: 0.12, text(size: 7pt)[#calc.round(t, digits: 1)])
     }
     let zero = if y0 < 0 and y1 > 0 { 0 } else { y0 }
-    line(at(0, zero), at(1, zero), stroke: 0.8pt + black)
-    line(at(0, y0), at(0, y1), stroke: 0.8pt + black)
+    line(at(0, zero), at(1, zero), stroke: 0.8pt + palette.neutral.text)
+    line(at(0, y0), at(0, y1), stroke: 0.8pt + palette.neutral.text)
 
     // Courbe et points calculés
     let points = values.enumerate().filter(((k, v)) => v != none).map(((k, v)) => at(k * dt, v))
@@ -65,6 +65,6 @@
   let (gx, gy) = (w + 1.8, -(h + 1.8))
   graph((0, 0), positions, (0, 0.6, 0.1), palette.blue, [Position], $[#unit[m]]$)
   graph((gx, 0), velocities, (0, 1.8, 0.3), palette.green, [Vitesse], $[#unit[m / s]]$)
-  graph((0, gy), accelerations, (-8, 8, 4), palette.red, [Accélération], $[#unit[m / s^2]]$)
+  graph((0, gy), accelerations, (-8, 8, 4), palette.orange, [Accélération], $[#unit[m / s^2]]$)
   graph((gx, gy), forces, (-50, 50, 25), palette.gold, [Quantité d'accélération $m_"MS" a$], $[#unit[kg m / s^2]]$)
 })

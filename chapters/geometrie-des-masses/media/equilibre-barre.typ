@@ -29,11 +29,11 @@
   balance((7, 0.6), 3, 0deg)
 
   // Déplacement de l'appui vers le centre de masse
-  let arrow-stroke = (paint: palette.gold.line, thickness: 2pt, cap: "round")
+  let arrow-stroke = (paint: palette.blue.line, thickness: 2pt, cap: "round")
   let arrow-mark = (
     end: "stealth",
-    fill: palette.gold.line,
-    stroke: palette.gold.line,
+    fill: palette.blue.line,
+    stroke: palette.blue.line,
     scale: 1.6,
   )
   bezier((3.8, 5.2), (5.0, 2.3), (6.4, 5.0), (5.8, 3.1), stroke: arrow-stroke, mark: arrow-mark)

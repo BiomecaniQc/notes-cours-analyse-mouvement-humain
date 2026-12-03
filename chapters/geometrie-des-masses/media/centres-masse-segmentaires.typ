@@ -54,20 +54,22 @@
   )
   let shoulder-y = 8 * (0.530 + 0.262)
   let longest = shoulder-y - y-cut
-  let red = palette.red.line
+  // Poids : sombre; centres de masse : grandeur clé (or)
+  let weight-color = palette.dark.fill
+  let com-color = palette.gold.line
   for (segment, mass) in weight {
     let com = "m.com-" + segment
     let length = longest * calc.sqrt(mass / weight.upper-arm-r)
-    line(com, (rel: (0, -length)), stroke: 1.4pt + red, mark: (
+    line(com, (rel: (0, -length)), stroke: 1.4pt + weight-color, mark: (
       end: "stealth",
-      fill: red,
-      stroke: red,
+      fill: weight-color,
+      stroke: weight-color,
       scale: 0.9,
     ))
     rect(
       (rel: (-0.07, -0.07), to: com),
       (rel: (0.07, 0.07), to: com),
-      fill: red,
+      fill: com-color,
       stroke: 0.6pt + white,
     )
   }

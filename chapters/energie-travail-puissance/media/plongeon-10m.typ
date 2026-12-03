@@ -68,14 +68,14 @@
 
   // Hauteur au-dessus de la surface de l'eau
   let x-dim = -1.3
-  line((x-dim, 0), (x-dim, y-top), stroke: 1.2pt + palette.red.line, mark: (
+  line((x-dim, 0), (x-dim, y-top), stroke: 1.2pt + palette.neutral.line, mark: (
     start: "stealth",
     end: "stealth",
-    fill: palette.red.line,
-    stroke: palette.red.line,
+    fill: palette.neutral.line,
+    stroke: palette.neutral.line,
   ))
   line((x-dim - 0.2, y-top), (x-edge, y-top), stroke: (paint: ink.transparentize(40%), thickness: 0.6pt, dash: "dotted"))
-  content((x-dim, y-top / 2), anchor: "east", padding: 0.15, text(size: 13pt, fill: palette.red.text)[$h = #qty[10][m]$])
+  content((x-dim, y-top / 2), anchor: "east", padding: 0.15, text(size: 13pt, fill: palette.neutral.text)[$h = #qty[10][m]$])
 
   // Référence
   content((x-dim, 0), anchor: "north-east", padding: (top: 0.15, right: 0.1), text(

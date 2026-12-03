@@ -4,7 +4,7 @@
 
 // Signe du moment de chaque force autour de O : on imagine dans quel sens
 // l'objet tournerait. Sens direct (de x vers y) = positif (bleu), sens
-// horaire = négatif (rouge). Le signe est calculé : r × F avec r = OP.
+// horaire = négatif (orange). Le signe est calculé : r × F avec r = OP.
 
 // (nom, point d'application P, direction de F, la force tire (sinon pousse))
 #let forces = (
@@ -80,7 +80,7 @@
   for (name, at, dir, pull) in forces {
     let u = unit(dir)
     let moment = at.at(0) * u.at(1) - at.at(1) * u.at(0) // composante z de OP × F
-    let shade = if moment > 0 { palette.blue } else { palette.red }
+    let shade = if moment > 0 { palette.blue } else { palette.orange }
     let zero = calc.abs(moment) < 1e-6
 
     // Force : elle pousse (pointe sur l'objet) ou tire (part de l'objet)
@@ -137,18 +137,18 @@
 
   // Repère et sens positif
   let o = (-5.6, -2.6)
-  for (to, label, anchor) in (
-    (add(o, (1.1, 0)), $x$, "west"),
-    (add(o, (0, 1.1)), $y$, "south"),
+  for (to, label, anchor, shade) in (
+    (add(o, (1.1, 0)), $x$, "west", palette.red),
+    (add(o, (0, 1.1)), $y$, "south", palette.green),
   ) {
-    line(o, to, stroke: 1pt + ink, mark: (
+    line(o, to, stroke: 1pt + shade.line, mark: (
       end: "stealth",
-      fill: ink,
-      stroke: ink,
+      fill: shade.line,
+      stroke: shade.line,
     ))
     content(to, anchor: anchor, padding: 0.1, text(
       size: 12pt,
-      fill: ink,
+      fill: shade.text,
       label,
     ))
   }

@@ -36,7 +36,7 @@
     cap: "round",
   ))
   line((0, 0), (l2, 0), stroke: (
-    paint: palette.red.line,
+    paint: palette.purple.line,
     thickness: 4pt,
     cap: "round",
   ))
@@ -45,8 +45,8 @@
     (0.3, -0.55),
     (0, -0.06),
     close: true,
-    fill: palette.gold.fill,
-    stroke: 1.2pt + palette.gold.line,
+    fill: palette.dark.fill,
+    stroke: 1.2pt + palette.dark.line,
   )
   circle((0, 0), radius: 0.08, fill: ink, stroke: 1pt + white)
   content((0.12, -0.05), anchor: "north-west", padding: 0.18, text(
@@ -61,17 +61,17 @@
     size: 14pt,
     fill: palette.blue.text,
   )[$arrow(V)_1$])
-  vec((l2, 0), (l2, v2), palette.red)
+  vec((l2, 0), (l2, v2), palette.purple)
   content((l2, v2), anchor: "west", padding: 0.15, text(
     size: 14pt,
-    fill: palette.red.text,
+    fill: palette.purple.text,
   )[$arrow(V)_2$])
 
   // Bras de levier
   let dim-y = 0.55
   for (x0, x1, shade, label) in (
     (-l1, 0, palette.blue, $arrow(L)_1$),
-    (0, l2, palette.red, $arrow(L)_2$),
+    (0, l2, palette.purple, $arrow(L)_2$),
   ) {
     line((x0, dim-y), (x1, dim-y), stroke: 1pt + shade.line, mark: (
       start: "stealth",
@@ -92,7 +92,7 @@
 
   // Relation
   content((-l1 / 2 + 0.6, -v1 + 0.2), anchor: "west", text(size: 14pt)[$
-    #text(fill: palette.blue.text)[$V_1$] / #text(fill: palette.red.text)[$V_2$]
-    = #text(fill: palette.blue.text)[$L_1$] / #text(fill: palette.red.text)[$L_2$]
+    #text(fill: palette.blue.text)[$V_1$] / #text(fill: palette.purple.text)[$V_2$]
+    = #text(fill: palette.blue.text)[$L_1$] / #text(fill: palette.purple.text)[$L_2$]
   $])
 })

@@ -6,12 +6,12 @@
 /// Décalage de profondeur de la perspective cavalière.
 #let depth = (0.4, 0.3)
 
-/// Couleurs de la barre (gris bleuté) et des masses (bleu).
+/// Couleurs de la barre (gris) et des masses (bleu).
 #let bar-shade = (
-  front: rgb("#b0bec5"),
-  top: rgb("#90a4ae"),
-  side: rgb("#cfd8dc"),
-  edge: rgb("#546e7a"),
+  front: palette.neutral.line.lighten(65%),
+  top: palette.neutral.line.lighten(50%),
+  side: palette.neutral.line.lighten(80%),
+  edge: palette.neutral.text,
 )
 #let mass-shade = (
   front: palette.blue.line,
@@ -63,13 +63,13 @@
     (x - size / 2, y - size),
     (x + size / 2, y - size),
     close: true,
-    fill: palette.gold.fill.darken(10%),
-    stroke: (paint: palette.gold.line, thickness: 1.2pt, join: "round"),
+    fill: palette.neutral.line,
+    stroke: (paint: palette.dark.fill, thickness: 1.2pt, join: "round"),
   )
 }
 
-/// Centre de masse.
+/// Centre de masse (grandeur clé : or).
 #let com(pos, radius: 0.13) = {
   import cetz.draw: *
-  circle(pos, radius: radius, fill: palette.blue.text, stroke: none)
+  circle(pos, radius: radius, fill: palette.gold.line, stroke: 0.6pt + palette.gold.text)
 }

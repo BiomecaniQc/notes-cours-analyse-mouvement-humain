@@ -5,8 +5,9 @@
 // Boulet de masse m lâché en (x_i, y_i) avec une vitesse v_i faisant un
 // angle θ avec l'horizontale. La vitesse se décompose en v_x_i (horizontale)
 // et v_y_i (verticale); la seule force est le poids W = m g.
-// Couleurs reprises dans la figure de trigonométrie qui suit :
-// horizontale/adjacent en vert, verticale/opposé en rouge, v_i/hypoténuse en or.
+// Couleurs : axe/composante x en rouge, axe/composante y en vert (convention
+// des axes), v_i (résultante) en or. Reprises dans la figure de trigonométrie
+// qui suit : adjacent en rouge, opposé en vert, hypoténuse en or.
 
 #cetz.canvas(length: 1cm, {
   import cetz.draw: *
@@ -41,11 +42,16 @@
   )[trajectoire])
 
   // Repère x O y
-  let axis(to) = line((0, 0), to, stroke: 1pt + ink, mark: (end: "stealth", fill: ink, stroke: ink, scale: 1.2))
-  axis((11.6, 0))
-  axis((0, 6.4))
-  content((11.6, 0), anchor: "north-east", padding: 0.15, text(size: 12pt, fill: ink, $x$))
-  content((0, 6.4), anchor: "north-east", padding: 0.15, text(size: 12pt, fill: ink, $y$))
+  let axis(to, shade) = line((0, 0), to, stroke: 1pt + shade.line, mark: (
+    end: "stealth",
+    fill: shade.line,
+    stroke: shade.line,
+    scale: 1.2,
+  ))
+  axis((11.6, 0), palette.red)
+  axis((0, 6.4), palette.green)
+  content((11.6, 0), anchor: "north-east", padding: 0.15, text(size: 12pt, fill: palette.red.text, $x$))
+  content((0, 6.4), anchor: "north-east", padding: 0.15, text(size: 12pt, fill: palette.green.text, $y$))
   content((0, 0), anchor: "north-east", padding: 0.15, text(size: 12pt, fill: ink, $O$))
 
   // Position initiale : guides vers les axes
@@ -81,11 +87,11 @@
     stroke: shade.line,
     scale: 1.3,
   ))
-  vector((px + vx, py), palette.green)
-  vector((px, py + vy), palette.red)
+  vector((px + vx, py), palette.red)
+  vector((px, py + vy), palette.green)
   vector(tip, palette.gold, width: 2.8pt)
-  content((px + vx, py), anchor: "north-west", padding: 0.12, text(size: 12pt, fill: palette.green.text, $v_x_i$))
-  content((px, py + vy), anchor: "east", padding: 0.15, text(size: 12pt, fill: palette.red.text, $v_y_i$))
+  content((px + vx, py), anchor: "north-west", padding: 0.12, text(size: 12pt, fill: palette.red.text, $v_x_i$))
+  content((px, py + vy), anchor: "east", padding: 0.15, text(size: 12pt, fill: palette.green.text, $v_y_i$))
   content(tip, anchor: "south-west", padding: 0.12, text(size: 12pt, fill: palette.gold.text, $arrow(v)_i$))
 
   // Poids

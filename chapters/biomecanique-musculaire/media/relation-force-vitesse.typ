@@ -9,7 +9,7 @@
 //   - excentrique : hyperbole qui tend vers 1,5 F_iso
 
 #let concentric = palette.blue
-#let eccentric = palette.gold
+#let eccentric = palette.orange
 
 #let k = 0.25 // courbure de l'hyperbole de Hill (a / F_iso)
 #let k-ecc = 0.08 // raideur de la montée excentrique
@@ -45,20 +45,22 @@
   circle(p(0, 1), radius: 0.07, fill: palette.dark.fill, stroke: none)
 
   // Axes
-  let axis-mark = (end: "stealth", fill: black)
+  let axis = palette.neutral
+  let axis-mark = (end: "stealth", fill: axis.line, stroke: axis.line)
   line(
     p(v-min - 0.05, 0),
     p(v-max + 0.12, 0),
-    stroke: 1.2pt + black,
+    stroke: 1.2pt + axis.line,
     mark: axis-mark,
   )
-  line(p(0, 0), p(0, f-ecc + 0.35), stroke: 1.2pt + black, mark: axis-mark)
+  line(p(0, 0), p(0, f-ecc + 0.35), stroke: 1.2pt + axis.line, mark: axis-mark)
   content(p(v-max + 0.12, 0), anchor: "west", padding: 0.12, align(left, text(
     size: 10pt,
+    fill: axis.text,
   )[Vitesse de\ raccourcissement]))
-  content(p(0, f-ecc + 0.35), anchor: "west", padding: 0.12)[Force]
+  content(p(0, f-ecc + 0.35), anchor: "west", padding: 0.12, text(fill: axis.text)[Force])
   content(p(0, 0), anchor: "north", padding: 0.12)[$0$]
-  line(p(v-max, 0), (rel: (0, -0.12)), stroke: 1pt + black)
+  line(p(v-max, 0), (rel: (0, -0.12)), stroke: 1pt + axis.line)
   content(p(v-max, 0), anchor: "north", padding: 0.18)[$V_max$]
 
   // Zones

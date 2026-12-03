@@ -157,7 +157,7 @@ $
   <_Toc82333059>Tableau VIII.2. _Calcul d'une impulsion à partir des données de force_
 
   #{
-    let hide(body) = table.cell()[#text(fill: luma(70%), body)]
+    let hide(body) = table.cell()[#text(fill: palette.neutral.line.lighten(50%), body)]
 
     set math.frac(style: "horizontal")
 

@@ -5,7 +5,7 @@
 // Pendule (système conservatif) : le boulet, lâché sans vitesse, passe par
 // cinq positions. Sous chacune, une barre empilée donne l'énergie potentielle
 // de pesanteur (rouge, proportionnelle à la hauteur) et l'énergie cinétique
-// (vert, le reste); leur somme, l'énergie totale, reste constante.
+// (vert, le reste); leur somme, l'énergie totale (or), reste constante.
 
 #let length = 3.6
 #let theta-max = 50deg
@@ -93,13 +93,13 @@
   }
   // Énergie totale constante
   line((-3.4, y-bar + total-h), (3.4, y-bar + total-h), stroke: (
-    paint: ink,
+    paint: palette.gold.line,
     thickness: 0.8pt,
     dash: "dashed",
   ))
   content((3.4, y-bar + total-h), anchor: "west", padding: 0.1, text(
     size: 11pt,
-    fill: ink,
+    fill: palette.gold.text,
   )[$E_"T"$ constante])
 
   // Légende

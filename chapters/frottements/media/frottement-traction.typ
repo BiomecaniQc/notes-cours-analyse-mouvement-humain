@@ -29,7 +29,7 @@
   line((0, 0), (x-max + 0.4, 0), stroke: 0.9pt + ink, mark: arrow-mark)
   line((0, 0), (0, 4.6), stroke: 0.9pt + ink, mark: arrow-mark)
   content((x-max + 0.4, 0), anchor: "north-east", padding: 0.12, text(size: 11pt, fill: ink)[force de traction (#unit[N])])
-  content((0, 4.6), anchor: "south-west", padding: 0.08, text(size: 11pt, fill: friction.text)[force de frottement (#unit[N])])
+  content((0, 4.6), anchor: "south-west", padding: 0.08, text(size: 11pt, fill: ink)[force de frottement (#unit[N])])
 
   // Seuils sur l'axe vertical
   let guide = (paint: ink.transparentize(50%), thickness: 0.6pt, dash: "dashed")

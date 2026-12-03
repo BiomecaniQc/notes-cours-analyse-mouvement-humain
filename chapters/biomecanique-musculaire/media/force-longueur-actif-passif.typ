@@ -6,10 +6,12 @@
 // inversé autour de L_0), composante passive (tissus conjonctifs, exponentielle
 // avec l'étirement) et leur somme. La courbe totale est calculée comme la
 // somme des deux autres.
+// Couleurs : actif en vert, passif en bleu, total (la somme, résultat) en or;
+// axes du graphique en gris neutre.
 
 #let active-color = palette.green
 #let passive-color = palette.blue
-#let total-color = palette.dark.fill
+#let total-color = palette.gold
 
 // Longueur relative (L / L_0) et force relative (force active maximale = 1)
 #let (l-min, l-max) = (0.35, 1.75)
@@ -44,11 +46,12 @@
     }
 
     // Axes
-    let axis-mark = (end: "stealth", fill: black)
-    line(p(l-min, 0), (x0 + width + 0.3, 0), stroke: 1.2pt + black, mark: axis-mark)
-    line(p(l-min, 0), (x0, height + 0.3), stroke: 1.2pt + black, mark: axis-mark)
-    content((x0 + width + 0.3, 0), anchor: "north-east", padding: 0.12)[Longueur]
-    content((x0, height + 0.3), anchor: "east", padding: 0.1)[Force]
+    let axis = palette.neutral
+    let axis-mark = (end: "stealth", fill: axis.line, stroke: axis.line)
+    line(p(l-min, 0), (x0 + width + 0.3, 0), stroke: 1.2pt + axis.line, mark: axis-mark)
+    line(p(l-min, 0), (x0, height + 0.3), stroke: 1.2pt + axis.line, mark: axis-mark)
+    content((x0 + width + 0.3, 0), anchor: "north-east", padding: 0.12, text(fill: axis.text)[Longueur])
+    content((x0, height + 0.3), anchor: "east", padding: 0.1, text(fill: axis.text)[Force])
     content((x0 + width / 2, height + 0.55), anchor: "south", title)
   }
 
@@ -66,10 +69,10 @@
     (
       (active, (paint: active-color.line, thickness: 1.2pt, dash: "dashed")),
       (passive, (paint: passive-color.line, thickness: 1.2pt, dash: "dashed")),
-      (total, 2pt + total-color),
+      (total, 2pt + total-color.line),
     ),
     labels: (
-      ((1.3, 1.05), "south", text(fill: total-color)[Total]),
+      ((1.3, 1.05), "south", text(fill: total-color.text, weight: "semibold")[Total]),
     ),
   )
 })

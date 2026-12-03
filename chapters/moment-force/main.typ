@@ -104,7 +104,7 @@ En rapport avec le produit vectoriel, le moment d'une force est soit positif soi
 
   #figure(
     scaled-include(path("media/signe-moments.typ"), width: 80%),
-    caption: [Le signe des moments de forces extérieures dépend du sens dans lequel elles feraient tourner l'objet autour de $O$ (bleu : positif; rouge : négatif).],
+    caption: [Le signe des moments de forces extérieures dépend du sens dans lequel elles feraient tourner l'objet autour de $O$ (bleu : positif; orange : négatif).],
   )
 ]
 
@@ -119,7 +119,7 @@ Elle est opposée à la somme des deux autres.
 )
 
 On remarque que la résistance provoque un moment de force positif calculé au point d'appui ($O$) alors que la force motrice entraîne un moment négatif.
-Comme la réaction (force positive représentée en violet) est appliquée en $O$, son bras de levier est nul et par conséquent son moment vaut zéro.
+Comme la réaction (force positive représentée en or) est appliquée en $O$, son bras de levier est nul et par conséquent son moment vaut zéro.
 
 #figure(
   scaled-include(path("media/levier-vitesses.typ"), width: 55%),

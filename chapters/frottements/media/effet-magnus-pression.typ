@@ -11,7 +11,7 @@
 // vers les basses pressions, donc vers la gauche; en réaction, l'air est
 // dévié vers la droite derrière le ballon.
 // Mêmes conventions que la figure de l'aile : écoulement et « − » en bleu,
-// « + » en rouge, force en gris; rotation en rouge comme pour le coup franc.
+// « + » en rouge, force en vert (comme la portance); rotation en rouge comme pour le coup franc.
 
 #let radius = 1.2
 #let (y-top, y-bottom) = (4.2, -4.2)
@@ -66,7 +66,7 @@
   content((0.1, 2.2), anchor: "west", text(size: 12pt, fill: flow.text)[$arrow(v)_"ballon"$])
 
   // Force de Magnus : des hautes vers les basses pressions
-  line((0, 0), (-2.9, 0), stroke: 3pt + palette.neutral.line, mark: (end: "stealth", fill: palette.neutral.line, stroke: palette.neutral.line, scale: 1.2))
-  content((-2.9, 0), anchor: "east", padding: 0.1, box(fill: white, inset: 3pt, text(size: 11pt, weight: "semibold", fill: palette.neutral.text, align(right)[force \ de Magnus])))
+  line((0, 0), (-2.9, 0), stroke: 3pt + palette.green.line, mark: (end: "stealth", fill: palette.green.line, stroke: palette.green.line, scale: 1.2))
+  content((-2.9, 0), anchor: "east", padding: 0.1, box(fill: white, inset: 3pt, text(size: 11pt, weight: "semibold", fill: palette.green.text, align(right)[force \ de Magnus])))
   circle((0, 0), radius: 0.07, fill: ink, stroke: 1pt + white)
 })

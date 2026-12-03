@@ -33,9 +33,15 @@
   ms: _from-mm(123, 34.5),
 )
 
-#let _segment-color = palette.red.line
-#let _com-color = palette.blue.line
-#let _projection-color = palette.green.line
+// Segments et articulations : orange (étapes de calcul); centres de masse : grandeur clé (or);
+// projections : x en rouge, y en vert; vecteur position : bleu. Les axes
+// restent noirs, comme ceux imprimés sur l'image.
+#let _segment-color = palette.orange.line // étapes de calcul (segments)
+#let _com-color = palette.gold.line
+#let _x-color = palette.red
+#let _y-color = palette.green
+#let _position-color = palette.blue.line
+#let _axis-color = palette.dark.line
 
 /// Dessine l'image (rognée à `crop`, en pixels) à la hauteur `height`, puis
 /// les annotations `draw(p)`, où `p(x, y)` convertit des pixels de l'image en
@@ -83,12 +89,14 @@
   circle(p(pos), radius: radius, fill: _com-color, stroke: 1pt + white)
 }
 
-// Projections d'un point sur les axes d'origine `origin`
+// Projections d'un point sur les axes d'origine `origin` : chaque trait prend
+// la couleur de la coordonnée qu'il indique sur l'axe (le trait horizontal
+// mène à y : vert; le trait vertical mène à x : rouge)
 #let _projection(p, pos, origin) = {
   import cetz.draw: *
-  let style = (paint: _projection-color, thickness: 1pt, dash: "dashed")
-  line(p(pos), p((origin.at(0), pos.at(1))), stroke: style)
-  line(p(pos), p((pos.at(0), origin.at(1))), stroke: style)
+  let style(shade) = (paint: shade.line, thickness: 1pt, dash: "dashed")
+  line(p(pos), p((origin.at(0), pos.at(1))), stroke: style(_y-color))
+  line(p(pos), p((pos.at(0), origin.at(1))), stroke: style(_x-color))
 }
 
 /// Image vierge, pour l'exercice.
@@ -110,16 +118,16 @@
 
     // Repère local
     let axis-style = (
-      stroke: 1.5pt + black,
-      mark: (end: "stealth", fill: black, scale: 1.2),
+      stroke: 1.5pt + _axis-color,
+      mark: (end: "stealth", fill: _axis-color, scale: 1.2),
     )
     line(p(origin), p((origin.at(0), 60)), ..axis-style)
     line(p(origin), p((570, origin.at(1))), ..axis-style)
     content(p((origin.at(0) - 12, com.at(1))), anchor: "east", text(
-      fill: _projection-color,
+      fill: _y-color.text,
     )[$y$])
     content(p((com.at(0), origin.at(1) + 10)), anchor: "north", text(
-      fill: _projection-color,
+      fill: _x-color.text,
     )[$x$])
 
     _projection(p, com, origin)
@@ -138,7 +146,7 @@
 
   // Vecteur position du centre de masse des membres inférieurs et projections
   _projection(p, _com.mi, _origin)
-  line(p(_origin), p(_com.mi), stroke: 1.5pt + _projection-color)
+  line(p(_origin), p(_com.mi), stroke: 1.5pt + _position-color)
 
   _segment(p, _hip, _ankle)
   _segment(p, _shoulder, _hip)

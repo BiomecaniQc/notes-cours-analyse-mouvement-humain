@@ -36,8 +36,8 @@
   content(add(m, polar(r + 0.22, -force-angle / 2)), text(size: 11pt, fill: ink)[$theta$])
 
   // Force F
-  line(m, tip, stroke: 2.6pt + palette.red.line, mark: (end: "stealth", fill: palette.red.line, stroke: palette.red.line, scale: 1.2))
-  content(tip, anchor: "north-west", padding: 0.08, text(size: 13pt, fill: palette.red.text)[$arrow(F)$])
+  line(m, tip, stroke: 2.6pt + palette.blue.line, mark: (end: "stealth", fill: palette.blue.line, stroke: palette.blue.line, scale: 1.2))
+  content(tip, anchor: "north-west", padding: 0.08, text(size: 13pt, fill: palette.blue.text)[$arrow(F)$])
 
   // Points
   for (p, name, anchor) in ((o, $O$, "east"), (m, $M$, "south-west")) {
@@ -54,8 +54,8 @@
 // 1. Bras de levier réel
 #let lever = panel(
   [① Bras de levier réel],
-  [$norm(arrow(M)) = #text(fill: palette.green.text)[$d$] dot norm(arrow(F))$ \
-    #text(size: 11pt)[avec #text(fill: palette.green.text)[$d = norm(arrow(O M)) dot abs(sin theta)$]]],
+  [$norm(arrow(M)) = #text(fill: palette.gold.text)[$d$] dot norm(arrow(F))$ \
+    #text(size: 11pt)[avec #text(fill: palette.gold.text)[$d = norm(arrow(O M)) dot abs(sin theta)$]]],
   (o, m, u, tip, polar, add) => {
     import cetz.draw: *
     let ink = palette.neutral.text
@@ -63,20 +63,20 @@
     let k = -om * u.at(0) // projection de O sur la droite : H = M + k·u
     let h = add(m, u.map(c => c * k))
     line(add(m, u.map(c => c * (k - 0.6))), add(m, u.map(c => c * (force + 0.6))), stroke: (
-      paint: palette.red.line.transparentize(40%),
+      paint: palette.blue.line.transparentize(40%),
       thickness: 0.8pt,
       dash: "dashed",
     ))
     content(add(m, u.map(c => c * (k - 0.6))), anchor: "south", padding: 0.08, text(
       size: 9pt,
-      fill: palette.red.text,
+      fill: palette.blue.text,
       style: "italic",
     )[droite d'action])
     // Distance perpendiculaire d
-    line(o, h, stroke: (paint: palette.green.line, thickness: 2.6pt, cap: "round"))
+    line(o, h, stroke: (paint: palette.gold.line, thickness: 2.6pt, cap: "round"))
     content(((o.at(0) + h.at(0)) / 2, (o.at(1) + h.at(1)) / 2), anchor: "south-east", padding: 0.1, text(
       size: 14pt,
-      fill: palette.green.text,
+      fill: palette.gold.text,
       weight: "bold",
     )[$d$])
     let q = 0.22

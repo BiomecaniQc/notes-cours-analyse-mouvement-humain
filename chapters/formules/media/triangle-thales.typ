@@ -4,7 +4,7 @@
 
 // Théorème de Thalès : deux triangles rectangles emboîtés partageant l'angle θ
 // en A, avec (BC) ∥ (DE). Mêmes couleurs que le triangle de trigonométrie :
-// adjacent (vert), opposé (rouge), hypoténuse (or). Le petit triangle ABC est
+// adjacent (rouge), opposé (vert), hypoténuse (or). Le petit triangle ABC est
 // en teinte soutenue, le grand triangle ADE en teinte pâle.
 
 #cetz.canvas(length: 1cm, {
@@ -44,11 +44,11 @@
   // Côtés : grand triangle (pâle) puis petit triangle (soutenu) par-dessus
   let side(from, to, paint) = line(from, to, stroke: (paint: paint, thickness: 3pt, cap: "round"))
   let pale(shade) = shade.line.lighten(55%)
-  side(a, e, pale(palette.green))
-  side(e, d, pale(palette.red))
+  side(a, e, pale(palette.red))
+  side(e, d, pale(palette.green))
   side(a, d, pale(palette.gold))
-  side(a, c, palette.green.line)
-  side(c, b, palette.red.line)
+  side(a, c, palette.red.line)
+  side(c, b, palette.green.line)
   side(a, b, palette.gold.line)
 
   // Parallélisme de (BC) et (DE)

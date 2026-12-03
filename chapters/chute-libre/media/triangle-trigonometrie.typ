@@ -3,7 +3,7 @@
 
 
 // Triangle rectangle en C, angle θ en A. Mêmes couleurs que la
-// décomposition de la vitesse : adjacent (vert) ↔ v_x, opposé (rouge) ↔ v_y,
+// décomposition de la vitesse : adjacent (rouge) ↔ v_x, opposé (vert) ↔ v_y,
 // hypoténuse (or) ↔ v_i.
 
 #cetz.canvas(length: 1cm, {
@@ -32,14 +32,14 @@
 
   // Côtés
   let side(from, to, shade) = line(from, to, stroke: (paint: shade.line, thickness: 3pt, cap: "round"))
-  side(a, c, palette.green)
-  side(c, b, palette.red)
+  side(a, c, palette.red)
+  side(c, b, palette.green)
   side(a, b, palette.gold)
 
-  content((3, 0), anchor: "north", padding: 0.2, text(size: 12pt, fill: palette.green.text, weight: "semibold")[côté adjacent])
+  content((3, 0), anchor: "north", padding: 0.2, text(size: 12pt, fill: palette.red.text, weight: "semibold")[côté adjacent])
   content((6, 1.8), anchor: "south", padding: 0.2, angle: -90deg, text(
     size: 12pt,
-    fill: palette.red.text,
+    fill: palette.green.text,
     weight: "semibold",
   )[côté opposé])
   content((3, 1.8), anchor: "south", padding: 0.15, angle: theta, text(

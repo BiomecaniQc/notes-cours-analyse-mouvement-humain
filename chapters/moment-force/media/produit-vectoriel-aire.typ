@@ -17,7 +17,7 @@
 
 #let equation = text(size: 15pt)[$
   norm(arrow(C)) = norm(arrow(A)) dot norm(arrow(B)) dot abs(sin theta)
-  = #text(fill: palette.green.text)[aire du parallélogramme]
+  = #text(fill: palette.gold.text)[aire du parallélogramme]
 $]
 
 #let panel(title, angle) = cetz.canvas(length: 1cm, {
@@ -31,8 +31,8 @@ $]
   let b = polar(len-b, angle)
 
   // Parallélogramme : son aire vaut ‖C‖
-  line(o, a, add(a, b), b, close: true, fill: palette.green.fill, stroke: (
-    paint: palette.green.line,
+  line(o, a, add(a, b), b, close: true, fill: palette.gold.fill, stroke: (
+    paint: palette.gold.line,
     thickness: 0.8pt,
     dash: "dashed",
   ))
@@ -42,7 +42,7 @@ $]
   let x-label = if angle == 90deg { len-a / 2 } else if angle < 90deg {
     (bx + len-a + bx / 2) / 2
   } else { (len-a + bx) / 2 + 0.7 }
-  content((x-label, by / 2), text(size: 13pt, fill: palette.green.text, $norm(arrow(C))$))
+  content((x-label, by / 2), text(size: 13pt, fill: palette.gold.text, $norm(arrow(C))$))
 
   // Hauteur ‖B‖·|sin θ| (le pied tombe hors de A si θ > 90°)
   let foot = (b.at(0), 0)
@@ -58,17 +58,17 @@ $]
   // Angle θ
   let r = 0.38
   let arc = range(0, 21).map(i => polar(r, angle * i / 20))
-  line(o, ..arc, close: true, fill: palette.gold.fill, stroke: none)
-  line(..arc, stroke: 0.8pt + palette.gold.line)
-  content(polar(r + 0.22, angle / 2), text(size: 11pt, fill: palette.gold.text)[$theta$])
+  line(o, ..arc, close: true, fill: palette.neutral.fill.darken(12%), stroke: none)
+  line(..arc, stroke: 0.8pt + palette.neutral.line)
+  content(polar(r + 0.22, angle / 2), text(size: 11pt, fill: ink)[$theta$])
 
   // Vecteurs
   let vector(to, shade, label, anchor) = {
     line(o, to, stroke: 2.4pt + shade.line, mark: (end: "stealth", fill: shade.line, stroke: shade.line, scale: 1.1))
     content(to, anchor: anchor, padding: 0.12, text(size: 13pt, fill: shade.text, label))
   }
-  vector(a, palette.blue, $arrow(A)$, "north")
-  vector(b, palette.red, $arrow(B)$, if angle > 90deg { "south-east" } else { "south-west" })
+  vector(a, palette.red, $arrow(A)$, "north")
+  vector(b, palette.green, $arrow(B)$, if angle > 90deg { "south-east" } else { "south-west" })
   circle(o, radius: 0.06, fill: ink, stroke: none)
 
   // Titre, et même hauteur pour tous (la largeur suit le dessin)

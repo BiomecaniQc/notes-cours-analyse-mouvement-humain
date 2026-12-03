@@ -7,8 +7,8 @@
   import cetz.draw: *
 
   let size = 5
-  let red = palette.red.line
-  let arrow-mark = (end: "stealth", fill: red, stroke: red, scale: 0.9)
+  let rotation-color = palette.orange.line // rotations et axes de rotation
+  let arrow-mark = (end: "stealth", fill: rotation-color, stroke: rotation-color, scale: 0.9)
 
   // Dessine un mannequin dont le centre de masse tombe en `com`
   let place(pose, view, com, name) = {
@@ -32,22 +32,22 @@
       stop: 15deg,
       radius: 0.45,
       anchor: "origin",
-      stroke: 2.5pt + red,
+      stroke: 2.5pt + rotation-color,
       mark: arrow-mark,
     )
-    circle(com, radius: 0.09, fill: red, stroke: none)
+    circle(com, radius: 0.09, fill: rotation-color, stroke: none)
   }
 
   // Rotation autour d'un axe vertical passant par `com`
   let spin(com, top, bottom) = {
-    line((com.at(0), bottom), (com.at(0), top), stroke: 1.2pt + red)
+    line((com.at(0), bottom), (com.at(0), top), stroke: 1.2pt + rotation-color)
     arc(
       (com.at(0), top - 0.15),
       start: 200deg,
       delta: 300deg,
       radius: (0.3, 0.1),
       anchor: "origin",
-      stroke: 1.8pt + red,
+      stroke: 1.8pt + rotation-color,
       mark: arrow-mark,
     )
   }

@@ -7,6 +7,8 @@
 //      norme, et font entre elles l'angle Δθ balayé par le rayon;
 //   2. ramenées au point k, leur différence Δv pointe vers le centre :
 //      l'accélération a_R = Δv / Δt est centripète.
+// Couleurs des instants successifs : k - 1 en bleu, k en neutre, k + 1 en
+// violet (comme dans salto-sequence.typ); a_R (résultat) en or.
 
 #let (theta-before, theta-k, theta-after) = (-25deg, 15deg, 55deg)
 
@@ -47,8 +49,8 @@
   line(c1, ..arc(c1, 0.8, theta-before, theta-after), close: true, fill: palette.gold.fill, stroke: none)
   content(add(c1, polar(1.1, theta-k)), text(size: 12pt, fill: palette.gold.text)[$Delta theta$])
   for (a, shade, k, anchor) in (
-    (theta-before, palette.red, $k - 1$, "west"),
-    (theta-after, palette.green, $k + 1$, "south-east"),
+    (theta-before, palette.blue, $k - 1$, "west"),
+    (theta-after, palette.purple, $k + 1$, "south-east"),
   ) {
     let p = add(c1, polar(r, a))
     line(c1, p, stroke: guide)
@@ -69,8 +71,8 @@
   // Rappel de ① en estompé : les vitesses d'origine en k - 1 et k + 1,
   // reliées par des pointillés à leurs copies déplacées en k
   for (a, shade, k, anchor) in (
-    (theta-before, palette.red, $k - 1$, "west"),
-    (theta-after, palette.green, $k + 1$, "south-east"),
+    (theta-before, palette.blue, $k - 1$, "west"),
+    (theta-after, palette.purple, $k + 1$, "south-east"),
   ) {
     let p = add(c2, polar(r, a))
     let faded = shade.line.transparentize(60%)
@@ -93,11 +95,11 @@
   line(pk, ..arc(pk, 0.65, theta-before + 90deg, theta-after + 90deg), close: true, fill: palette.gold.fill, stroke: none)
   content(add(pk, polar(0.95, theta-k + 90deg)), text(size: 11pt, fill: palette.gold.text)[$Delta theta$])
 
-  line(pk, tip-before, ..vec-stroke(palette.red))
-  line(pk, tip-after, ..vec-stroke(palette.green))
-  content(tip-before, anchor: "west", padding: 0.12, text(size: 12pt, fill: palette.red.text, v-label($k - 1$)))
+  line(pk, tip-before, ..vec-stroke(palette.blue))
+  line(pk, tip-after, ..vec-stroke(palette.purple))
+  content(tip-before, anchor: "west", padding: 0.12, text(size: 12pt, fill: palette.blue.text, v-label($k - 1$)))
   // au milieu du vecteur, côté intérieur : sa pointe tombe sur le cercle
-  content(((pk.at(0) + tip-after.at(0)) / 2, (pk.at(1) + tip-after.at(1)) / 2), anchor: "north-east", padding: 0.1, text(size: 12pt, fill: palette.green.text, v-label($k + 1$)))
+  content(((pk.at(0) + tip-after.at(0)) / 2, (pk.at(1) + tip-after.at(1)) / 2), anchor: "north-east", padding: 0.1, text(size: 12pt, fill: palette.purple.text, v-label($k + 1$)))
 
   // Δv : de la pointe de v_(k-1) à celle de v_(k+1)
   line(tip-before, tip-after, stroke: 2.2pt + palette.dark.line, mark: (
@@ -115,10 +117,10 @@
 
   // Accélération centripète, même direction que Δv, vers le centre
   let dv = (tip-after.at(0) - tip-before.at(0), tip-after.at(1) - tip-before.at(1))
-  line(pk, add(pk, dv), ..vec-stroke(palette.blue))
+  line(pk, add(pk, dv), ..vec-stroke(palette.gold))
   content(add(pk, dv), anchor: "north-east", padding: 0.1, text(
     size: 12pt,
-    fill: palette.blue.text,
+    fill: palette.gold.text,
   )[$arrow(a)_R = display((Delta arrow(v)) / (Delta t))$])
   circle(pk, radius: 0.08, fill: ink, stroke: 1pt + white)
   content(pk, anchor: "north-west", padding: 0.12, text(size: 12pt, fill: ink)[$k$])

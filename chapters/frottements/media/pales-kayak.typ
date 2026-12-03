@@ -9,7 +9,7 @@
 // (perpendiculaire à la vitesse) se combinent en une force propulsive
 // dirigée vers l'avant.
 // Mêmes couleurs que la figure portance/traînée : traînée en rouge, portance
-// en gris, résultante en or; vitesse de la pale en bleu (déplacement).
+// en vert, résultante en or; vitesse de la pale en bleu (déplacement).
 
 #let force-len = 1.9 // norme de la force propulsive
 // Pale creuse : direction de sa vitesse (vers l'arrière et l'extérieur)
@@ -87,8 +87,8 @@
   line(tip(o, scaled(drag-dir, drag)), tip(o, (0, force-len)), tip(o, scaled(lift-dir, lift)), stroke: guide)
   vec(o, scaled(drag-dir, drag), palette.red)
   content(tip(o, scaled(drag-dir, drag)), anchor: "east", padding: 0.12, text(size: 11pt, fill: palette.red.text)[traînée])
-  vec(o, scaled(lift-dir, lift), palette.neutral)
-  content(tip(o, scaled(lift-dir, lift)), anchor: "west", padding: 0.12, text(size: 11pt, fill: palette.neutral.text)[portance])
+  vec(o, scaled(lift-dir, lift), palette.green)
+  content(tip(o, scaled(lift-dir, lift)), anchor: "west", padding: 0.12, text(size: 11pt, fill: palette.green.text)[portance])
   vec(o, (0, force-len), palette.gold, width: 3pt)
   content(tip(o, (0, force-len)), anchor: "south", padding: 0.12, text(size: 11pt, weight: "semibold", fill: palette.gold.text)[force propulsive])
   content((b.at(0), -3.4), anchor: "north", text(size: 11pt, weight: "semibold", fill: ink)[Pale creuse])

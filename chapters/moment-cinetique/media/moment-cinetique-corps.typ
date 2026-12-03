@@ -13,10 +13,10 @@
 #let sym = moment-cinetique.symbol
 // display() : sinon le texte sous les accolades est réduit (taille indice)
 #let equation = text(size: 14pt)[$
-  #sym _O = sum_(k=1)^n (
-    underbrace(#text(fill: palette.green.text)[$I_k omega_k$], display(#text(size: 12pt, fill: palette.green.text)[#moment-cinetique.Name]))
+  #text(fill: palette.gold.text)[$#sym _O$] = sum_(k=1)^n (
+    underbrace(#text(fill: palette.orange.text)[$I_k omega_k$], display(#text(size: 12pt, fill: palette.orange.text)[#moment-cinetique.Name]))
     + underbrace(
-      #text(fill: palette.red.text)[$arrow(O G_k)$] and #text(fill: palette.gold.text)[$(m_k arrow(v)_k)$],
+      #text(fill: palette.blue.text)[$arrow(O G_k)$] and #text(fill: palette.purple.text)[$(m_k arrow(v)_k)$],
       display(#text(size: 12pt)[moment de sa quantité de mouvement])
     )
   )
@@ -88,14 +88,14 @@ $]
   let o = (0, 0.1)
 
   // Contributions du segment k
-  arrow-line(o, g, palette.red)
+  arrow-line(o, g, palette.blue)
   content(
     ((o.at(0) + g.at(0)) / 2, (o.at(1) + g.at(1)) / 2),
     anchor: "north-west",
     padding: 0.12,
     text(
       size: 13pt,
-      fill: palette.red.text,
+      fill: palette.blue.text,
     )[$arrow(O G_k)$],
   )
   // Le bras tourne autour de l'épaule : la vitesse de G_k est perpendiculaire
@@ -103,15 +103,15 @@ $]
   let arm = (hand.at(0) - shoulder.at(0), hand.at(1) - shoulder.at(1))
   let v-dir = unit((-arm.at(1), arm.at(0)))
   let v-tip = add(g, v-dir.map(c => c * 1.5))
-  arrow-line(g, v-tip, palette.gold)
+  arrow-line(g, v-tip, palette.purple)
   content(v-tip, anchor: "south-east", padding: 0.08, text(
     size: 13pt,
-    fill: palette.gold.text,
+    fill: palette.purple.text,
   )[$m_k arrow(v)_k$])
-  rotation(g, 0.42, -40deg, 290deg, palette.green)
+  rotation(g, 0.42, -40deg, 290deg, palette.orange)
   content(add(g, (0.5, -0.45)), anchor: "west", text(
     size: 13pt,
-    fill: palette.green.text,
+    fill: palette.orange.text,
   )[$I_k omega_k$])
 
   // Points
@@ -121,7 +121,7 @@ $]
     weight: "bold",
     fill: ink,
   )[$G_k$])
-  circle(o, radius: 0.1, fill: palette.gold.line, stroke: 1pt + white)
+  circle(o, radius: 0.1, fill: ink, stroke: 1pt + white)
   content(o, anchor: "east", padding: 0.15, text(
     size: 13pt,
     weight: "bold",

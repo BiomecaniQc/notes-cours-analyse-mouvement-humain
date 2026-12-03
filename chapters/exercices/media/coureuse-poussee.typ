@@ -7,7 +7,8 @@
 // figure d'origine) : tronc penché vers l'avant, jambe d'appui tendue derrière
 // le corps (pied au sol), jambe avant fléchie et levée, bras opposés aux
 // jambes. La poussée verticale au sol (1000 N) part de la pointe du pied
-// d'appui. Ce n'est pas un axe : vecteur en or.
+// d'appui. Force normale verticale (donnée de l'énoncé, le long de l'axe y) :
+// vecteur en vert.
 
 #let size = 4
 #let lean = 25deg // inclinaison du corps vers l'avant
@@ -49,7 +50,7 @@
   mannequin(size: size, origin: origin, view: view, pose: pose, sex: "female", color: rgb("#5c6bc0").lighten(25%))
 
   // Poussée verticale au sol, depuis la pointe du pied d'appui
-  let force = palette.gold
+  let force = palette.green
   let top = (toe.at(0), 1.0 * size)
   line(toe, top, stroke: 2.6pt + force.line, mark: (end: "stealth", fill: force.line))
   content(top, anchor: "east", padding: 0.15, text(size: 13pt, fill: force.text)[#qty[1000][N]])

@@ -12,7 +12,7 @@
   // `written` : durée telle qu'écrite dans le texte
   let athletes = (
     (force: 650, duration: 0.300, written: "0.300", shade: palette.blue, name: [Athlète 1]),
-    (force: 1500, duration: 0.130, written: "0.130", shade: palette.green, name: [Athlète 2]),
+    (force: 1500, duration: 0.130, written: "0.130", shade: palette.purple, name: [Athlète 2]),
   )
   let at(t, f) = (t * sx, f * sy)
 
@@ -28,7 +28,7 @@
   }
 
   // Axes
-  let axis(to) = line(at(0, 0), to, stroke: 1.2pt + black, mark: (end: "stealth", fill: black))
+  let axis(to) = line(at(0, 0), to, stroke: 1.2pt + palette.neutral.text, mark: (end: "stealth", fill: palette.neutral.text))
   axis(at(t-max, 0))
   axis(at(0, f-max))
   content(at(t-max, 0), anchor: "south-east", padding: 0.15)[Temps $[#unit[s]]$]

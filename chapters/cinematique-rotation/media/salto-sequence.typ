@@ -30,10 +30,11 @@
   1439,
 )
 // Les images 6, 7 et 8 : l'exemple k = 7 du texte
+// (mêmes couleurs que acceleration-centripete.typ : k - 1 bleu, k neutre, k + 1 violet)
 #let frames = (
   (615, 692, [$k - 1$], palette.blue),
-  (692, 770, [$k$], palette.gold),
-  (770, 860, [$k + 1$], palette.red),
+  (692, 770, [$k$], palette.neutral),
+  (770, 860, [$k + 1$], palette.purple),
 )
 
 #cetz.canvas(length: 1cm, {

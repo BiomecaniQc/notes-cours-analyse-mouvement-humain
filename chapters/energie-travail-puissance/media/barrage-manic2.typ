@@ -71,13 +71,13 @@
   let guide = (paint: ink.transparentize(45%), thickness: 0.6pt, dash: "dotted")
   line((c.at(0) + side / 2, y-cube), (x-dim + 0.2, y-cube), stroke: guide)
   line((turbine.at(0) + 0.35, 0), (x-dim + 0.2, 0), stroke: guide)
-  line((x-dim, 0), (x-dim, y-cube), stroke: 1.2pt + palette.red.line, mark: (
+  line((x-dim, 0), (x-dim, y-cube), stroke: 1.2pt + palette.neutral.line, mark: (
     start: "stealth",
     end: "stealth",
-    fill: palette.red.line,
-    stroke: palette.red.line,
+    fill: palette.neutral.line,
+    stroke: palette.neutral.line,
   ))
-  content((x-dim, y-cube / 2), anchor: "west", padding: 0.15, text(size: 16pt, fill: palette.red.text)[$h = #qty[70][m]$])
+  content((x-dim, y-cube / 2), anchor: "west", padding: 0.15, text(size: 16pt, fill: palette.neutral.text)[$h = #qty[70][m]$])
   content((x-dim, 0), anchor: "north-west", padding: (top: 0.15, left: 0.1), text(
     size: 13pt,
     fill: ink,

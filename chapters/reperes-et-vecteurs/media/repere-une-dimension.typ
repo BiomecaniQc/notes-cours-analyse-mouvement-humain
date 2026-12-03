@@ -86,11 +86,11 @@
     )
   }
 
-  // Axe O – Q
+  // Axe O – Q (axe x : rouge)
   line(
     (0, 0),
     (x-q, 0),
-    stroke: (paint: ink, thickness: 0.8pt, dash: "dashed"),
+    stroke: (paint: palette.red.line, thickness: 0.8pt, dash: "dashed"),
   )
   circle((0, 0), radius: 0.07, fill: ink, stroke: none)
   circle((x-q, 0), radius: 0.07, fill: ink, stroke: none)
@@ -107,15 +107,15 @@
   line(
     (0, 0),
     (1, 0),
-    stroke: 1.6pt + palette.dark.line,
+    stroke: 1.6pt + palette.red.line,
     mark: (
       end: "stealth",
-      fill: palette.dark.line,
-      stroke: palette.dark.line,
+      fill: palette.red.line,
+      stroke: palette.red.line,
       scale: 1.2,
     ),
   )
-  content((1, -0.12), anchor: "north", text(size: 11pt, $arrow(x)$))
+  content((1, -0.12), anchor: "north", text(size: 11pt, fill: palette.red.text, $arrow(x)$))
 
   // Voitures : (position en km, voie, vitesse algébrique, sens du véhicule)
   let cars = (
@@ -132,7 +132,7 @@
       lane: 1.25,
       v: 100,
       facing: 1,
-      shade: palette.red,
+      shade: palette.purple,
       label: $arrow(V)_B$,
     ),
     (
@@ -140,7 +140,7 @@
       lane: 0.35,
       v: -10,
       facing: 1,
-      shade: palette.green,
+      shade: palette.orange,
       label: $arrow(V)_C$,
     ),
   )

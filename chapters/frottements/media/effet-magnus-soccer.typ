@@ -8,7 +8,7 @@
 // ralentissant, sa trajectoire s'incurve vers la gauche (étape laminaire :
 // effet Magnus plus marqué) et contourne le mur pour entrer dans le but.
 // Sans rotation, il continuerait tout droit (en pointillé) et manquerait le but.
-// Trajectoire en bleu (déplacement), force de Magnus en gris (comme la portance).
+// Trajectoire en bleu (déplacement), force de Magnus en vert (comme la portance).
 // Joueurs et ballon agrandis pour la lisibilité.
 
 #let goal-y = 22.0 // ligne de but
@@ -83,8 +83,8 @@
   let n = calc.norm(1, slope)
   let normal = (-1 / n, slope / n)
   let tip = (p.at(0) + 2.4 * normal.at(0), p.at(1) + 2.4 * normal.at(1))
-  line(p, tip, stroke: 2pt + palette.neutral.line, mark: (end: "stealth", fill: palette.neutral.line, stroke: palette.neutral.line))
-  content(tip, anchor: "east", padding: 0.2, text(size: 10pt, fill: palette.neutral.text)[force \ de Magnus])
+  line(p, tip, stroke: 2pt + palette.green.line, mark: (end: "stealth", fill: palette.green.line, stroke: palette.green.line))
+  content(tip, anchor: "east", padding: 0.2, text(size: 10pt, fill: palette.green.text)[force \ de Magnus])
 
   // Tireur et ballon, avec sa rotation (antihoraire vue de dessus)
   // Tireur dans l'axe de la frappe, derrière le ballon

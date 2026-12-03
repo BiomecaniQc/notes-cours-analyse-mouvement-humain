@@ -23,7 +23,7 @@
   }
 
   // Point d'appui
-  line((-0.45, 0), (0.45, 0), (0, bar-y - 0.08), close: true, fill: palette.gold.fill, stroke: 1.2pt + palette.gold.line)
+  line((-0.45, 0), (0.45, 0), (0, bar-y - 0.08), close: true, fill: palette.dark.fill, stroke: 1.2pt + palette.dark.line)
 
   // Barre
   rect((x-load - 0.6, bar-y - 0.08), (x-hand + 0.35, bar-y + 0.08), radius: 0.04, fill: palette.neutral.line.lighten(30%), stroke: 0.8pt + palette.neutral.line)
@@ -65,5 +65,5 @@
   dim(x-load, -0.02, palette.blue, [bras de résistance])
   dim(0.02, x-hand - 0.25, palette.red, [bras de force])
 
-  content((0.3, 0.75), anchor: "west", text(size: 12pt, fill: palette.gold.text, weight: "semibold")[point d'appui])
+  content((0.3, 0.75), anchor: "west", text(size: 12pt, fill: ink, weight: "semibold")[point d'appui])
 })

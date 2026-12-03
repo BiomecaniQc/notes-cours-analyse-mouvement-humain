@@ -45,23 +45,24 @@
     content(((t0 + t1) / 2 * sx, height + 0.3), anchor: "south", text(size: 11pt, fill: ink, style: "italic", body))
   }
 
-  // Axes : I à gauche (rouge), ω à droite (vert)
+  // Axes neutres (graphique de données) : I à gauche (étiquette violette),
+  // ω à droite (étiquette verte)
   line((0, 0), (t-max * sx + 0.3, 0), stroke: 0.8pt + ink, mark: arrow-mark(ink))
   content((t-max * sx + 0.3, 0), anchor: "north-east", padding: 0.12, text(size: 11pt, fill: ink)[temps (#unit[s])])
-  line((0, 0), (0, height + 0.6), stroke: 1.2pt + palette.red.line, mark: arrow-mark(palette.red.line))
-  content((0, height + 0.6), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.red.text)[$I$ (#unit[kg m^2])])
-  line((t-max * sx, 0), (t-max * sx, height + 0.6), stroke: 1.2pt + palette.green.line, mark: arrow-mark(palette.green.line))
+  line((0, 0), (0, height + 0.6), stroke: 1.2pt + ink, mark: arrow-mark(ink))
+  content((0, height + 0.6), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.purple.text)[$I$ (#unit[kg m^2])])
+  line((t-max * sx, 0), (t-max * sx, height + 0.6), stroke: 1.2pt + ink, mark: arrow-mark(ink))
   content((t-max * sx, height + 0.6), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.green.text)[$omega$ (#unit[rad / s])])
 
   // Courbes
   let ts = range(0, 211).map(k => k / 20)
-  line(..ts.map(t => (t * sx, pi(inertia(t)))), stroke: (paint: palette.red.line, thickness: 2.4pt, join: "round"))
+  line(..ts.map(t => (t * sx, pi(inertia(t)))), stroke: (paint: palette.purple.line, thickness: 2.4pt, join: "round"))
   line(..ts.map(t => (t * sx, pw(sigma / inertia(t)))), stroke: (paint: palette.green.line, thickness: 2.4pt, join: "round"))
 
   // Valeurs des paliers
   for (t0, t1, value) in plateaus {
     let x = (t0 + t1) / 2 * sx
-    content((x, pi(value)), anchor: "south", padding: 0.08, text(size: 10pt, fill: palette.red.text)[$I = #value$])
+    content((x, pi(value)), anchor: "south", padding: 0.08, text(size: 10pt, fill: palette.purple.text)[$I = #value$])
     let w = calc.round(sigma / value, digits: 1)
     content((x, pw(sigma / value)), anchor: "south", padding: 0.08, text(size: 10pt, fill: palette.green.text)[$omega = #w$])
   }

@@ -56,9 +56,10 @@
     stroke: (paint: shade, thickness: 2.2pt, dash: dash),
     mark: (end: "stealth", fill: shade, stroke: shade, scale: 1.1),
   )
-  let red = palette.red.line
-  let gold = palette.gold.line
-  let sum-color = rgb("#e65100")
+  // Réaction : catégorie (bleu); poids : sombre; somme : résultat (or)
+  let reaction-color = palette.blue.line
+  let weight-color = palette.dark.fill
+  let sum-color = palette.gold.line
 
   let mid = p.heel-r.zip(p.toe-r).map(((a, b)) => (a + b) / 2)
   let com = screen(p.com)
@@ -68,24 +69,24 @@
   let contact = (com.at(0) + gap, 0)
 
   // Réaction du sol, appliquée au contact des pieds
-  force-arrow(contact, reaction * newtons, red)
+  force-arrow(contact, reaction * newtons, reaction-color)
   content(
     (contact.at(0), reaction * newtons),
     anchor: "south-west",
     padding: 0.06,
     text(
-      fill: palette.red.text,
+      fill: palette.blue.text,
     )[$arrow(R)$],
   )
 
   // Poids, appliqué au centre de masse
-  force-arrow(com, -weight * newtons, gold)
+  force-arrow(com, -weight * newtons, weight-color)
   content(
     (com.at(0), com.at(1) - 0.8 * weight * newtons),
     anchor: "east",
     padding: 0.1,
     text(
-      fill: palette.gold.text,
+      fill: weight-color,
     )[$arrow(W)$],
   )
 
@@ -102,19 +103,19 @@
     anchor: "south-east",
     padding: 0.06,
     text(
-      fill: sum-color.darken(20%),
+      fill: palette.gold.text,
     )[$arrow(R) + arrow(W)$],
   )
 
-  circle(com, radius: 0.09, fill: white, stroke: 1.2pt + black)
+  circle(com, radius: 0.09, fill: white, stroke: 1.2pt + palette.neutral.text)
 
   // Repère
   let o = (-2, 0.6)
-  let axis(dir, label, anchor) = {
+  let axis(dir, label, anchor, shade) = {
     let to = (o.at(0) + dir.at(0), o.at(1) + dir.at(1))
-    line(o, to, stroke: 1pt + black, mark: (end: "stealth", fill: black))
-    content(to, anchor: anchor, padding: 0.08, label)
+    line(o, to, stroke: 1pt + shade.line, mark: (end: "stealth", fill: shade.line, stroke: shade.line))
+    content(to, anchor: anchor, padding: 0.08, text(fill: shade.text, label))
   }
-  axis((0.8, 0), $x$, "west")
-  axis((0, 0.8), $y$, "south")
+  axis((0.8, 0), $x$, "west", palette.red)
+  axis((0, 0.8), $y$, "south", palette.green)
 })

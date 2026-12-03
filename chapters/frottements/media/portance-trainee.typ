@@ -4,9 +4,10 @@
 
 // Objet incliné dans un écoulement : la force aérodynamique se décompose en
 // traînée (dans le sens de l'écoulement, C_x) et portance (perpendiculaire,
-// C_z). Couleurs comme pour la réaction du sol (loi de Coulomb) : la
-// composante qui s'oppose au déplacement en rouge, la composante
-// perpendiculaire en gris, la résultante en or. Écoulement en bleu (comme la
+// C_z). Couleurs comme pour la réaction du sol (loi de Coulomb) : axes
+// locaux liés à l'écoulement, la composante dans le sens de l'écoulement
+// (1er axe) en rouge, la composante perpendiculaire (2e axe) en vert, la
+// résultante en or. Écoulement en bleu (comme la
 // figure de l'aile).
 
 #let tilt = -25deg // objet incliné (bord d'attaque relevé face à l'écoulement)
@@ -74,8 +75,8 @@
 
   vec((0, 0), (drag, 0), palette.red)
   content((drag, 0), anchor: "west", padding: 0.12, box(fill: white, inset: 4pt, radius: 2pt, text(size: 12pt, fill: palette.red.text)[traînée ($C_x$)]))
-  vec((0, 0), (0, lift), palette.neutral)
-  content((0, lift), anchor: "south", padding: 0.1, box(fill: white, inset: 4pt, radius: 2pt, text(size: 12pt, fill: palette.neutral.text)[portance ($C_z$)]))
+  vec((0, 0), (0, lift), palette.green)
+  content((0, lift), anchor: "south", padding: 0.1, box(fill: white, inset: 4pt, radius: 2pt, text(size: 12pt, fill: palette.green.text)[portance ($C_z$)]))
   vec((0, 0), (drag, lift), palette.gold, width: 3pt)
   content((drag, lift), anchor: "south-west", padding: 0.08, box(fill: white, inset: 4pt, radius: 2pt, text(size: 12pt, weight: "semibold", fill: palette.gold.text)[résultante]))
   circle((0, 0), radius: 0.07, fill: ink, stroke: 1pt + white)

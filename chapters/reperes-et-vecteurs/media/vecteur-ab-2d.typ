@@ -17,33 +17,33 @@
   let y-shade = palette.green
 
   // Axes et vecteurs unitaires
-  let axis-stroke = 0.9pt + ink
-  line((-0.3, 0), (x-max, 0), stroke: axis-stroke, mark: (
+  // Axe x et vecteur i en rouge, axe y et vecteur j en vert
+  line((-0.3, 0), (x-max, 0), stroke: 0.9pt + x-shade.line, mark: (
     end: "stealth",
-    fill: ink,
-    stroke: ink,
+    fill: x-shade.line,
+    stroke: x-shade.line,
   ))
-  line((0, -0.3), (0, y-max), stroke: axis-stroke, mark: (
+  line((0, -0.3), (0, y-max), stroke: 0.9pt + y-shade.line, mark: (
     end: "stealth",
-    fill: ink,
-    stroke: ink,
+    fill: y-shade.line,
+    stroke: y-shade.line,
   ))
-  for (to, label, anchor) in (
-    ((1, 0), $arrow(i)$, "north"),
-    ((0, 1), $arrow(j)$, "east"),
+  for (to, label, anchor, shade) in (
+    ((1, 0), $arrow(i)$, "north", x-shade),
+    ((0, 1), $arrow(j)$, "east", y-shade),
   ) {
     line(
       (0, 0),
       to,
-      stroke: 2pt + palette.dark.line,
+      stroke: 2pt + shade.line,
       mark: (
         end: "stealth",
-        fill: palette.dark.line,
-        stroke: palette.dark.line,
+        fill: shade.line,
+        stroke: shade.line,
         scale: 1.2,
       ),
     )
-    content(to, anchor: anchor, padding: 0.15, text(size: 11pt, label))
+    content(to, anchor: anchor, padding: 0.15, text(size: 11pt, fill: shade.text, label))
   }
   content((0, 0), anchor: "north-east", padding: 0.12, text(
     size: 11pt,

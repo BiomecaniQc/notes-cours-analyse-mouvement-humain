@@ -9,7 +9,7 @@
 // Les pas du pré-appel durent plus longtemps et sont plus fléchis : le centre
 // de masse s'abaisse et l'athlète a plus de temps pour créer sa force
 // verticale avant de décoller. Les barres marquent les images où un pied est
-// au sol (rouge : pré-appel, or : appel).
+// au sol (gris : pré-appel, or : appel).
 
 #let size = 3 // taille du coureur (unités du dessin)
 #let stance-ratio = 0.45 // part du pas passée en appui
@@ -184,9 +184,9 @@
   content((x-min, run-height), anchor: "east", padding: 0.1, text(size: 11pt, fill: palette.neutral.text)[
     hauteur de course
   ])
-  catmull(..frames.map(f => f.com), stroke: 1.8pt + palette.green.line)
+  catmull(..frames.map(f => f.com), stroke: 1.8pt + palette.blue.line)
   for f in frames {
-    circle(f.com, radius: 0.08, fill: palette.green.line, stroke: 0.6pt + white)
+    circle(f.com, radius: 0.08, fill: palette.blue.line, stroke: 0.6pt + white)
   }
 
   // Une graduation par image (intervalle de temps constant)
@@ -197,12 +197,12 @@
   line((x-min, y-ticks), (x-max, y-ticks), stroke: 0.8pt + palette.neutral.text, mark: (end: "stealth", fill: palette.neutral.text))
   content((x-max, y-ticks), anchor: "south-east", padding: 0.08, text(size: 11pt)[temps])
 
-  // Appuis des pas du pré-appel (en rouge) et de l'appel (en or) : images où
+  // Appuis des pas du pré-appel (en gris) et de l'appel (en or) : images où
   // un pied est au sol
   let y-bars = y-ticks - 0.5
   for k in range(1, steps.len()) {
     let xs = frames.filter(f => f.step == k and f.stance and f.phase != "vol").map(f => f.x)
-    let shade = if k == steps.len() - 1 { palette.gold } else { palette.red }
+    let shade = if k == steps.len() - 1 { palette.gold } else { palette.neutral }
     line((calc.min(..xs) - 0.25, y-bars), (calc.max(..xs) + 0.25, y-bars), stroke: (
       paint: shade.line,
       thickness: 4pt,

@@ -7,9 +7,9 @@
   import cetz.draw: *
 
   let size = 8
-  let red = palette.red.line
-  // Vert vif, lisible sur le bleu du mannequin
-  let green = rgb("#69f0ae")
+  let com-color = palette.gold.line // centre de masse : grandeur clé
+  // Traits des centres segmentaires, lisibles sur le bleu du mannequin
+  let pull = white
 
   // Hauteur moyenne du centre de masse (fraction de la taille), d'après le
   // texte. Chaque personne est vue de face puis de profil.
@@ -30,9 +30,9 @@
 
   // Repère du centre de masse du corps entier
   let com-marker(pos) = {
-    circle(pos, radius: 0.13, fill: white, stroke: 1.2pt + red)
-    line((rel: (-0.2, 0), to: pos), (rel: (0.4, 0)), stroke: 1.2pt + red)
-    line((rel: (0, -0.2), to: pos), (rel: (0, 0.4)), stroke: 1.2pt + red)
+    circle(pos, radius: 0.13, fill: white, stroke: 1.2pt + com-color)
+    line((rel: (-0.2, 0), to: pos), (rel: (0.4, 0)), stroke: 1.2pt + com-color)
+    line((rel: (0, -0.2), to: pos), (rel: (0, 0.4)), stroke: 1.2pt + com-color)
   }
 
   // Sol
@@ -60,7 +60,7 @@
 
     // Niveau du centre de masse, prolongé sur toute la largeur pour comparer
     line((x-left, height), (x-right, height), stroke: (
-      paint: red,
+      paint: com-color,
       thickness: 0.7pt,
       dash: "dotted",
     ))
@@ -71,13 +71,13 @@
     let com = (front + ".com", "|-", (0, height))
     for segment in segments {
       line(front + "." + segment, com, stroke: (
-        paint: green,
+        paint: pull,
         thickness: 1.1pt,
         dash: "dashed",
       ))
     }
     for segment in segments {
-      circle(front + "." + segment, radius: 0.055, fill: red, stroke: 0.4pt + white)
+      circle(front + "." + segment, radius: 0.055, fill: white, stroke: 0.6pt + palette.dark.fill)
     }
     com-marker(com)
 

@@ -32,7 +32,7 @@
   let panels = (
     (x-of, palette.blue, [position (#unit[m])], 0.42, 5.2, 2.9, 0),
     (v-of, palette.green, [vitesse (#unit[m / s])], 1.5, 2.5, 1.9, 0),
-    (a-of, palette.gold, [accélération (#unit[m / s^2])], 1.7, -0.5, 1.6, -1.9),
+    (a-of, palette.orange, [accélération (#unit[m / s^2])], 1.7, -0.5, 1.6, -1.9),
   )
 
   // Phases du mouvement

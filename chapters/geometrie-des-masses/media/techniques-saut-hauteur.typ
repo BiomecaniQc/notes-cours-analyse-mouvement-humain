@@ -7,8 +7,8 @@
   import cetz.draw: *
 
   let size = 4
-  let red = palette.red.line
-  let bar-color = palette.gold.line
+  let com-color = palette.gold.line // centre de masse : grandeur clé
+  let bar-color = palette.neutral.text
 
   // Vue de face de la barre : les sauteurs sont vus de profil (azimut -90deg),
   // la projection est donc (x, z).
@@ -69,9 +69,9 @@
   let (x-left, x-right) = (-3.4, 12.2)
 
   let com-marker(pos) = {
-    circle(pos, radius: 0.1, fill: white, stroke: 1pt + red)
-    line((rel: (-0.16, 0), to: pos), (rel: (0.32, 0)), stroke: 1pt + red)
-    line((rel: (0, -0.16), to: pos), (rel: (0, 0.32)), stroke: 1pt + red)
+    circle(pos, radius: 0.1, fill: white, stroke: 1pt + com-color)
+    line((rel: (-0.16, 0), to: pos), (rel: (0.32, 0)), stroke: 1pt + com-color)
+    line((rel: (0, -0.16), to: pos), (rel: (0, 0.32)), stroke: 1pt + com-color)
   }
   let row-label(y, body) = content(
     (x-left, y),
@@ -82,7 +82,7 @@
 
   // Rangée du haut : centres de masse à la même hauteur
   line((x-left, y-com), (x-right, y-com), stroke: (
-    paint: red,
+    paint: com-color,
     thickness: 0.8pt,
     dash: "dashed",
   ))

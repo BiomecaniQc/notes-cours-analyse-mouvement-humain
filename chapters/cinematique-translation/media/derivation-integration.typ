@@ -4,11 +4,12 @@
 
 // Position, vitesse et accélération : on passe de l'une à la suivante par
 // dérivation (vers la droite) et à la précédente par intégration (vers la
-// gauche). Couleurs des grandeurs communes aux figures du chapitre.
+// gauche). Couleurs des grandeurs communes au livre : position en bleu,
+// vitesse en vert, accélération en orange.
 #let quantities = (
   ([Position], palette.blue),
   ([Vitesse], palette.green),
-  ([Accélération], palette.gold),
+  ([Accélération], palette.orange),
 )
 
 #cetz.canvas(length: 1cm, {

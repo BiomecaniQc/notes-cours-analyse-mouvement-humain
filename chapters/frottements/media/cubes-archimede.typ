@@ -12,7 +12,7 @@
 //     seul le poids change, d'où le mouvement (remonte, reste, coule).
 // Couleurs : cubes de bois de plus en plus foncés avec la masse volumique;
 // poids en gris, poussée d'Archimède en bleu (l'eau), réaction du fond en
-// violet (comme les autres réactions).
+// vert (verticale, comme l'axe y et les réactions normales).
 
 #let densities = (100, 500, 1000, 1400)
 #let g = 9.81
@@ -25,7 +25,7 @@
   let t = 100% * (rho - 100) / 1300
   color.mix((rgb("#f6e3bd"), 100% - t), (rgb("#6b4220"), t))
 }
-#let reaction = rgb("#7b1fa2")
+#let reaction = palette.green.line
 
 #let fixed(x, n) = {
   let s = str(calc.round(x, digits: n))
@@ -114,7 +114,7 @@
     force((x + 0.2, bottom + f * side / 2), pa, push-paint)
     if rho > 1000 {
       force((x + 0.38, bottom + 0.05), w - pa, reaction)
-      content((x + side / 2 + 0.25, bottom + 0.2), anchor: "west", text(size: 10pt, fill: reaction)[$arrow(R)$])
+      content((x + side / 2 + 0.25, bottom + 0.2), anchor: "west", text(size: 10pt, fill: palette.green.text)[$arrow(R)$])
     }
     let state = if rho < 1000 { [flotte] } else if rho == 1000 { [flotte, \ immergé] } else { [coule] }
     content((x + 0.1, b.at(1) - depth - 0.8), anchor: "north", text(size: 9.5pt, fill: ink, style: "italic", align(center, state)))

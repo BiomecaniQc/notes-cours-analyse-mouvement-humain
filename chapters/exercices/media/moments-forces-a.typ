@@ -12,14 +12,14 @@
 // moment résultant ≈ +1.0 (direct). Ces valeurs fixent les bonnes réponses de
 // l'exercice.
 // Ce sont des forces et non des axes : les couleurs évitent le rouge (x) et le
-// vert (y).
+// vert (y) et l'or (réservé au résultat) : bleu, foncé, gris neutre.
 
 #let a = (0, 0)
 #let forces = (
   // (nom, point d'application, vecteur, couleur, ancre de l'étiquette)
-  ($arrow(F)_1$, (-1.55, 0), (-2.05, 1.25), palette.gold, "east"),
-  ($arrow(F)_2$, (-1.3, 0), (0, -2.25), palette.blue, "east"),
-  ($arrow(F)_3$, (1.0, 0), (3.2, 0), palette.dark, "south"),
+  ($arrow(F)_1$, (-1.55, 0), (-2.05, 1.25), palette.blue, "east"),
+  ($arrow(F)_2$, (-1.3, 0), (0, -2.25), palette.dark, "east"),
+  ($arrow(F)_3$, (1.0, 0), (3.2, 0), palette.neutral, "south"),
 )
 
 #cetz.canvas(length: 1cm, {

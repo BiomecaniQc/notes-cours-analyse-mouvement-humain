@@ -80,9 +80,9 @@
   // Charge tenue dans la main : cube de 10 cm de côté ou ballon
   let side = 1.0
   if object == "ball" {
-    circle((hand.at(0), 0.05 + side / 2), radius: side / 2, fill: palette.green.fill, stroke: 1pt + palette.green.line)
+    circle((hand.at(0), 0.05 + side / 2), radius: side / 2, fill: palette.neutral.fill.darken(10%), stroke: 1pt + palette.neutral.line)
   } else {
-    rect((hand.at(0) - side / 2, 0.05), (hand.at(0) + side / 2, 0.05 + side), fill: palette.green.fill, stroke: 1pt + palette.green.line)
+    rect((hand.at(0) - side / 2, 0.05), (hand.at(0) + side / 2, 0.05 + side), fill: palette.neutral.fill.darken(10%), stroke: 1pt + palette.neutral.line)
   }
 
   // Forces : force musculaire le long du muscle, poids du cube
@@ -106,7 +106,7 @@
   content((hand.at(0), -1.6), anchor: "north", padding: 0.1, text(size: 13pt, fill: palette.blue.text, load))
 
   // Coude (pivot)
-  circle(elbow, radius: 0.12, fill: palette.gold.line, stroke: 1pt + white)
+  circle(elbow, radius: 0.12, fill: palette.dark.fill, stroke: 1pt + white)
   if pivot-label != none {
     content(elbow, anchor: "south-east", padding: 0.15, text(size: 13pt, weight: "bold", pivot-label))
   }

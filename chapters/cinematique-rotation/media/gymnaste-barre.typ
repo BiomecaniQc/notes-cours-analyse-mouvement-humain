@@ -119,11 +119,12 @@
   }
   axis((1.3, 0), palette.red, $x$, "west")
   axis((0, 1.3), palette.green, $y$, "south")
-  circle(origin, radius: 0.13, stroke: 1pt + ink, fill: white)
-  circle(origin, radius: 0.04, fill: ink, stroke: none)
+  // Axe z (bleu) sortant de la page
+  circle(origin, radius: 0.13, stroke: 1pt + palette.blue.line, fill: white)
+  circle(origin, radius: 0.04, fill: palette.blue.line, stroke: none)
   content(origin, anchor: "north-east", padding: 0.12, text(
     size: 12pt,
-    fill: ink,
+    fill: palette.blue.text,
     $z$,
   ))
 })

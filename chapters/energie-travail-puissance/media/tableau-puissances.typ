@@ -63,7 +63,7 @@
   // Réponse en filigrane (même gris que dans le chapitre de cinétique), vide
   // ou écrite normalement
   let answer(x) = if answers == "hidden" { [] } else if answers == "faint" {
-    text(fill: luma(70%), fmt(x))
+    text(fill: palette.neutral.line.lighten(50%), fmt(x))
   } else { fmt(x) }
 
   set text(size: 9.5pt)

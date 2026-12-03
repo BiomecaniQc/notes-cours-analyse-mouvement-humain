@@ -8,9 +8,8 @@
 // Couleurs : épaule en bleu, coude en violet, somme en gris foncé, travail
 // (le résultat) en or.
 
-#let purple = (fill: rgb("#f1e4f7"), line: rgb("#7b1fa2"), text: rgb("#561571"))
 #let shoulder = palette.blue
-#let elbow = purple
+#let elbow = palette.purple
 
 #let _bump(t, c, w) = calc.exp(-calc.pow((t - c) / w, 2))
 /// Puissance de l'épaule (t de 0 à 1, unités arbitraires)

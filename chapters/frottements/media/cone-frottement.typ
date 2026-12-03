@@ -60,8 +60,8 @@
   content((1.15 * calc.cos((90deg + edge-angle) / 2), 1.15 * calc.sin((90deg + edge-angle) / 2)), text(size: 12pt, fill: ink)[$theta$])
 
   // Réaction normale
-  vec((0, 0), top, palette.neutral)
-  content((0, rn-len / 2), anchor: "east", padding: 0.12, text(size: 13pt, fill: palette.neutral.text)[$arrow(R)_n$])
+  vec((0, 0), top, palette.green)
+  content((0, rn-len / 2), anchor: "east", padding: 0.12, text(size: 13pt, fill: palette.green.text)[$arrow(R)_n$])
 
   // Cas statique : réaction à l'intérieur du cône
   let r-static = (0.45 * radius, rn-len)

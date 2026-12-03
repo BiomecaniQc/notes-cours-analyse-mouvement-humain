@@ -14,7 +14,7 @@
 
 #let rising = palette.blue
 #let plateau = palette.green
-#let falling = palette.gold
+#let falling = palette.orange
 
 // Bornes des zones (demi-longueur du sarcomère)
 // Montée en deux temps (Gordon, Huxley et Julian, 1966) : d'abord douce
@@ -77,15 +77,16 @@
   line(..curve, stroke: 1.8pt + palette.dark.fill)
 
   // Axes
-  let axis-mark = (end: "stealth", fill: black)
-  line(p(h0, 0), (width + 0.4, 0), stroke: 1.2pt + black, mark: axis-mark)
-  line(p(h0, 0), (0, 1.12 * ky + 0.9), stroke: 1.2pt + black, mark: axis-mark)
+  let axis = palette.neutral
+  let axis-mark = (end: "stealth", fill: axis.line, stroke: axis.line)
+  line(p(h0, 0), (width + 0.4, 0), stroke: 1.2pt + axis.line, mark: axis-mark)
+  line(p(h0, 0), (0, 1.12 * ky + 0.9), stroke: 1.2pt + axis.line, mark: axis-mark)
   content(
     (width + 0.4, 0 - 0.6),
     anchor: "south-east",
     padding: 0.12,
-  )[Longueur du sarcomère]
-  content((0, 1.12 * ky + 0.9), anchor: "east", padding: 0.12)[Force]
+  )[#text(fill: axis.text)[Longueur du sarcomère]]
+  content((0, 1.12 * ky + 0.9), anchor: "east", padding: 0.12, text(fill: axis.text)[Force])
   content(
     p((h-opt-start + h-opt-end) / 2, 0),
     anchor: "north",

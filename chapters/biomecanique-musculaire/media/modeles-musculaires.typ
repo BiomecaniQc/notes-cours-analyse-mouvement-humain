@@ -7,7 +7,7 @@
 // série, (D) élément contractile, (E) modèle de Hill à trois éléments.
 
 #let elastic = palette.blue
-#let damper = palette.gold
+#let damper = palette.purple
 #let contractile = palette.red
 #let wire = 1.2pt + palette.dark.fill
 

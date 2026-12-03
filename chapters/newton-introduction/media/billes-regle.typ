@@ -30,7 +30,7 @@
   )
 
   // Règle (ombre légère puis règle)
-  let wood = palette.gold
+  let wood = palette.neutral
   rect(
     (ruler-x + 0.06, ruler-bottom - 0.06),
     (ruler-x + ruler-w + 0.06, ruler-top - 0.06),
@@ -76,7 +76,7 @@
     )
   }
 
-  marble(5.1, 1.2, palette.red, $m_1$)
-  marble(2.6, 0.45, palette.green, $m_2$)
-  marble(0.9, 0.22, palette.blue, $m_3$)
+  marble(5.1, 1.2, palette.blue, $m_1$)
+  marble(2.6, 0.45, palette.purple, $m_2$)
+  marble(0.9, 0.22, palette.orange, $m_3$)
 })

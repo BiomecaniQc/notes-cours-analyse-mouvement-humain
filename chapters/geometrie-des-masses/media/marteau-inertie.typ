@@ -5,8 +5,9 @@
 #cetz.canvas(length: 0.8cm, {
   import cetz.draw: *
 
-  let wood = palette.gold
-  let metal = (fill: rgb("#607d8b"), line: rgb("#263238"), text: white)
+  // Matériaux : bois (orange) et métal (gris)
+  let wood = palette.orange
+  let metal = (fill: palette.neutral.line, line: palette.dark.fill, text: white)
 
   let number(pos, k, shade) = content(pos, text(
     size: 10pt,
@@ -56,7 +57,7 @@
 
   // Centres de rotation : bout du manche (O1) et tête (O2)
   let center(pos, label, anchor) = {
-    circle(pos, radius: 0.14, fill: palette.green.line, stroke: 1pt + white)
+    circle(pos, radius: 0.14, fill: palette.blue.line, stroke: 1pt + white)
     content(pos, anchor: anchor, padding: 0.25, text(size: 12pt, label))
   }
   center((0, 0), $O_1$, "east")

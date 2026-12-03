@@ -9,9 +9,9 @@
 // cas ; le tronc se penche alors vers l'avant pour ne pas être déséquilibré
 // vers l'arrière.
 
-#let bag = palette.green
-#let object = palette.gold
-#let lever = palette.blue
+#let bag = (fill: palette.neutral.fill, line: palette.neutral.line) // objets neutres
+#let object = (fill: palette.neutral.fill.darken(12%), line: palette.neutral.line, text: palette.neutral.text)
+#let lever = palette.gold // bras de levier d : grandeur clé de la figure
 #let body-color = rgb("#5c6bc0").lighten(25%)
 #let size = 6
 

@@ -8,8 +8,9 @@
 
   let (f, dt) = (3, 2.6) // hauteur de la force et durée (unités du dessin)
   let (x-max, y-max) = (6, 4)
-  let force = palette.red
-  let time = palette.green
+  // Graphique de données : axes neutres
+  let force = palette.neutral
+  let time = palette.neutral
 
   // Aire sous la courbe = impulsion
   rect((0, 0), (dt, f), fill: palette.gold.fill, stroke: none)

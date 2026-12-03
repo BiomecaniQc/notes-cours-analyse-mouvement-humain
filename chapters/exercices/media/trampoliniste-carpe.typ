@@ -32,10 +32,13 @@
 #let _total-mass = _coms.map(c => c.mass).sum()
 #let _com = (0, 1).map(k => _coms.map(c => c.mass * c.pos.at(k)).sum() / _total-mass)
 
-#let _segment-color = palette.red.line
+// Segments : orange (étapes de calcul); centres de masse segmentaires : bleu; centre de masse
+// du corps (résultat) : or; projections : x en rouge, y en vert.
+#let _segment-color = palette.orange.line // étapes de calcul (segments)
 #let _com-color = palette.blue.line
 #let _global-color = palette.gold.line
-#let _projection-color = palette.green.line
+#let _x-color = palette.red.line
+#let _y-color = palette.green.line
 
 /// Dessine l'image à la largeur `width` (longueur ou pourcentage de la largeur
 /// disponible), puis les annotations `draw(p)`, où `p(x, y)` convertit des
@@ -79,9 +82,11 @@
     ))
   }
   // Centre de masse du corps et projections
-  let style = (paint: _projection-color, thickness: 1pt, dash: "dashed")
-  line(p(_com), p((_origin.at(0), _com.at(1))), stroke: style)
-  line(p(_com), p((_com.at(0), _origin.at(1))), stroke: style)
+  // Chaque trait prend la couleur de la coordonnée qu'il indique sur l'axe :
+  // trait horizontal → y (vert); trait vertical → x (rouge)
+  let style(paint) = (paint: paint, thickness: 1pt, dash: "dashed")
+  line(p(_com), p((_origin.at(0), _com.at(1))), stroke: style(_y-color))
+  line(p(_com), p((_com.at(0), _origin.at(1))), stroke: style(_x-color))
   circle(p(_com), radius: 9, fill: _global-color, stroke: 1.5pt + white)
   content(p(_com), anchor: "north-west", padding: 7, box(
     fill: white.transparentize(15%),

@@ -7,7 +7,8 @@
   import cetz.draw: *
 
   let size = 6
-  let red = palette.red.line
+  let com-color = palette.gold.line // centre de masse : grandeur clé
+  let reach-color = palette.blue.line
   let gray = palette.neutral.text
 
   // Vue de face : la projection est (y, z)
@@ -25,9 +26,9 @@
   let panel-width = spacing * (poses.len() - 1)
 
   let com-marker(pos) = {
-    circle(pos, radius: 0.09, fill: white, stroke: 1pt + red)
-    line((rel: (-0.15, 0), to: pos), (rel: (0.3, 0)), stroke: 1pt + red)
-    line((rel: (0, -0.15), to: pos), (rel: (0, 0.3)), stroke: 1pt + red)
+    circle(pos, radius: 0.09, fill: white, stroke: 1pt + com-color)
+    line((rel: (-0.15, 0), to: pos), (rel: (0.3, 0)), stroke: 1pt + com-color)
+    line((rel: (0, -0.15), to: pos), (rel: (0, 0.3)), stroke: 1pt + com-color)
   }
   // Ligne de niveau horizontale couvrant un panneau
   let level(x0, y, style) = line(
@@ -47,7 +48,7 @@
   // ---- A) Au sol : le centre de masse monte quand on lève les bras ----
   let x0 = 0
   line((x0 - 0.8, 0), (x0 + panel-width + 0.8, 0), stroke: 1pt + gray)
-  level(x0, points.first().com.at(2), (paint: red, thickness: 0.7pt, dash: "dotted"))
+  level(x0, points.first().com.at(2), (paint: com-color, thickness: 0.7pt, dash: "dotted"))
   for (i, pose) in poses.enumerate() {
     let x = x0 + i * spacing
     mannequin(size: size, origin: (x, 0), view: view, pose: pose, name: "a" + str(i))
@@ -59,7 +60,7 @@
   // même hauteur ----
   let x0 = panel-width + panel-gap
   let y-com = points.first().com.at(2) // même niveau que le panneau A
-  level(x0, y-com, (paint: red, thickness: 0.8pt, dash: "dashed"))
+  level(x0, y-com, (paint: com-color, thickness: 0.8pt, dash: "dashed"))
   for (i, pose) in poses.enumerate() {
     let x = x0 + i * spacing
     let p = points.at(i)
@@ -79,7 +80,7 @@
   let head-y = (reach-y(0, "vertex"), reach-y(1, "vertex"))
   let hand-y = (reach-y(1, "hand-r"), reach-y(2, "hand-r"))
   let head-style = (paint: gray, thickness: 0.7pt, dash: "dash-dotted")
-  let hand-style = 0.7pt + red
+  let hand-style = 0.7pt + reach-color
   reach(0, head-y.at(0), head-style)
   reach(1, head-y.at(1), head-style)
   reach(1, hand-y.at(0), hand-style)

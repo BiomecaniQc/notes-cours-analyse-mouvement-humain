@@ -4,7 +4,7 @@
 
 // Exemples de leviers inter-appui (point d'appui entre la force motrice F et
 // la résistance) : ciseaux, tête sur la colonne cervicale, cheville.
-// Code couleur : point d'appui en or, force motrice en rouge, résistance en bleu.
+// Code couleur : point d'appui en noir, force motrice en rouge, résistance en bleu.
 
 #let ink = palette.neutral.text
 #let bone = (fill: rgb("#f3efe6"), stroke: 1pt + rgb("#9e9585"))
@@ -17,7 +17,7 @@
 }
 #let pivot(at) = {
   import cetz.draw: *
-  circle(at, radius: 0.13, fill: palette.gold.line, stroke: 1pt + white)
+  circle(at, radius: 0.13, fill: palette.dark.fill, stroke: 1pt + white)
 }
 #let title(at, body) = {
   import cetz.draw: *

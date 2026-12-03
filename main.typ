@@ -18,10 +18,8 @@
 #todo[
   - Valider les informations dans tous les chapitres
   - Valider la correspondance entre les figures et le texte
-  - Valider la cohérence des couleurs (doré => résultats, gris => neutre, autres couleurs pour les informations)
   - Valider les couleurs ne posent pas de problèmes pour les daltoniens
   - Corriger le français de façon générale
-  - Valider que X est rouge, Y est vert et Z est bleu
 ]
 
 #outlines()

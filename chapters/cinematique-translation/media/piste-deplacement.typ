@@ -37,40 +37,40 @@
   let y-shade = palette.green
   let path-shade = palette.blue
 
-  // Piste (couloir ocre) et terrain intérieur (vert)
+  // Piste (couloir orangé) et terrain intérieur (neutre)
+  let track-stroke = 0.8pt + palette.orange.line.lighten(30%)
   line(
     ..stadium(43).map(s),
     close: true,
-    fill: rgb("#e8b4a0"),
-    stroke: 0.8pt + rgb("#b0705a"),
+    fill: palette.orange.fill,
+    stroke: track-stroke,
   )
   line(
     ..stadium(27).map(s),
     close: true,
-    fill: palette.green.fill,
-    stroke: 0.8pt + rgb("#b0705a"),
+    fill: palette.neutral.fill,
+    stroke: track-stroke,
   )
 
   // Axes
-  let axis-stroke = 0.8pt + ink
-  line((0, 0), (17.6, 0), stroke: axis-stroke, mark: (
+  line((0, 0), (17.6, 0), stroke: 0.8pt + x-shade.line, mark: (
     end: "stealth",
-    fill: ink,
-    stroke: ink,
+    fill: x-shade.line,
+    stroke: x-shade.line,
   ))
-  line((0, 0), (0, 9.3), stroke: axis-stroke, mark: (
+  line((0, 0), (0, 9.3), stroke: 0.8pt + y-shade.line, mark: (
     end: "stealth",
-    fill: ink,
-    stroke: ink,
+    fill: y-shade.line,
+    stroke: y-shade.line,
   ))
   content((17.6, 0), anchor: "north-east", padding: 0.12, text(
     size: 11pt,
-    fill: ink,
+    fill: x-shade.text,
     [$x$ (#unit[m])],
   ))
   content((0, 9.3), anchor: "north-west", padding: 0.12, text(
     size: 11pt,
-    fill: ink,
+    fill: y-shade.text,
     [$y$ (#unit[m])],
   ))
   content((0, 0), anchor: "north-east", padding: 0.12, text(
@@ -136,21 +136,22 @@
     align(center)[distance \ parcourue \ #sym.approx #qty[220][m]],
   ))
 
-  // Déplacement AB
+  // Déplacement AB (résultat : or)
   line(
     s(a),
     s(b),
-    stroke: (paint: palette.dark.line, thickness: 2.6pt),
+    stroke: (paint: palette.gold.line, thickness: 2.6pt),
     mark: (
       end: "stealth",
-      fill: palette.dark.line,
-      stroke: palette.dark.line,
+      fill: palette.gold.line,
+      stroke: palette.gold.line,
       scale: 1.5,
     ),
     name: "ab",
   )
   content("ab.mid", anchor: "west", padding: 0.2, text(
     size: 11pt,
+    fill: palette.gold.text,
     $arrow(A B)$,
   ))
 

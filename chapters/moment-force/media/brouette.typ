@@ -7,7 +7,6 @@
 // C) et la force motrice F est appliquée aux poignées M (à la distance b).
 // L'avantage mécanique vaut b / a.
 
-#let purple = (fill: rgb("#f1e4f7"), line: rgb("#7b1fa2"), text: rgb("#561571"))
 #let wheel-r = 0.85
 #let c = (0, wheel-r) // axe de la roue
 // Le bac suit l'inclinaison des brancards (qui montent vers les poignées)
@@ -37,7 +36,7 @@
   }
 
   // Bac
-  line(..((0.35, 2.95), (4.1, 2.95), (3.4, 1.55), (1.0, 1.55)).map(rot), close: true, fill: palette.green.fill, stroke: 1.2pt + palette.green.line)
+  line(..((0.35, 2.95), (4.1, 2.95), (3.4, 1.55), (1.0, 1.55)).map(rot), close: true, fill: palette.neutral.fill.darken(10%), stroke: 1.2pt + palette.neutral.line)
   // Brancards (de l'axe aux poignées) et béquille
   let frame = (paint: palette.neutral.text, thickness: 4pt, cap: "round", join: "round")
   line(c, (3.6, 1.45), m, stroke: frame)
@@ -48,16 +47,16 @@
   for k in range(8) {
     line(c, (c.at(0) + 0.72 * calc.cos(k * 45deg), c.at(1) + 0.72 * calc.sin(k * 45deg)), stroke: 0.6pt + palette.neutral.line)
   }
-  circle(c, radius: 0.13, fill: palette.gold.line, stroke: 1pt + white)
+  circle(c, radius: 0.13, fill: palette.dark.fill, stroke: 1pt + white)
 
   // Forces
-  force((0, 0), (0, 2.6), purple, $arrow(R)$, "south")
+  force((0, 0), (0, 2.6), palette.purple, $arrow(R)$, "south")
   force(g, (g.at(0), 0.35), palette.blue, $arrow(P)$, "north-west")
   force(m, (m.at(0), m.at(1) + 1.2), palette.red, $arrow(F)$, "south")
   circle(g, radius: 0.08, fill: palette.blue.line, stroke: 1pt + white)
 
   // Points
-  content(c, anchor: "north-west", padding: 0.16, text(size: 13pt, weight: "bold", fill: palette.gold.text)[$C$])
+  content(c, anchor: "north-west", padding: 0.16, text(size: 13pt, weight: "bold", fill: ink)[$C$])
   content(g, anchor: "south-west", padding: 0.12, text(size: 13pt, weight: "bold", fill: ink)[$G$])
   content(m, anchor: "north-west", padding: 0.12, text(size: 13pt, weight: "bold", fill: ink)[$M$])
 

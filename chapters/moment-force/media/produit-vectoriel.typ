@@ -40,7 +40,7 @@
     let t = 90deg * i / 30
     project((r * calc.cos(t), r * calc.sin(t), 0))
   })
-  line(..arc.slice(2, 26), stroke: (paint: palette.gold.line, thickness: 2pt, cap: "round"))
+  line(..arc.slice(2, 26), stroke: (paint: palette.neutral.line, thickness: 2pt, cap: "round"))
   let tip = arc.at(29)
   let back = arc.at(24)
   let (dx, dy) = (tip.at(0) - back.at(0), tip.at(1) - back.at(1))
@@ -51,7 +51,7 @@
     (back.at(0) + side.at(0), back.at(1) + side.at(1)),
     (back.at(0) - side.at(0), back.at(1) - side.at(1)),
     close: true,
-    fill: palette.gold.line,
+    fill: palette.neutral.line,
     stroke: none,
   )
 
@@ -68,6 +68,6 @@
   }
   vector(a, palette.red, $arrow(A)$, "north-east")
   vector(b, palette.green, $arrow(B)$, "west")
-  vector(c, palette.blue, $arrow(C)$, "south")
+  vector(c, palette.gold, $arrow(C)$, "south")
   circle(o, radius: 0.07, fill: ink, stroke: none)
 })

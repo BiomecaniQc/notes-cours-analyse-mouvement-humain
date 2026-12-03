@@ -21,7 +21,7 @@
 
 #let compression = palette.green
 #let shear = palette.red // le cisaillement est la contrainte dangereuse
-#let load = palette.gold
+#let load = (fill: palette.neutral.fill.darken(15%), line: palette.neutral.line) // caisse : objet neutre
 #let lever = palette.blue
 #let bone = palette.neutral
 #let body-color = rgb("#5c6bc0").lighten(25%)
@@ -190,7 +190,7 @@
     let o-high = add(o-low, mul(up, (0.55 + disc) * k))
     let at-low((p, q)) = add(o-low, add(mul(front, p * k), mul(up, q * k)))
     let at-high((p, q)) = add(o-high, add(mul(front, p * k), mul(up, q * k)))
-    line(at-low((0.08, 0.55)), at-low((0.92, 0.55)), at-high((0.92, 0)), at-high((0.08, 0)), close: true, fill: palette.gold.fill.darken(5%), stroke: 0.8pt + bone.text)
+    line(at-low((0.08, 0.55)), at-low((0.92, 0.55)), at-high((0.92, 0)), at-high((0.08, 0)), close: true, fill: palette.neutral.line.lighten(55%), stroke: 0.8pt + bone.text)
     vertebra(o-low, front, up, k)
     vertebra(o-high, front, up, k)
 

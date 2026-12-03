@@ -7,8 +7,9 @@
 #cetz.canvas(length: 1cm, {
   import cetz.draw: *
 
-  let force = palette.red
-  let time = palette.green
+  // Graphique de données : axes neutres
+  let force = palette.neutral
+  let time = palette.neutral
   let positive = palette.gold
   let negative = palette.blue
 

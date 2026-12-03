@@ -70,9 +70,9 @@
     }
 
     // Axes
-    let axis(to) = line(at((0, 0)), at(to), stroke: 1.2pt + black, mark: (
+    let axis(to) = line(at((0, 0)), at(to), stroke: 1.2pt + palette.neutral.text, mark: (
       end: "stealth",
-      fill: black,
+      fill: palette.neutral.text,
     ))
     axis((duration + 0.7, 0))
     axis((0, height + 0.7))

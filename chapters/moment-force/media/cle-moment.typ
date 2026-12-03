@@ -9,16 +9,16 @@
 
 // (titre, couleur, distance OM, norme de F, angle θ)
 #let cases = (
-  ([Référence], palette.red, 2.2, 1.3, 50deg),
+  ([Référence], palette.neutral, 2.2, 1.3, 50deg),
   ([Bras de levier plus long], palette.green, 3.7, 1.3, 50deg),
-  ([Force plus grande], palette.gold, 2.2, 2.0, 50deg),
+  ([Force plus grande], palette.orange, 2.2, 2.0, 50deg),
   ([Force perpendiculaire], palette.blue, 2.2, 1.3, 90deg),
 )
 
 #let equation = text(size: 15pt)[$
   norm(arrow(M)_(O, arrow(F)))
   = #text(fill: palette.green.text)[$norm(arrow(O M))$]
-  dot #text(fill: palette.gold.text)[$norm(arrow(F))$]
+  dot #text(fill: palette.orange.text)[$norm(arrow(F))$]
   dot #text(fill: palette.blue.text)[$abs(sin theta)$]
 $]
 

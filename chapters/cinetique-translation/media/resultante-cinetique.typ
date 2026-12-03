@@ -34,15 +34,15 @@
 // Segments : (nom, couleur, [(masse relative, ancre)]) ; masses de de Leva
 #let _data = segment-data.male
 #let segments = (
-  ([tronc], palette.red.line, ((_data.trunk.mass, "com-trunk"),)),
+  ([tronc], palette.blue.line, ((_data.trunk.mass, "com-trunk"),)),
   (
     [cuisses],
-    palette.green.line,
+    palette.purple.line,
     ((_data.thigh.mass, "com-thigh-r"), (_data.thigh.mass, "com-thigh-l")),
   ),
   (
     [jambes],
-    palette.blue.text,
+    palette.orange.line,
     ((_data.shank.mass, "com-shank-r"), (_data.shank.mass, "com-shank-l")),
   ),
 )
@@ -121,8 +121,8 @@
 // `backdrop` : fond léger sous la lettre G, quand elle croise le mannequin
 #let mark-g(g, backdrop: false) = {
   import cetz.draw: *
-  circle(g, radius: 0.15, fill: white, stroke: 2pt + black)
-  circle(g, radius: 0.05, fill: black, stroke: none)
+  circle(g, radius: 0.15, fill: white, stroke: 2pt + palette.dark.line)
+  circle(g, radius: 0.05, fill: palette.dark.line, stroke: none)
   let label = text(size: 13pt, weight: "bold")[$bold(G)$]
   content(g, anchor: "east", padding: if backdrop { 0.22 } else { 0.28 }, if backdrop {
     box(fill: white.transparentize(15%), inset: 1.5pt, radius: 2pt, label)

@@ -6,7 +6,7 @@
 // dessus (extrados; lignes de courant resserrées, basse pression) que sur le
 // dessous (intrados; lignes plus espacées, pression plus élevée). La
 // différence de pression donne la portance (perpendiculaire à l'écoulement);
-// la traînée est dans le sens de l'écoulement. Couleurs : portance en gris,
+// la traînée est dans le sens de l'écoulement. Couleurs : portance en vert,
 // traînée en rouge (comme la figure portance/traînée).
 // Remarque : l'explication « les deux filets d'air arrivent en même temps au
 // bord de fuite » est un mythe; seule la différence de vitesse et de pression
@@ -63,14 +63,14 @@
   // Forces aérodynamiques
   let center = (chord * 0.3, camber(0.3))
   // Mêmes couleurs que la figure portance/traînée : portance (perpendiculaire
-  // à l'écoulement) en gris, traînée (s'oppose au déplacement) en rouge
-  line(center, (center.at(0), center.at(1) + 2.6), stroke: 3pt + palette.neutral.line, mark: (
+  // à l'écoulement) en vert, traînée (s'oppose au déplacement) en rouge
+  line(center, (center.at(0), center.at(1) + 2.6), stroke: 3pt + palette.green.line, mark: (
     end: "stealth",
-    fill: palette.neutral.line,
-    stroke: palette.neutral.line,
+    fill: palette.green.line,
+    stroke: palette.green.line,
     scale: 1.3,
   ))
-  content((center.at(0), center.at(1) + 2.6), anchor: "south", padding: 0.1, text(size: 12pt, weight: "semibold", fill: palette.neutral.text)[portance])
+  content((center.at(0), center.at(1) + 2.6), anchor: "south", padding: 0.1, text(size: 12pt, weight: "semibold", fill: palette.green.text)[portance])
   // Traînée dessinée au bord de fuite (dans le sens de l'écoulement) pour ne
   // pas surcharger l'aile
   let tail = (chord, 0)

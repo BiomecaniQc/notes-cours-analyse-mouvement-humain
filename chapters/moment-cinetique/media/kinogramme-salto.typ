@@ -124,11 +124,11 @@
   _row(salto, 0, "salto", time-color)
   let (first, last) = appel
   let (ax0, ax1, ay) = (salto.at(first).at(1).x - 0.7, salto.at(last).at(1).x + 0.7, 3.6)
-  let zoom = (paint: palette.gold.line, thickness: 1.2pt, dash: "dashed")
+  let zoom = (paint: palette.blue.line, thickness: 1.2pt, dash: "dashed")
   rect((ax0, -0.15), (ax1, ay), radius: 0.15, stroke: zoom)
   content(((ax0 + ax1) / 2, ay), anchor: "south", padding: 0.08, text(
     size: 11pt,
-    fill: palette.gold.text,
+    fill: palette.blue.text,
     weight: "semibold",
   )[appel])
 
@@ -157,7 +157,7 @@
   rect((bx0, y1 - 0.15), (bx1, by), radius: 0.15, stroke: zoom)
   content((bx0, by), anchor: "south-west", padding: 0.08, text(
     size: 11pt,
-    fill: palette.gold.text,
+    fill: palette.blue.text,
     weight: "semibold",
   )[détail de l'appel])
   // Agrandissement : les coins du cadre de l'appel reliés à ceux du détail
