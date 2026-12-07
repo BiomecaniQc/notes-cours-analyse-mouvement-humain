@@ -1,7 +1,7 @@
 #import "../../common/lib.typ": *
-= Quelques sites sur les mathématiques:
+= Quelques sites sur les mathématiques
 
-== Général
+== Généralités
 - https://www.mathematiquesfaciles.com/index.php
 - https://www.ilemaths.net
 - https://mathenligne.free.fr

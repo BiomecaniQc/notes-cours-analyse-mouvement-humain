@@ -4,7 +4,7 @@
 //
 // Les coordonnées sont en pixels de l'image d'origine (1502 × 635 px, origine
 // en haut à gauche, y vers le bas). Imprimée sur 5.87 in (149.1 mm), l'image
-// donne environ 10.07 px/mm : les mesures du tableau VII.2 sont faites à cette
+// donne environ 10.07 px/mm : les mesures du tableau sont faites à cette
 // échelle.
 
 #import "../../../common/lib.typ": *
@@ -19,14 +19,17 @@
 // Centres articulaires
 #let _hip = (728, 440)
 #let _ankle = (225, 175)
-#let _knee = (506, 323) // à 31.5 mm de la malléole, sur l'axe du membre
+#let _knee = (470, 310) // à 31.5 mm de la malléole, sur l'axe du membre
 #let _shoulder = (1108, 410)
 #let _wrist = (1370, 160)
 
 // Point exprimé en mm dans le repère de l'image → pixels
-#let _from-mm(x, y) = (_origin.at(0) + x * _px-per-mm, _origin.at(1) - y * _px-per-mm)
+#let _from-mm(x, y) = (
+  _origin.at(0) + x * _px-per-mm,
+  _origin.at(1) - y * _px-per-mm,
+)
 
-// Centres de masse segmentaires, aux coordonnées du tableau VII.2
+// Centres de masse segmentaires, aux coordonnées du tableau
 #let _com = (
   mi: _from-mm(48, 29),
   tt: _from-mm(84, 19),
@@ -114,7 +117,12 @@
 
     // Masque le repère de l'image entière qui déborde dans le rognage
     rect(p((crop.x, 440)), p((220, crop.y + crop.h)), fill: white, stroke: none)
-    rect(p((crop.x, crop.y)), p((40, crop.y + crop.h)), fill: white, stroke: none)
+    rect(
+      p((crop.x, crop.y)),
+      p((40, crop.y + crop.h)),
+      fill: white,
+      stroke: none,
+    )
 
     // Repère local
     let axis-style = (

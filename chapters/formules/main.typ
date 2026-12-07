@@ -37,23 +37,23 @@
     lspan(1)[$arrow(theta)$],
 
     rspan(1)[vitesse],
-    lspan(1)[$arrow(v) = (arrow(x)_f - arrow(x)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(v) = (arrow(x)_f - arrow(x)_i) / (t_f - t_i)$],
 
     rspan(1)[vitesse angulaire],
-    lspan(1)[$arrow(omega) = (arrow(theta)_f - arrow(theta)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(omega) = (arrow(theta)_f - arrow(theta)_i) / (t_f - t_i)$],
 
     rspan(1)[accélération],
-    lspan(1)[$arrow(a) = (arrow(v)_f - arrow(v)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(a) = (arrow(v)_f - arrow(v)_i) / (t_f - t_i)$],
 
-    rspan(1)[accéleration angulaire],
-    lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - f_i)$],
+    rspan(1)[accélération angulaire],
+    lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - t_i)$],
 
     rspan(2)[vitesse tangentielle],
     lspan(1)[$arrow(v) = R omega$],
     grid.cell(rowspan: 3, align: left + horizon)[où $R$ est le rayon],
     rspan(2)[accélération tangentielle],
     lspan(1)[$arrow(a)_T = R alpha$],
-    rspan(2)[accélération radiale], lspan(1)[$arrow(a)_R = R^2 omega$],
+    rspan(2)[accélération radiale], lspan(1)[$arrow(a)_R = R omega^2$],
 
     // Inertie
     span(4)[*Inertie*],
@@ -114,17 +114,17 @@
     lspan(2)[
       $W = arrow(F) dot arrow(d) = norm(arrow(F)) cos(theta) times norm(arrow(d))$
     ],
-    rspan(2)[Travail articulaire\ (via dépense énergétique)],
+    rspan(2)[Travail articulaire\ (via la dépense énergétique)],
     lspan(2)[$
       W_1=integral_(t_i)^(t_f) abs(Delta E_"C" + Delta E_"PP" - W_arrow(F))
     $],
     rspan(
       2,
-    )[Travail articulaire\ (via travail de forces internes borne minimale)],
+    )[Travail articulaire\ (via le travail des forces internes, borne minimale)],
     lspan(2)[$
       W_(2a) = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t
     $],
-    rspan(2)[Travail articulaire\ (via travail de forces borne maximale)],
+    rspan(2)[Travail articulaire\ (via le travail des forces, borne maximale)],
     lspan(2)[$
       W_(2b) = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t
     $],
@@ -133,7 +133,7 @@
     rspan(2)[Puissance articulaire],
     lspan(2)[$P = arrow(M) dot arrow(omega)$],
 
-    span(4)[*Hydro- et aéro-dynamique*],
+    span(4)[*Hydro- et aérodynamique*],
     rspan(2)[Résistance de trainée (aérodynamique)],
     lspan(2)[$R = 1/2 times rho times C_x times S times v^2$],
     rspan(2)[Résistance de portance (aérodynamique)],
@@ -178,7 +178,7 @@
   // Mass and force
   let pounds = simple([livre], [lb], newline: false)
   let kilograms = simple([kilogramme], [kg], newline: false)
-  let kgf = simple([kilogramme], [kg], newline: false)
+  let kg = simple([kilogramme], [kg], newline: false)
   let newtons = simple([newton], [N], newline: false)
   // Energy and power
   let kcal = simple([kilocalorie], [kcal], newline: false)
@@ -214,7 +214,7 @@
           + if x == 0 { (left: 1pt) } else if x > 1 { (right: 1pt) }
       )
     },
-    table.header(repeat: true,)[$x$][$=>$][$y$][Equation][Exemple],
+    table.header(repeat: true,)[$x$][$=>$][$y$][Équation][Exemple],
 
     // Angles
     ..conversion(turns, radians, x => $2 pi times (#x)$, (1, $2 pi$)),
@@ -242,7 +242,7 @@
 
     // Mass and force
     ..conversion(pounds, kilograms, x => $0.4536 times (#x)$, (100, 45.36)),
-    ..conversion(kgf, newtons, x => $9.81 times (#x)$, (70, 686.7)),
+    ..conversion(kg, newtons, x => $9.81 times (#x)$, (70, 686.7)),
 
     // Energy and power
     ..conversion(kcal, kj, x => $4.184 times (#x)$, (100, 418.4)),
@@ -266,8 +266,8 @@
     width: 100%,
   ),
   $
-    cos(theta) & = "adjacent" / "hypothénuse" = (A C)/(A B) \
-    sin(theta) & = "opposé" / "hypothénuse" = (B C)/(A B) \
+    cos(theta) & = "adjacent" / "hypoténuse" = (A C)/(A B) \
+    sin(theta) & = "opposé" / "hypoténuse" = (B C)/(A B) \
     tan(theta) & = sin(θ)/cos(θ) = "opposé" / "adjacent" = (B C)/(A C)
   $,
 )
