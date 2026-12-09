@@ -98,9 +98,9 @@ $
 Comme le moment dynamique est la dérivée par rapport au temps #moment-cinetique.du, ce résultat implique que #moment-cinetique.le est constant#moment-cinetique.e ; #moment-cinetique.il ne varie pas lors d'une phase aérienne:
 
 $
-  sum_k arrow(M)_(O, arrow(F)_k) = arrow(M)_(O, arrow(W)) = (dif arrow(#moment-cinetique.symbol))/(dif t) = arrow(0) \
-  "Si" (dif arrow(#moment-cinetique.symbol))/(dif t) = arrow(0) "alors" arrow(#moment-cinetique.symbol) "est une constante, donc" \
-  arrow(#moment-cinetique.symbol) = I ω = "Constante".
+  sum_k arrow(M)_(G, arrow(F)_k) = arrow(M)_(G, arrow(W)) = (dif arrow(#moment-cinetique.symbol)_G)/(dif t) = arrow(0) \
+  "Si" (dif arrow(#moment-cinetique.symbol)_G)/(dif t) = arrow(0) "alors" arrow(#moment-cinetique.symbol)_G "est une constante, donc" \
+  arrow(#moment-cinetique.symbol)_G = I_G arrow(omega) = "Constante".
 $
 
 On appelle ce principe la *conservation #moment-cinetique.du* en phase aérienne.

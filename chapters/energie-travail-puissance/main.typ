@@ -430,9 +430,10 @@ La première formulation ($W_(2a)$) se lit comme l'intégrale, au cours du temps
 La seconde formulation ($W_(2b)$) prend la valeur absolue des puissances articulaires plutôt que la valeur absolue de la somme des puissances.
 Leur version discrétisée au cours du temps, donne :
 $
-  W_(2a) = sum_(t=0)^(T-1) abs(sum_k P_k (t)) Delta t quad quad "et" quad quad
-  W_(2b) = sum_(t=0)^(T-1) sum_k abs(P_k (t)) Delta t.
+  W_(2a) approx sum_(t=0)^(T-1) abs(sum_k overline(P)_(k,t)) Delta t quad quad "et" quad quad
+  W_(2b) approx sum_(t=0)^(T-1) sum_k abs(overline(P)_(k,t)) Delta t,
 $
+où $overline(P)_(k,t)$ est la puissance moyenne de l'articulation $k$ entre les instants $t$ et $t+1$ (avec $overline(P)_(k,t) = (P_k (t) + P_k (t+1)) slash 2$ pour la méthode des trapèzes).
 
 Nous allons tout d'abord présenter un exemple graphique pour bien comprendre les étapes de ce calcul (@fig:power-work).
 #figure(

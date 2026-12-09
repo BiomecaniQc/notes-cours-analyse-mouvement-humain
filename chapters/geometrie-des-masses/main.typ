@@ -149,8 +149,8 @@ La première chose à faire est de repérer les centres articulaires (extrémit�
 Pour la jambe, il faut repérer l'axe du genou et la malléole latérale.
 Ensuite, on trace le segment qui joint les deux extrémités.
 Le plus souvent, ce trait suit l'axe longitudinal du segment.
-L'étape suivante consiste à mesurer la longueur du segment ($l_("jambe") = #qty[31.5][mm]$); cette longueur multipliée par le rapport donné par la table (position relative du CM) permet de placer le centre de masse du segment.
-Pour la jambe, on utilise la valeur $0.433$, soit $31.5 times 0.433 = #qty[13.6][mm]$.
+L'étape suivante consiste à mesurer la longueur du segment ($l_("jambe") = #qty[27.8][mm]$); cette longueur multipliée par le rapport donné par la table (position relative du CM) permet de placer le centre de masse du segment.
+Pour la jambe, on utilise la valeur $0.433$, soit $27.8 times 0.433 = #qty[12.0][mm]$.
 On reporte alors cette distance à partir de l'extrémité proximale pour placer le centre de masse sur l'axe du segment.
 Après projection de la position obtenue sur les axes du repère, il suffit de mesurer les coordonnées.
 On peut répéter cette démarche pour les différents segments corporels et, en utilisant les masses relatives, trouver la position du centre de masse global.
@@ -166,7 +166,7 @@ En utilisant la table de Winter et un modèle à trois segments (membres supéri
     trampoliniste-jambe(height: 1.7in), trampoliniste-exemple(height: 1.7in),
     [A)], [B)],
   ),
-  caption: [Estimation du centre de masse de la trampoliniste (#qty[1.61][m], #qty[55][kg]). A) Placement du centre de masse de la jambe. B) Centres de masse segmentaires du modèle à trois segments.],
+  caption: [Estimation du centre de masse de la trampoliniste (#qty[1.61][m], #qty[55][kg]). A) Placement du centre de masse de la jambe. B) Centres de masse segmentaires du modèle à trois segments (MI, TT, MS) et centre de masse du corps ($G$).],
 )<fig:center-of-mass>
 
 
@@ -207,8 +207,8 @@ On va utiliser le tableau suivant pour estimer la position du centre de masse du
         table.cell(
           fill: table-header-color,
         )[$frac(style: "horizontal", m_k, m)$],
-        table.cell(fill: table-header-color)[$m_k O G_x$],
-        table.cell(fill: table-header-color)[$m_k O G_y$],
+        table.cell(fill: table-header-color)[$m_k / m O G_x$],
+        table.cell(fill: table-header-color)[$m_k / m O G_y$],
 
         [MI],
         [57],
@@ -219,7 +219,7 @@ On va utiliser le tableau suivant pour estimer la position du centre de masse du
         [$2 times 0.161$],
         [15.5],
         [9.3],
-        [TT], [39], [0.66], [25.7], [84], [19], [0.578], [48.6], [11.0],
+        [TT], [39], [0.66], [25.7], [95], [19], [0.578], [54.9], [11.0],
         [MS],
         [36.5],
         [0.53],
@@ -233,7 +233,7 @@ On va utiliser le tableau suivant pour estimer la position du centre de masse du
         table.cell(colspan: 5, stroke: none, []),
         table.cell(colspan: 2, stroke: none)[
           $ arrow(O G) = sum_(k=1)^n m_k / m arrow(O G_k) $],
-        [*76.4*],
+        [*82.7*],
         [*23.8*],
       )
     ],

@@ -49,11 +49,11 @@
     lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - t_i)$],
 
     rspan(2)[vitesse tangentielle],
-    lspan(1)[$arrow(v) = R omega$],
-    grid.cell(rowspan: 3, align: left + horizon)[où $R$ est le rayon],
+    lspan(1)[$v = r omega$],
+    grid.cell(rowspan: 3, align: left + horizon)[où $r$ est le rayon],
     rspan(2)[accélération tangentielle],
-    lspan(1)[$arrow(a)_T = R alpha$],
-    rspan(2)[accélération radiale], lspan(1)[$arrow(a)_R = R omega^2$],
+    lspan(1)[$a_T = r alpha$],
+    rspan(2)[accélération radiale], lspan(1)[$a_R = r omega^2$],
 
     // Inertie
     span(4)[*Inertie*],
@@ -63,7 +63,7 @@
     lspan(1)[$I_O = m d^2$],
 
     rspan(1)[position du\ centre de masse],
-    lspan(1)[$ m arrow(O G)= sum_(k=1)^n m_k arrow(O G)_k $],
+    lspan(1)[$ m arrow(O G)= sum_(k=1)^n m_k arrow(O G_k) $],
     span(2)[],
 
     // Cinétique
@@ -77,7 +77,7 @@
     lspan(1)[$ arrow(p) = sum_k^n m_k arrow(v)_k $],
     rspan(1)[#moment-cinetique.name\ du corps],
     lspan(1)[$
-      arrow(#moment-cinetique.symbol) = sum_k^n ( I_k arrow(omega)_k + arrow(O G)_k times m_k arrow(v)_k)
+      arrow(#moment-cinetique.symbol) = sum_k^n ( I_k arrow(omega)_k + arrow(O G_k) and m_k arrow(v)_k)
     $],
 
     // Efforts
@@ -114,19 +114,24 @@
     lspan(2)[
       $W = arrow(F) dot arrow(d) = norm(arrow(F)) cos(theta) times norm(arrow(d))$
     ],
-    rspan(2)[Travail articulaire\ (via la dépense énergétique)],
+    rspan(2)[Travail articulaire\ (via le travail des forces internes)],
     lspan(2)[$
-      W_1=integral_(t_i)^(t_f) abs(Delta E_"C" + Delta E_"PP" - W_arrow(F))
+      W_1 &= integral_(t_i)^(t_f) abs(dif E_"C" + dif E_"PP" - delta W_arrow(F)_"c") \
+      &approx sum_(t=0)^(T-1) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t))
     $],
     rspan(
       2,
-    )[Travail articulaire\ (via le travail des forces internes, borne minimale)],
+    )[Travail articulaire\ (via les puissances articulaires, borne minimale)],
     lspan(2)[$
-      W_(2a) = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t
+      W_(2a) & = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t \
+             & approx sum_(t=0)^(T-1) abs(sum_k overline(P)_(k,t)) Delta t
     $],
-    rspan(2)[Travail articulaire\ (via le travail des forces, borne maximale)],
+    rspan(
+      2,
+    )[Travail articulaire\ (via les puissances articulaires, borne maximale)],
     lspan(2)[$
-      W_(2b) = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t
+      W_(2b) & = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t \
+             & approx sum_(t=0)^(T-1) sum_k abs(overline(P)_(k,t)) Delta t
     $],
     rspan(2)[Puissance],
     lspan(2)[$ P = (W) / (Delta t) = (Delta E) / (Delta t) $],
@@ -145,7 +150,7 @@
     lspan(2)[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$],
 
     rspan(2)[Poussée d'Archimède],
-    lspan(2)[$P_A = - rho V arrow(g)$],
+    lspan(2)[$arrow(P)_A = - rho V arrow(g)$],
   )
 }
 

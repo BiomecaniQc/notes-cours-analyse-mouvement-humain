@@ -40,10 +40,10 @@ La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la c
     norm(arrow(A B)) & approx #qty[72.8][m]
   $
 
-  On voit bien que la distance est plus courte.
+  On voit bien que le déplacement est beaucoup plus court que la distance parcourue.
 ]
 
-Pour avoir le déplacement le plus précis, il faut pouvoir mesurer la position très souvent et calculer le déplacement total comme la somme de petits déplacements.
+Pour avoir la distance parcourue la plus précise, il faut pouvoir mesurer la position très souvent et la calculer comme la somme des longueurs de petits déplacements.
 Pour faire des calculs sur la cinématique du mouvement, il faut de nombreuses mesures de temps et des positions correspondantes.
 
 == Vitesse linéaire

@@ -238,10 +238,10 @@ $
     )
   }
 
-  Si l'athlète a une masse de #qty[70][kg], sachant que l'impulsion est égale à la variation de la quantité de mouvement ($arrow(p)$), sa variation de vitesse sera de:
+  Si l'athlète a une masse de #qty[70][kg], sachant que l'impulsion est égale à la variation de la quantité de mouvement ($Delta arrow(p)$), sa variation de vitesse sera de:
   $
-    arrow(p) = m Delta arrow(v) \
-    Delta arrow(v) = arrow(p) / m \
+    Delta arrow(p) = m Delta arrow(v) \
+    Delta arrow(v) = (Delta arrow(p)) / m \
     Delta arrow(v) = 10.2 / 70 approx #qty[0.146][m/s].
   $
   L'unité d'une impulsion est le #unit[N s], puisqu'il s'agit du produit de la force par le temps.
@@ -273,7 +273,7 @@ Un sportif peut partir avec les genoux très fléchis et réaliser une extension
   On remarque dès à présent que la variation de vitesse des deux sportifs sera identique.
   L'étape suivante consiste à estimer la vitesse au décollage: $arrow(F) Delta t = m Delta arrow(v) = #qty[195][N s]$.
   La variation de vitesse s'exprime comme l'impulsion divisée par la masse:
-  $Delta arrow(v) = arrow(p) / m = 195 / 70 approx #qty[2.786][m /s]$.
+  $Delta arrow(v) = (Delta arrow(p)) / m = 195 / 70 approx #qty[2.786][m /s]$.
   Comme la vitesse avant d'entamer l'impulsion est nulle ($arrow(v)_i = 0$), la vitesse finale au décollage sera de: $Delta arrow(v) = arrow(v)_f - arrow(v)_i = 2.786 - 0 = #qty[2.786][m /s]$.
 
   #figure(
@@ -396,7 +396,7 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
   D'un point de vue anatomique ce mouvement sollicite les articulations glénohumérale, scapulothoracique et sternoclaviculaire.
   Les forces externes appliquées au système "sujet" sont son poids ($arrow(W)$) et la force de réaction au sol ($arrow(R)$).
   Les vitesses à l'instant initial ($v_i = #qty[0][m / s]$) et à l'instant final sont nulles ($v_f = #qty[0][m / s]$).
-  La variation de vitesse entre le début et la fin est par conséquent nulle ($Delta v = #qty[0][m / s]$) de même que l'impulsion totale de la résultante des forces ($arrow(p) = #qty[0][N s]$).
+  La variation de vitesse entre le début et la fin est par conséquent nulle ($Delta v = #qty[0][m / s]$) de même que l'impulsion totale de la résultante des forces ($Delta arrow(p) = #qty[0][N s]$).
   Comme les bras se déplacent vers le haut, le centre de masse se déplace vers le haut selon l'axe vertical, en fonction de la position des centres de masse des membres supérieurs et de leur masse relative.
   Comme les bras sont sans mouvement au début et à la fin, ce mouvement d'abduction demande des accélérations positives puis négatives pour initier puis freiner le mouvement.
   En raison des accélérations des membres supérieurs dans le plan frontal, la composante verticale de la réaction au sol va être modifiée en fonction des masses accélérées (principe fondamental de la dynamique).

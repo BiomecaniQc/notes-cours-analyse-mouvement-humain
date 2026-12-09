@@ -222,7 +222,7 @@ C'est pour cette raison, ainsi qu'en raison du changement du bras de levier des 
 La came avec son rayon variable s'adapte à la physiologie humaine pour que le muscle puisse développer sa force maximale quel que soit l'angle articulaire.
 Le muscle ne peut pas non plus produire sa force maximale dès qu'il y a une vitesse de mouvement.
 En concentrique, la force diminue en fonction de la vitesse de mouvement jusqu'à devenir quasi nulle quand la vitesse est trop grande.
-Par contre, la force peut être plus élevée en excentrique (jusqu'à $130%$ de la force maximale isométrique).
+Par contre, la force peut être plus élevée en excentrique (jusqu'à $150%$ de la force maximale isométrique).
 
 D'un point de vue pédagogique, il faut éviter des mouvements qui demandent une grande force en excentrique et des angles de grande amplitude, surtout en période de croissance.
 Ces mouvements, comme les sauts depuis un angle de genou très fermé, peuvent être éprouvants pour le système musculo-squelettique.

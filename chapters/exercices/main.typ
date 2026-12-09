@@ -443,7 +443,7 @@
     $
       #[#qty[40][km/h] représente #qty[11.11][m/s] ($40 times 1000 / 3600$)] \
       E_"C" = 1 / 2 times (10+70) times 11.11^2 \
-      E_"C" = #qty[4937][J]
+      E_"C" approx #qty[4938][J]
     $
   ],
   show-answer: show-answers,
@@ -670,7 +670,7 @@
 
 #written-question(
   [
-    Quelle est la résistance aérodynamique d'un cycliste en position traditionnelle, les mains en bas du guidon, sachant qu'il a les caractéristiques suivantes:
+    Quelle est la résistance aérodynamique d'un cycliste les coudes posés en avant du guidon, sachant qu'il a les caractéristiques suivantes:
     - masse = #qty[70][kg]
     - masse volumique de l'air = #qty[1.22][kg/m^3];
     - vitesse = #qty[12][m/s];
@@ -1026,7 +1026,7 @@
 
 #written-question(
   [
-    En utilisant la table de Winter (@table:winter) et la figure suivante, déterminer la position du centre de masse.
+    En utilisant la table de Winter (@table:winter) et la figure suivante, construire graphiquement la position du centre de masse.
     #align(center, carpe-vierge(width: 70%))
   ],
   [

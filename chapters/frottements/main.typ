@@ -248,8 +248,8 @@ La forme de la balle de golf, avec ses creux, est très complexe.
 Il est presque plus facile de simuler avec précision les écoulements autour d'un avion qu'autour d'une balle de golf.
 À l'époque où la balle était lisse, les joueurs se sont rendu compte que les balles abimées allaient plus loin.
 Il existe aujourd'hui de nombreux brevets quant à la répartition, au nombre et à la forme des creux pour augmenter la performance en termes de distance parcourue.
-Les creux permettent "d'accrocher" les couches d'air, et les turbulences apparaissent plus tard.
-Moins d'énergie est alors perdue dans les turbulences, ce qui favorise une plus longue trajectoire aérienne.
+Les creux rendent turbulente la fine couche d'air qui frotte sur la balle (la couche limite); plus énergique, elle reste collée plus longtemps à la surface et ne se détache que plus loin vers l'arrière.
+Le sillage (zone de basse pression derrière la balle) est alors plus petit et la traînée diminue, ce qui favorise une plus longue trajectoire aérienne.
 
 ==== Dépense énergétique en course
 Dans d'autres activités où les vitesses sont moindres, la résistance aérodynamique ne doit pas être négligée.
@@ -406,14 +406,14 @@ Voici un petit tableau qui récapitule la densité des tissus humains:
 #figure(caption: [Exemple de densité des tissus humains], align(center)[#table(
     columns: 2,
     [Tissu], [Densité],
-    [Graisse], [0,7 - 0,9],
-    [Muscle], [0,9 - 1,1],
-    [Os], [1,5 - 2,0],
+    [Graisse], [0,90 - 0,95],
+    [Muscle], [1,04 - 1,05],
+    [Os], [1,4 - 1,9],
     [Eau], [1,0],
   )
 ])
 
-En regardant les densités, on peut déduire qu'un squelette coule et que la graisse flotte.
+En regardant les densités, on peut déduire que le squelette et les muscles coulent, alors que la graisse flotte.
 La densité globale du corps humain se situe en moyenne à $0.985$; par conséquent, il flotte.
 Bien entendu, une personne avec plus de tissu adipeux flottera mieux qu'une personne maigre.
 

@@ -252,7 +252,8 @@ Ce petit calcul peut être intéressant lors de l'achat d'un vélo ou pour donne
 On parle souvent de #link("https://fr.wikipedia.org/wiki/Force_centrifuge")[force centrifuge] quand on évoque la rotation.
 Cette force, que l'on ressent quand on fait tourner une fronde ou un seau plein d'eau, sous-entend qu'il y a une accélération.
 Pour obtenir une trajectoire circulaire, il faut qu'il y ait une accélération vers le centre du cercle, c'est-à-dire une accélération #link("https://fr.wikipedia.org/wiki/Force_centrip%C3%A8te")[centripète].
-La force centrifuge est la réaction de la force centripète, mais n'existe que du point de vue de l'objet qui tourne, car elle est une force fictive.
+La force centrifuge apparait en même temps que la force centripète, avec la même intensité, mais dirigée vers l'extérieur du cercle.
+Ce n'est toutefois pas une force réelle : c'est une force fictive (force d'inertie), qui n'existe que du point de vue de l'objet qui tourne.
 
 Utilisons la @fig:tangent-acceleration pour montrer la relation entre la vitesse de rotation et l'accélération centripète.
 La vitesse est perpendiculaire au rayon.

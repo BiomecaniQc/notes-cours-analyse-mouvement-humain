@@ -11,6 +11,10 @@
     } else { 1pt }
   },
   inset: 6pt,
+  // Les deux lignes d'en-tête sont grises. Le `set table(fill: ...)` du gabarit
+  // ne s'applique pas ici : la table est construite dans ce module, hors de
+  // la portée de la règle.
+  fill: (x, y) => if y < 2 { table-header-color },
   table.cell(rowspan: 2)[Membre],
   table.cell(align: center, colspan: 3)[Extrémités],
   table.cell(rowspan: 2)[Masse \ relative],
@@ -21,7 +25,7 @@
   table.cell(fill: table-header-color)[*Proximal*],
   table.cell(fill: table-header-color)[*Distal*],
 
-  [Tête, cou, tronc], [épaule], [→], [hanche], [0.578], [0.660], [0.340],
+  [Tête, cou, tronc], [hanche], [→], [épaule], [0.578], [0.660], [0.340],
 
   [Tête, cou],
   [7#super[e] cervicale],
@@ -51,5 +55,5 @@
 
   [Cuisse], [hanche], [→], [genou], [0.100], [0.433], [0.567],
 
-  [Membre inf.], [hanche], [→], [malléole lat.], [0.161], [0.447], [0.533],
+  [Membre inf.], [hanche], [→], [malléole lat.], [0.161], [0.447], [0.553],
 )
