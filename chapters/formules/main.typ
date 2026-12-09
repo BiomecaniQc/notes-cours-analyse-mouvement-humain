@@ -117,21 +117,21 @@
     rspan(2)[Travail articulaire\ (via le travail des forces internes)],
     lspan(2)[$
       W_1 &= integral_(t_i)^(t_f) abs(dif E_"C" + dif E_"PP" - delta W_arrow(F)_"c") \
-      &approx sum_(t=0)^(T-1) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t))
+      &approx sum_(t=t_i)^(t_(f-1)) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t))
     $],
     rspan(
       2,
     )[Travail articulaire\ (via les puissances articulaires, borne minimale)],
     lspan(2)[$
       W_(2a) & = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t \
-             & approx sum_(t=0)^(T-1) abs(sum_k overline(P)_(k,t)) Delta t
+             & approx sum_(t=t_i)^(t_(f-1)) abs(sum_k overline(P)_(k,t)) Delta t
     $],
     rspan(
       2,
     )[Travail articulaire\ (via les puissances articulaires, borne maximale)],
     lspan(2)[$
       W_(2b) & = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t \
-             & approx sum_(t=0)^(T-1) sum_k abs(overline(P)_(k,t)) Delta t
+             & approx sum_(t=t_i)^(t_(f-1)) sum_k abs(overline(P)_(k,t)) Delta t
     $],
     rspan(2)[Puissance],
     lspan(2)[$ P = (W) / (Delta t) = (Delta E) / (Delta t) $],

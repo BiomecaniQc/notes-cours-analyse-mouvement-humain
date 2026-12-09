@@ -276,7 +276,7 @@ Comme pour les analyses précédentes, on s'intéresse à de petits intervalles 
 Dans le cas du travail, le travail calculé sur un petit intervalle de temps s'appelle travail élémentaire et se note: $Delta W = arrow(F) dot Delta arrow(d)$.
 Le travail total est la somme des travaux élémentaires, ou l'intégrale si $Delta arrow(d)$ est infiniment petit ($dif arrow(d)$) :
 $
-  W = sum_(t=0)^T arrow(F)_t dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot dif arrow(d).
+  W = sum_(t=t_i)^(t_(f-1)) arrow(F)_t dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot dif arrow(d).
 $
 Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps.
 
@@ -313,7 +313,7 @@ $
   P_"Translation" = arrow(F) dot arrow(v) \
   P_"Rotation" = arrow(M) dot arrow(omega).
 $
-Lorsque l'on parle de la puissance articulaire, seul le produit du moment articulaire (ou couple articulaire) par la vitesse angulaire de l'articulation nous intéresse car le point d'application des forces entre les différents segments ne bouge pas.
+Lorsque l'on parle de la puissance articulaire, seul le produit du moment articulaire (ou couple articulaire) par la vitesse angulaire de l'articulation nous intéresse car les forces de réaction articulaires, égales et opposées sur les deux segments, ont un travail net nul.
 En effet, on modélise les articulations comme des pivots ou des sphéroïdes, c'est-à-dire que les segments ne font que tourner les uns par rapport aux autres, il n'y a pas de translation.
 
 L'unité de la puissance est le watt $[#unit[W]]$ tel que $#qty[1][W] = #qty[1][J / s]$.
@@ -357,25 +357,25 @@ Dans le cas d'une articulation où plusieurs muscles agissent simultanément ave
   Par exemple, calculer la puissance articulaire à l'épaule et au coude pour un mouvement de flexion --- extension (la flexion étant positive) et interpréter le mouvement.
 
   Pour l'épaule : \
-  - vitesse articulaire $arrow(omega)_"Épaule" = #qty[34][rad/s]$ \
+  - vitesse articulaire $arrow(omega)_"Épaule" = #qty[3.4][rad/s]$ \
   - moment articulaire $arrow(M)_"Épaule" = #qty[67][N m]$
   Pour le coude : \
-  - vitesse articulaire $arrow(omega)_"Coude" = #qty[-45][rad/s]$ \
+  - vitesse articulaire $arrow(omega)_"Coude" = #qty[-4.5][rad/s]$ \
   - moment articulaire $arrow(M)_"Coude" = #qty[34][N m]$
 
 
   La puissance à l'épaule est égale à
   $
-    P_"Épaule" = arrow(M)_"Épaule" dot arrow(omega)_"Épaule" = 34 times 67 = #qty[2278][W]
+    P_"Épaule" = arrow(M)_"Épaule" dot arrow(omega)_"Épaule" = 3.4 times 67 = #qty[227.8][W]
   $
   C'est un effort de flexion concentrique, c'est-à-dire que les fléchisseurs du bras (#eg, grand pectoral, faisceau antérieur du deltoïde) produisent de la force musculaire pour générer un effort de flexion qui entraine le déplacement du bras dans cette même direction.
 
   Au coude, la puissance est de
   $
-    P_"Coude" = arrow(M)_"Coude" dot arrow(omega)_"Coude" = -45 times 34 = #qty[-1530][W]
+    P_"Coude" = arrow(M)_"Coude" dot arrow(omega)_"Coude" = -4.5 times 34 = #qty[-153][W]
   $
   C'est un effort de flexion excentrique.
-  Le biceps brachial et le brachial antérieur produisent un effort de flexion sur le coude; toutefois, cette force n'est pas suffisante pour déplacer le bras en flexion, car la vitesse du bras est négative, ce qui implique que le coude s'étend.
+  Le biceps brachial et le brachial antérieur produisent un effort de flexion sur le coude; toutefois, cette force n'est pas suffisante pour déplacer l'avant-bras en flexion, car la vitesse de l'avant-bras est négative, ce qui implique que le coude s'étend.
 ]
 
 
@@ -413,7 +413,7 @@ On introduit la valeur absolue dans l'expression, car les travaux excentriques e
 On note ce travail $W_1$:
 $
   W_1 = integral_(t_i)^(t_f) abs(dif E_"C" + dif E_"PP" - delta W_arrow(F)_"c"), quad "avec" delta W_arrow(F)_"c" = arrow(F)_"c" dot dif arrow(r)_"c"\
-  W_1 approx sum_(t=0)^(T-1) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t)), quad "avec" W_(arrow(F)_"c",t) = arrow(F)_("c",t) dot Delta arrow(r)_("c",t)
+  W_1 approx sum_(t=t_i)^(t_(f-1)) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t)), quad "avec" W_(arrow(F)_"c",t) = arrow(F)_("c",t) dot Delta arrow(r)_("c",t)
 $
 où les $Delta$ sont calculés entre les instants $t$ et $t+1$, et $arrow(F)_("c",t)$ est la force de contact moyenne sur ce même intervalle.
 
@@ -425,15 +425,15 @@ $
   W_(2b) = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t.
 $
 
-La différence tient à la position de la valeur absolue $norm("")$.
+La différence tient à la position de la valeur absolue $abs("")$.
 La première formulation ($W_(2a)$) se lit comme l'intégrale, au cours du temps et du début à la fin du mouvement, de la valeur absolue de la somme des puissances articulaires.
 La seconde formulation ($W_(2b)$) prend la valeur absolue des puissances articulaires plutôt que la valeur absolue de la somme des puissances.
 Leur version discrétisée au cours du temps, donne :
 $
-  W_(2a) approx sum_(t=0)^(T-1) abs(sum_k overline(P)_(k,t)) Delta t quad quad "et" quad quad
-  W_(2b) approx sum_(t=0)^(T-1) sum_k abs(overline(P)_(k,t)) Delta t,
+  W_(2a) approx sum_(t=t_i)^(t_(f-1)) abs(sum_k overline(P)_(k,t)) Delta t quad quad "et" quad quad
+  W_(2b) approx sum_(t=t_i)^(t_(f-1)) sum_k abs(overline(P)_(k,t)) Delta t,
 $
-où $overline(P)_(k,t)$ est la puissance moyenne de l'articulation $k$ entre les instants $t$ et $t+1$ (avec $overline(P)_(k,t) = (P_k (t) + P_k (t+1)) slash 2$ pour la méthode des trapèzes).
+où $overline(P)_(k,t)$ est la puissance moyenne de l'articulation $k$ entre les instants $t$ et $t + Delta t$ (avec $overline(P)_(k,t) = (P_k (t) + P_k (t + Delta t)) slash 2$ pour la méthode des trapèzes).
 
 Nous allons tout d'abord présenter un exemple graphique pour bien comprendre les étapes de ce calcul (@fig:power-work).
 #figure(
@@ -458,10 +458,12 @@ Il est enfin possible de calculer l'intégrale de cette somme (aire sous la cour
 
 On note que la première formulation ($W_(2a)$) s'approche du résultat obtenu avec l'équation $W_1$ et donne des valeurs plus faibles, puisque les articulations se compensent.
 Inversement, la seconde formulation ($W_(2b)$) donne des valeurs de dépense énergétique plus élevées et approche la valeur maximale théorique.
-La valeur réelle de la dépense énergétique est certainement située quelque part entre les résultats de ces deux formulations:
+La valeur réelle du travail mécanique interne est vraisemblablement située entre les résultats de ces deux formulations:
 $
-  W_1 approx W_(2a) < "Dépense énergétique réelle" < W_(2b).
+  W_1 approx W_(2a) < "Travail mécanique interne réel" < W_(2b).
 $
+Cet encadrement reste approximatif : les cocontractions, invisibles dans le moment articulaire net, peuvent faire dépasser $W_(2b)$.
+De plus, la dépense métabolique réelle est environ quatre fois plus grande que ce travail mécanique, puisque les trois quarts de l'énergie sont dissipés sous forme de chaleur.
 
 #interesting-note[
   Afin de bien comprendre la différence entre les deux calculs de la dépense énergétique mécanique à partir des puissances articulaires, vous pouvez compléter le tableau ci-dessous.
