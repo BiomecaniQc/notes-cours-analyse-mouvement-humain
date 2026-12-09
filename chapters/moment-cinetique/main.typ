@@ -30,8 +30,13 @@ Pour illustrer l'expression mathématique, il faut comprendre que, pour avoir un
 Si on comprend facilement comment créer de la vitesse linéaire avec nos segments, il est plus difficile de se représenter la manière efficace de créer #moment-cinetique.du, surtout en ce qui concerne le moment de la quantité de mouvement.
 
 === Quantité de mouvement et blocage
-Ce premier exemple avec le pingouin illustre le phénomène du croche-pied.
+Ce premier exemple avec le pingouin (@vid:pinguin) illustre le phénomène du croche-pied.
 Une personne qui se déplace possède une certaine quantité de mouvement; lorsque son pied se retrouve bloqué et devient un centre de rotation, ses segments distaux (tronc-tête-bras) ont toujours une quantité de mouvement qui crée #moment-cinetique.un vers l'avant… et elle tombe en tournant vers l'avant.
+
+#video-figure(
+  url: "https://www.youtube.com/watch?v=Rp8Inx5caSs",
+  caption: [Rotation par quantité de mouvement et blocage.],
+)<vid:pinguin>
 
 Dans l'exemple ci-dessous, le gymnaste réalise un salto avant à partir d'une course d'élan.
 La quantité de mouvement de la course d'élan a pour effet la création #moment-cinetique.du lorsque les pieds viennent se bloquer sur le sol au moment de l'appel.

@@ -318,7 +318,7 @@ En effet, on modélise les articulations comme des pivots ou des sphéroïdes, c
 
 L'unité de la puissance est le watt $[#unit[W]]$ tel que $#qty[1][W] = #qty[1][J / s]$.
 La puissance des moteurs thermiques (#eg, dans les voitures) est souvent exprimée en #link("https://fr.wikipedia.org/wiki/Cheval-vapeur")[chevaux-vapeur], pour son aspect concret et pour éviter de donner des puissances en watts comportant beaucoup de chiffres.
-Un cheval-vapeur $[#unit[ch]]$ correspond à $#qty[1][ch] approx #qty[735.4][W]$ dans le système métrique et $#qty[1][hp] approx #qty[745.7][W]$ dans le système impérial (_horsepower_).
+Un cheval-vapeur $[#unit[ch]]$ correspond à $#qty[1][ch] approx #qty[735.5][W]$ dans le système métrique et $#qty[1][hp] approx #qty[745.7][W]$ dans le système impérial (_horsepower_).
 Comme on peut également parler de cheval-vapeur électrique européen ou britannique et d'âne-vapeur, on s'en tiendra aux watts!
 
 Pour une articulation, la puissance est le produit scalaire entre le moment articulaire ($arrow(M)$) (l'effort à l'articulation généré par toutes les forces musculaires qui croisent l'articulation) et la vitesse angulaire ($omega$).

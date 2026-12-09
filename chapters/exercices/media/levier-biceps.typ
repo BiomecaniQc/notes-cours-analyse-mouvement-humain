@@ -17,4 +17,5 @@
   pivot-label: $A$,
   object: "ball",
   vertical-force: true,
+  label-fill: white,
 )
