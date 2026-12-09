@@ -29,8 +29,8 @@ Ensuite, chaque composante se calcule comme la différence de deux produits.
   caption: [Moyen mnémotechnique pour retrouver l'expression d'un produit vectoriel.],
 )
 
-Lorsque l'on travaille dans le plan $x O y$, par exemple, le vecteur #moment-cinetique.name (ou moment de la quantité de mouvement) est porté par l'axe $O_z$, celui qui est perpendiculaire au plan $x O y$.
-En développant l'expression du produit vectoriel entre $arrow(a)$ et $arrow(b)$ en posant les composantes en $z$ égales à zéro, on retrouve uniquement une composante en $z$ pour le vecteur $C$.
+Lorsque l'on travaille dans le plan $x O y$, par exemple, le vecteur moment (de force ou #moment-cinetique.name) est porté par l'axe $O z$, celui qui est perpendiculaire au plan $x O y$.
+En développant l'expression du produit vectoriel entre $arrow(A)$ et $arrow(B)$ en posant les composantes en $z$ égales à zéro, on retrouve uniquement une composante en $z$ pour le vecteur $arrow(C)$.
 
 $
   vec(x_C, y_C, z_C) =
@@ -55,7 +55,7 @@ Si la force n'est pas perpendiculaire, seule une partie contribue au moment de f
 
 La norme du produit vectoriel se calcule comme le produit des normes des vecteurs par la valeur absolue du sinus de l'angle formé par les deux vecteurs.
 L'intensité peut se représenter comme la surface formée par les deux vecteurs; plus les vecteurs sont longs et forment un angle droit, plus la surface est importante.
-Le sinus d'un angle de #to-degree(90) vaut $1$ et cette valeur tend vers $0$ si l'angle devient aigu ($sin(#to-degree(0))$) ou obtus ($sin(#to-degree(180))$).
+Le sinus d'un angle de #to-degree(90) vaut $1$ et cette valeur tend vers $0$ lorsque l'angle se rapproche de #to-degree(0) ou de #to-degree(180) (vecteurs colinéaires).
 
 #figure(
   scaled-include(path("media/produit-vectoriel-aire.typ"), width: 100%),
@@ -75,7 +75,7 @@ Des exemples de ces deux méthodes sont montrés à la figure ci-dessous.
 == Leviers
 #see-handbook[Chapitre 3]
 
-Le levier fait partie des huit machines simples (#ie, levier, roue, poulie, coin, plan incliné, vis, engrenage et treuil).
+Le levier fait partie des six machines simples (#ie, levier, roue et axe, poulie, plan incliné, coin et vis).
 Un levier est une pièce rigide, allongée, généralement en liaison pivot, qui permet de transformer un mouvement.
 Le centre de rotation est appelé le point d'appui et le bras de levier est la distance séparant une extrémité de son point d'appui.
 Le bras de levier du côté de la force motrice est dit bras de force et celui du côté de la résistance, bras de résistance.

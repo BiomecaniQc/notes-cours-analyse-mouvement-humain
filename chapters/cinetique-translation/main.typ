@@ -342,7 +342,7 @@ En associant ces données à un modèle anthropométrique, la position des centr
 Par exemple, le modèle proportionnel de Winter (1990) place les centres de masse segmentaires le long du segment, défini par ses articulations proximale et distale, à une distance qui correspond à un pourcentage donné de la longueur du segment (voir @sec:modeles-anthrometriques).
 Une fois la position des centres de masse segmentaires connue au cours du temps, il est possible de calculer leur vitesse en utilisant une technique de différences finies:
 $
-  v_k = (p_(k+1) - p_(k-1)) / (t_(k+1) - t_(k-1)).
+  v_k = (r_(k+1) - r_(k-1)) / (t_(k+1) - t_(k-1)).
 $
 
 
@@ -368,7 +368,7 @@ La résultante cinétique, ou quantité de mouvement totale du système, s'appli
 
 Nous allons à présent travailler à partir d'un exemple sur les quantités d'accélération.
 Nous avons vu que tout segment contribue par son accélération à l'accélération du centre de masse en fonction de sa masse.
-Par conséquent, la quantité d'accélération produit un changement des forces extérieures.
+Par conséquent, toute accélération d'un segment s'accompagne nécessairement d'une modification des forces extérieures.
 Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction de #to-degree(180) en #qty[1][s].
 
 #video-figure(
@@ -437,7 +437,7 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
           [$"CM"_"MS"_y$ \ $[#unit[m]]$],
           [$v_"MS"$ \ $[#unit[m / s]]$],
           [$a_"MS"$ \ $[#unit[m / s^2]]$],
-          [$m times a#sub[y]$],
+          [$m_"MS" times a_"MS"$],
 
           // Lignes générées à partir des données partagées avec les graphiques
           ..abduction-positions
