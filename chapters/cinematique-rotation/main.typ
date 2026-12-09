@@ -103,7 +103,7 @@ $
 $
 
 où $Delta t$ correspond à la période d'acquisition, soit l'inverse de la fréquence.
-Comme il faut une image avant et une image après, on ne peut pas calculer la vitesse à la première et à la dernière image.
+Comme il faut une image avant et une image après, on ne peut pas calculer la vitesse à la première et à la dernière image; l'accélération, calculée à partir des vitesses, manque donc aux deux premières et aux deux dernières images.
 
 #interesting-note[
   Par exemple, si on a une caméra vidéo à 25 images par seconde, la période est de $1/25 #unit[s]$, soit #qty[0.04][s].
@@ -125,14 +125,14 @@ Comme il faut une image avant et une image après, on ne peut pas calculer la vi
 == Cinématique angulaire --- cinématique linéaire
 #see-handbook[Chapitre 7.5]
 
-Il existe une relation entre la cinématique angulaire et la cinématique linéaire, qui provient de l'expression de la circonférence d'un cercle en fonction de son rayon: $l = 2 pi R$. En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par
-$d = Delta theta R$, où la rotation est exprimée en radians.
+Il existe une relation entre la cinématique angulaire et la cinématique linéaire, qui provient de l'expression de la circonférence d'un cercle en fonction de son rayon: $l = 2 pi r$. En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par
+$Delta d = r Delta theta$, où la rotation est exprimée en radians.
 Au lieu de prendre $2 pi$, qui correspond à un tour complet, on introduit dans la formule uniquement l'arc de cercle du déplacement angulaire.
 En connaissant le temps mis pour effectuer la rotation ou décrire l'arc de cercle, les vitesses angulaire et linéaire peuvent être calculées:
 $
   "de" overline(v) = (Delta d) / (Delta t)"," \
-  "on substitue" d=R Delta theta "et" omega=(Delta theta)/ (Delta t) \
-  "pour obtenir" overline(v) = (R Delta theta) / (Delta t)
+  "on substitue" Delta d = r Delta theta "et" overline(omega) = (Delta theta) / (Delta t) \
+  "pour obtenir" overline(v) = (r Delta theta) / (Delta t) = r overline(omega)
 $
 
 Le vecteur vitesse est tangent à la trajectoire et sa norme dépend du rayon et de la vitesse angulaire.

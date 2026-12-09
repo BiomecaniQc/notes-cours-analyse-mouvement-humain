@@ -146,7 +146,8 @@ La performance d'un projectile peut être de natures diverses: distance horizont
 Dans certains sports, comme le saut en longueur et le lancer du poids, la performance correspond à la *distance maximale*.
 Il est assez facile d'améliorer la performance des élèves simplement en travaillant la position au moment de l'éjection, que ce soit par la prise de marque en saut en longueur ou par une extension maximale de tout le corps.
 L'angle d'éjection a également beaucoup d'importance.
-Si, en théorie, l'angle optimal se situe entre $40$ et $45$ degrés, les angles utilisés en saut en longueur varient entre $18$ et $24$ degrés, et ceux du lancer du poids se situent autour de $40$ degrés.
+Si, en théorie, l'angle optimal se situe entre $40$ et $45$ degrés, les angles utilisés en saut en longueur varient entre $18$ et $24$ degrés.
+Au lancer du poids, l'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés.
 
 #video-figure(
   caption: [Angle optimal au lancer du poids.],
@@ -164,7 +165,8 @@ Voici un exemple illustré de l'effet des paramètres d'éjection sur la perform
 === Position initiale
 La position verticale peut être améliorée en lâchant le poids en fin d'extension des membres inférieurs (en étant sur la pointe des pieds) et supérieurs.
 La position horizontale peut être modifiée en plaçant le pied contre le butoir.
-Ces deux paramètres améliorent directement et linéairement la performance.
+Ces deux paramètres améliorent directement la performance.
+Chaque centimètre gagné horizontalement s'ajoute tel quel à la portée; un gain de hauteur l'améliore un peu moins que proportionnellement (lâcher #qty[0.2][m] plus haut ajoute environ #qty[0.18][m] à la portée).
 
 #figure(
   scaled-include(path("media/lancer-position-initiale.typ"), width: 100%),
@@ -173,9 +175,9 @@ Ces deux paramètres améliorent directement et linéairement la performance.
 
 === Vitesse et angle d'éjection
 La vitesse est le paramètre qui améliore le plus la performance; toutefois, il faut à la fois de la coordination et de la force pour pouvoir accélérer le poids à partir de l'arrêt.
-Comme la vitesse du poids est la somme de la vitesse du tronc et de la vitesse de la main, il ne faut pas négliger la technique pour donner au corps une grande vitesse.
+Comme le poids a la vitesse de la main, qui est la somme de la vitesse du tronc et de la vitesse de la main par rapport au tronc, il ne faut pas négliger la technique pour donner au corps une grande vitesse.
 L'angle d'éjection est également important.
-Il faut rechercher un angle autour de 40 degrés.
+L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés.
 
 #figure(
   scaled-include(path("media/lancer-vitesse-angle.typ"), width: 100%),
