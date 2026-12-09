@@ -33,10 +33,10 @@ Lorsque l'on se déplace sur la glace en patins et qu'on arrête de patiner, on 
 Personne ne se met à tourner subitement sans effectuer d'action.
 Il en sera de même avec une voiture qui roule sur une plaque de glace ou fait de l'aquaplanage; la voiture ne ralentit pas et poursuit en ligne droite même si l'on tourne le volant.
 Dans ces deux cas, la force de frottement entre le sol (#eg, la glace) et les patins ou les pneus est très faible; le principe d'inertie s'applique alors.
-Un autre exemple est la trajectoire d'un satellite.
-Les satellites qui sont au-delà de l'atmosphère n'ont pas besoin de force propulsive.
-Selon la vitesse à laquelle ils sont mis en orbite, ils seront géostationnaires, c'est-à-dire qu'ils tourneront à la même vitesse de rotation que la Terre, ou ils auront une vitesse relative à la Terre.
-Comme il n'y a pas d'air qui créerait une force de frottement, ces satellites vont conserver leur vitesse jusqu'à ce qu'ils rencontrent un débris spatial!
+Un autre exemple est la sonde _Voyager 1_, lancée en 1977.
+Après avoir été accélérée par ses moteurs, puis par le passage près de Jupiter et de Saturne, elle file aujourd'hui dans l'espace interstellaire, à plus de 24 milliards de kilomètres de la Terre.
+Aucun moteur ne la pousse plus et, si loin de tout astre, presque aucune force ne s'exerce sur elle : il n'y a ni air pour la freiner, ni planète proche pour dévier sa trajectoire.
+Elle poursuit donc sa route en ligne droite, à vitesse presque constante (environ #qty[17][km/s]), et continuera ainsi pendant des milliers d'années.
 
 #video-figure(
   caption: [Conservation du mouvement en microgravité],
@@ -48,7 +48,7 @@ Comme il n'y a pas d'air qui créerait une force de frottement, ces satellites v
   Soit un corps de masse $m$ constante, l'accélération subie par ce corps dans un référentiel galiléen est proportionnelle à la résultante des forces qu'il subit, et inversement proportionnelle à sa masse.
 ]
 
-L'équation associée à ce principe est $sum_k arrow(F)_k = m arrow(a)$ qui se lit: la somme (#sym.sum) des forces extérieures $arrow(F)_k$ ("$k$" car il y a souvent plusieurs forces appliquées à un système) est égale au produit de la masse $m$ par l'accélération du centre de masse du système $a$.
+L'équation associée à ce principe est $sum_k arrow(F)_k = m arrow(a)$ qui se lit: la somme (#sym.sum) des forces extérieures $arrow(F)_k$ ("$k$" car il y a souvent plusieurs forces appliquées à un système) est égale au produit de la masse $m$ par l'accélération du centre de masse du système $arrow(a)$.
 La formulation mathématique est un moyen d'écrire moins tout en restant très précis sur le sens.
 On peut décrire ce principe par des phrases plus compréhensibles:
 
@@ -58,15 +58,16 @@ On peut décrire ce principe par des phrases plus compréhensibles:
 - _Pour une même force, un objet léger aura une plus grande accélération_.
 
 #interesting-note[
-  Par exemple, il suffit d'une règle et de billes de masses différentes.
-  En poussant en même temps les billes à l'aide de la règle, je leur applique une force similaire qui va les accélérer.
-  La bille de masse plus importante aura une accélération moindre, donc une vitesse moins importante après la poussée, et ira finalement moins loin que la bille légère.
+  Par exemple, il suffit de trois ressorts identiques posés verticalement et de billes de masses différentes.
+  Chaque ressort est comprimé de la même longueur, puis relâché pour lancer sa bille vers le haut.
+  Pour une même compression, un ressort exerce la même force : chaque bille subit donc la même poussée.
+  La bille de masse plus importante aura une accélération moindre, donc une vitesse moins importante en quittant le ressort, et montera finalement moins haut que la bille légère.
 
   #figure(
-    scaled-include(path("media/billes-regle.typ"), width: 40%),
+    scaled-include(path("media/billes-ressorts.typ"), width: 60%),
     caption: [Expérience simple de la seconde loi de Newton.
-      Trois billes de masses différentes sont poussées en même temps par la même impulsion de force.
-      Laquelle va le plus loin?],
+      Trois ressorts identiques, comprimés de la même longueur, lancent vers le haut trois billes de masses différentes.
+      Laquelle monte le plus haut?],
   )
 ]
 

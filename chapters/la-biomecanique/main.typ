@@ -65,8 +65,8 @@ Ainsi, chaque terme doit être défini, et il est plus important d'avoir une rep
 Les entités physiques se mesurent et se quantifient.
 Chaque valeur numérique doit être associée à son unité.
 Comme il existe différents systèmes d'unités (#eg, système métrique, système impérial), il existe des normes internationales.
-Dans le Système international, les unités fondamentales sont le *mètre* $[#unit[m]]$ (unité de distance), le *kilogramme* $[#unit[kg]]$ (unité de masse) et la *seconde* $[#unit[s]]$ (pour le temps).
-Toutes les autres unités découlent de ces trois unités fondamentales.
+En mécanique, les unités de base du Système international utilisées sont le *mètre* $[#unit[m]]$ (unité de distance), le *kilogramme* $[#unit[kg]]$ (unité de masse) et la *seconde* $[#unit[s]]$ (pour le temps).
+Toutes les unités mécaniques découlent de ces trois unités de base.
 Il va alors falloir *convertir* toutes les grandeurs de distance, masse et temps en $[#unit[m]]$, $[#unit[kg]]$ et $[#unit[s]]$ avant d'effectuer tous les calculs.
 Il est possible de retrouver l'unité d'un paramètre si l'on connait son expression mécanique.
 
@@ -136,7 +136,7 @@ Le poids $arrow(P)$ d'un objet est proportionnel à sa masse $m$:
 $ arrow(P)= m arrow(g) $
 
 
-où $g$ est le vecteur de gravité d'intensité $#qty[9.8][m / s^2]$.
+où $arrow(g)$ est le vecteur de gravité d'intensité $#qty[9.8][m / s^2]$.
 La gravité est une accélération.
 On retrouve le produit d'une masse par une accélération, qui donne une force.
 
