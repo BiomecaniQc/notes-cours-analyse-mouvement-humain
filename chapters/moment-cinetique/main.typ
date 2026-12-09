@@ -127,9 +127,9 @@ En adoptant une posture groupée, sa vitesse de rotation augmente dans la même 
   #todo[Trouver vidéo]
 ]
 
-Si on reprend les valeurs données à la @fig:inertia-moment-of-human, on remarque que le moment d'inertie passe de $12$ unités pour une position anatomique de référence à $4$ unités en posture groupée.
+Si on reprend les valeurs données à la @fig:inertia-moment-of-human, on remarque que le moment d'inertie passe de #qty[12][kg m^2] pour une position anatomique de référence à #qty[4][kg m^2] en posture groupée.
 De ce fait, la vitesse de rotation va augmenter selon la même proportion ($times 3$).
-Si les bras sont initialement dans le prolongement du corps, le moment d'inertie initial est de #qty[15][kg m^2], ce qui augmente encore ce rapport.
+Si les bras sont initialement dans le prolongement du corps, le moment d'inertie initial est de #qty[15][kg m^2]#todo[Sourcer la valeur de 15 kg m² (bras dans le prolongement du corps) : absente de la figure des moments d'inertie.], ce qui augmente encore ce rapport.
 
 Lorsque le gymnaste, le plongeur ou le trampoliniste exécute une acrobatie, il décolle, à la suite de son impulsion, avec le corps proche de l'extension.
 Il peut ensuite venir en posture groupée pour accélérer sa rotation et ainsi effectuer plusieurs rotations.

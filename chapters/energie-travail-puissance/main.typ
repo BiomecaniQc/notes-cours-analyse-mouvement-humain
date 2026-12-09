@@ -17,12 +17,12 @@ L'énergie est la capacité d'un système à produire un travail entrainant un m
 - La *seconde loi* dit qu'une transformation n'est pas réversible car il y a toujours une part d'énergie gaspillée sous forme de chaleur.
   Ce phénomène est appelé #link("https://fr.wikipedia.org/wiki/Entropie")[entropie].
   De ce fait, l'énergie contenue dans le pétrole ne peut pas être entièrement transformée en énergie mécanique pour faire avancer l'automobile, et l'énergie contenue dans les aliments ne peut pas être entièrement utilisée pour produire un effort musculaire.
-  La chaleur libérée lors de la transformation permet de réchauffer l'habitacle l'hiver, doit être diffusée par le radiateur l'été ou permet de maintenir le corps à une température entre $37$ et $#to-degree(39)#unit[C]$.
+  La chaleur libérée lors de la transformation permet de réchauffer l'habitacle l'hiver, doit être diffusée par le radiateur l'été ou permet de maintenir le corps à une température autour de $#to-degree(37)#unit[C]$.
 
 
 #figure(
   scaled-include(path("media/entropie-conversions.typ"), width: 80%),
-  caption: [Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur.],
+  caption: [Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur. Même en reconvertissant l'énergie dans sa forme initiale (retour à la forme _Énergie 1_), on ne retrouve pas la quantité de départ.],
 )
 
 L'unité la plus commune dans la vie de tous les jours pour parler d'énergie est la #link("https://fr.wikipedia.org/wiki/Calorie")[calorie].
@@ -128,7 +128,7 @@ $
   E_"T" = m g h + 1/2 m v^2 + 1/2 I omega^2.
 $
 
-Cette énergie demeure constante tant qu'aucune force extérieure n'est en jeu.
+Cette énergie demeure constante tant qu'aucune autre force externe que le poids ne travaille.
 De ce fait, l'énergie à tout instant est la même; on peut écrire que l'énergie à l'instant final est égale à celle de l'instant initial:
 $
   E_"T"_i = E_"T"_f.
@@ -223,14 +223,14 @@ soit la somme des produits des composantes.
 #interesting-note[
   On pourrait, par exemple, reprendre les vecteurs ($arrow(F)_1$, $arrow(F)_2$, $arrow(F)_3$ et $arrow(d)$) de la figure précédente et leur donner des valeurs numériques:
   $
-    arrow(F)_1 = vec(100, 0, 0)", " arrow(F)_2 = vec(-100, 0, 0)", " arrow(F)_3 = vec(0, -50, 0) "et" arrow(d) = vec(2, 0, 0).
+    arrow(F)_1 = vec(100, 0, 0)", " arrow(F)_2 = vec(-100, 0, 0)", " arrow(F)_3 = vec(0, 0, -50) "et" arrow(d) = vec(2, 0, 0).
   $
 
   En appliquant le produit scalaire, on obtient les travaux suivants:
   $
     arrow(F)_1 dot arrow(d) = F_1_x d_x + F_1_y d_y + F_1_z d_z &= &100 &times 2 + &0 &times 0 + 0 times 0 = & 200 \
     arrow(F)_2 dot arrow(d) = F_2_x d_x + F_2_y d_y + F_2_z d_z &= -&100 &times 2 + &0 &times 0 + 0 times 0 = - & 200 \
-    arrow(F)_3 dot arrow(d) = F_3_x d_x + F_3_y d_y + F_3_z d_z &= &0 &times 2 - &50& times 0 + 0 times 0 = & 0 \
+    arrow(F)_3 dot arrow(d) = F_3_x d_x + F_3_y d_y + F_3_z d_z &= &0 &times 2 + &0& times 0 - 50 times 0 = & 0 \
   $
 ]
 
