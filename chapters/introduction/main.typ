@@ -58,7 +58,7 @@ Par la suite, les compétences en psychomotricité et en pédagogie interviendro
 Les exploits sportifs comme ceux réalisés lors des Jeux olympiques (voir les photos présentées dans le cours) rendent plus aisée l'observation des principes mécaniques, car les athlètes réalisent des performances à la limite des capacités humaines.
 Ces mêmes principes sont valables pour les performances des élèves dans le cadre des cours d'éducation physique.
 Ces images sont là pour nous amener à nous interroger sur la faisabilité et la complexité du mouvement, et aussi pour voir si, avant de commencer, nous avons des réponses (partielles ou totales, justes ou erronées).
-Il serait amusant de répondre à ces questions au début de ce cours et d'y revenir après les 45 heures pour voir si vos réponses ont changé!
+Il serait amusant de répondre à ces questions au début de ce cours et d'y revenir à la fin du cours pour voir si vos réponses ont changé!
 Bien entendu, il ne sera pas possible d'aborder tous ces exemples dans les quelques heures imparties.
 Mais, à partir de la compréhension des phénomènes en général, il vous sera possible d'apporter des réponses pertinentes.
 
@@ -70,12 +70,12 @@ Mais, à partir de la compréhension des phénomènes en général, il vous sera
   #let sport-name(body) = [*_#(body)_*]
 
   #theme[Équilibre]
-  Un #sport-name[gymnaste] qui réalise une croix de fer aux anneaux effectue une adduction isométrique.
+  Un #sport-name[gymnaste] qui réalise une croix de fer aux anneaux maintient la posture par une contraction isométrique des adducteurs de l'épaule.
   Peut-on qualifier ce gymnaste de fort ou puissant?
   Que sont la force et la puissance?
   Quel effort doit-il développer au niveau des épaules pour maintenir la posture?
-  En faisant l'hypothèse que la jambe que l'on voit verticale sur l'image est bien celle de la gymnaste, quelles sont les conditions pour qu'elle puisse tenir en équilibre sur son autre jambe?
-  Pourquoi cet exercice en #sport-name[gymnastique rythmique] et sportive est-il difficile?
+  Une gymnaste tient en équilibre sur une jambe, l'autre jambe levée à la verticale : quelles sont les conditions pour qu'elle puisse tenir cet équilibre sur sa jambe d'appui?
+  Pourquoi cet exercice en #sport-name[gymnastique rythmique] est-il difficile?
   Le #sport-name[kayakiste] est aussi en équilibre pour éviter de tomber à l'eau alors que son bateau est très étroit.
   Comment peut-on qualifier cet équilibre?
   Quelles sont les conditions pour que le bateau flotte?
@@ -94,7 +94,7 @@ Mais, à partir de la compréhension des phénomènes en général, il vous sera
   De nombreux sports font appel à des techniques de lancer.
   Que ce soit en #sport-name[handball] ou au #sport-name[javelot], le bras part d'une position en arrière du tronc.
   Comment peut-on expliquer cette technique?
-  Dans d'autres activités de lancer en athlétisme (#sport-name[poids], #sport-name[marteau]), le projectile est lancé après des rotations.
+  Dans d'autres activités de lancer en athlétisme (#sport-name[marteau], #sport-name[disque], #sport-name[poids] en technique rotative), le projectile peut être lancé après des rotations.
   Quel est l'avantage de telles techniques?
   Pourquoi ne sont-elles pas utilisées en javelot?
 
@@ -116,7 +116,7 @@ Mais, à partir de la compréhension des phénomènes en général, il vous sera
   Pourquoi est-il difficile de sauter dans le sable?
 
   #theme[Rotation]
-  Les segments humains sont liés les uns aux autres par des articulations charnières ou sphéroïdes.
+  Les segments humains sont liés les uns aux autres par des articulations (#eg, charnières, sphéroïdes).
   Ainsi, tous les mouvements humains, qu'ils soient en translation (mouvements linéaires) comme sauter vers le haut, vers l'avant, courir, etc., ou en rotation (mouvements angulaires) comme les saltos, les roues, le lancer du disque, etc., proviennent de rotations combinées des segments.
   On peut s'interroger sur la manière dont le #sport-name[plongeur] crée de la rotation depuis la tour de 10 mètres ou pourquoi le #sport-name[sauteur en longueur] va pédaler et tourner ses bras vers l'avant.
   Est-ce pour aller plus loin?
