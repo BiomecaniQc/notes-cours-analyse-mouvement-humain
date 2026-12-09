@@ -119,7 +119,7 @@ D'autres unités sont utiles à connaître et reprennent parfois le nom d'illust
   [$[#unit[W]] = [#unit[J / s]]$],
 )))
 
-Le #Newton, le #Watt, le #Pascal, le #Joule et le #Hertz sont des unités qui portent le nom de scientifiques illustres et s'écrivent de ce fait avec une majuscule, contrairement aux autres, qui s'écrivent en minuscules.
+Le #Newton, le #Watt, le #Pascal, le #Joule et le #Hertz portent le nom de scientifiques illustres : leur symbole s'écrit donc avec une majuscule (N, W, Pa, J, Hz), mais le nom de l'unité s'écrit toujours en minuscules.
 
 === Poids, masse et gravité
 
@@ -145,14 +145,14 @@ On retrouve le produit d'une masse par une accélération, qui donne une force.
   caption: [Représentation du vecteur poids],
 )
 
-L'intensité de la gravité $norm(arrow(g))$ (notez les doubles barres verticales qui désignent la norme, la longueur ou intensité d'un vecteur) dépend de la constante universelle de la gravitation ($G = #qty[6.67310e-11][UI]$), de la masse de la Terre ($M = #qty[5.98e24][kg]$) et de la distance entre l'objet et le centre de masse de la Terre ($R$).
+L'intensité de la gravité $norm(arrow(g))$ (notez les doubles barres verticales qui désignent la norme, la longueur ou intensité d'un vecteur) dépend de la constante universelle de la gravitation ($G = #qty[6.674e-11][m^3 / (kg s^2)]$), de la masse de la Terre ($M = #qty[5.97e24][kg]$) et de la distance entre l'objet et le centre de masse de la Terre ($R$).
 Voici le développement mathématique pour les plus curieux.
 
 La norme du poids est égale au produit de la constante universelle de gravitation, notée $G$, de la masse de la Terre $M$ et de la masse $m$ de l'objet, le tout divisé par le carré de la distance $R$ qui sépare les centres de masse des deux objets: $norm(arrow(P)) = (G M m) / R^2$.
 
 D'après la définition du vecteur poids ($arrow(P) = m arrow(g)$), il est possible d'écrire $norm(m arrow(g)) = (G M m) / R^2$ et ainsi, en divisant par la masse de l'objet des deux côtés de l'équation, on obtient: $norm(arrow(g)) = (G M) / R^2$.
 
-Cette équation montre que la gravité n'est pas la même en tout point de la Terre, car la Terre n'est pas parfaitement ronde et que certains points sont plus élevés que d'autres.
+Cette équation montre que la gravité n'est pas la même en tout point de la Terre, car la Terre n'est pas parfaitement ronde, que certains points sont plus élevés que d'autres et qu'elle tourne sur elle-même.
 De même, la gravité ne sera pas la même sur une autre planète, puisque sa masse et son rayon sont différents.
 
 #interesting-note[
@@ -160,13 +160,15 @@ De même, la gravité ne sera pas la même sur une autre planète, puisque sa ma
   N'oubliez pas d'exprimer les distances dans l'unité internationale, le $[#unit[m]]$, sachant que #qty[1][km] représente #qty[1000][m].
 ]
 
+La figure suivante donne les valeurs réelles : elles sont un peu plus faibles que celles du calcul, car la rotation de la Terre diminue la gravité apparente, surtout à l'équateur.
+
 #figure(
   scaled-include(path("media/gravite-latitude.typ"), width: 80%),
   caption: [Intensité de la gravité selon la latitude],
 )
 
 Dans la majorité des calculs, si l'intensité de la gravité n'est pas donnée, on prend #qty[9.8][m / s^2] ou #qty[9.81][m / s^2].
-On peut répéter ce calcul pour d'autres planètes du Système solaire et on obtiendra les valeurs moyennes suivantes#footnote([Valeurs tirées de : https://nssdc.gsfc.nasa.gov/planetary/factsheet/]):
+Pour d'autres planètes du Système solaire, la NASA donne les valeurs suivantes (gravité à l'équateur, rotation comprise)#footnote([Valeurs tirées de : https://nssdc.gsfc.nasa.gov/planetary/factsheet/]):
 
 #align(center, box(two-columns-table(
   [Saturne],

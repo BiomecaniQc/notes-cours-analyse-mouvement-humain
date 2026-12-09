@@ -5,7 +5,7 @@ Ces notes de cours viennent compléter l'ouvrage de Paul Allard, Georges Dalleau
 L'étudiant pourra trouver dans cet ouvrage de plus amples détails sur des notions de biomécanique ainsi que des exercices.
 Par souci de simplicité, les références à cet ouvrage seront données tout au long des notes de cours sous la forme "le #Livre" (en italique avec un L majuscule).
 
-Le présent document a pour objectif de faciliter la compréhension du cours "#config.lecture-title".
+Le présent document a pour objectif de faciliter la compréhension du cours#if config.at("lecture-title", default: "") != "" [ "#config.lecture-title"].
 Il est accompagné des diapositives projetées en cours, à l'exception des images dont le professeur n'est pas propriétaire, en raison des lois sur le droit d'auteur.
 
 #eval(
