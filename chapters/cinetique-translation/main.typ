@@ -32,7 +32,7 @@
 
       table.cell(rowspan: 2)[Cinétique],
       [quantité de mouvement \ $arrow(p) = m arrow(v)$ *$[#unit[kg m / s]]$*],
-      [quantité de rotation / moment cinétique \ $arrow(q) = sigma = I arrow(omega)$ *$[#unit[kg m^2 / s]]$*],
+      [#moment-cinetique.name#footnote[Les termes _quantité de rotation_ ($arrow(q)$) et _moment cinétique_ ($arrow(sigma)$) sont tous deux acceptés; dans ce recueil de notes, nous utilisons le terme _#(moment-cinetique.name)_.] \ $arrow(#moment-cinetique.symbol) = I arrow(omega)$ *$[#unit[kg m^2 / s]]$*],
       [quantité d'accélération \ *$[#unit[kg m / s^2]]$*],
       [moment dynamique \ $arrow(delta) = I arrow(alpha)$ *$[#unit[kg m^2 / s^2]]$*],
     )],
@@ -125,7 +125,7 @@ Cela *ne* veut *pas* dire qu'il n'y a pas eu de déplacement entre le début et 
 
   #figure(
     scaled-include(path("media/impulsions-signees.typ"), width: 90%),
-    caption: [Force au cours du temps avec impulsion nulle (A) et impulsion positive (B)],
+    caption: [Somme des forces au cours du temps avec impulsion nulle (A) et impulsion positive (B)],
   )
 ]
 
@@ -152,8 +152,8 @@ $
 $
 
 #interesting-note[
-  Par exemple, si vous avez mesuré des forces externes consignées dans le tableau suivant, il est possible de calculer l'impulsion et la variation de vitesse.
-  Les instants #qty[0.03][s] à #qty[0.09][s] sont écrits en filigrane pour vous permettre de compléter le tableau en exercice.
+  Par exemple, si vous avez mesuré la somme des forces externes consignée dans le tableau suivant, il est possible de calculer l'impulsion et la variation de vitesse.
+  Les instants #qty[0.03][s] à #qty[0.08][s] sont écrits en filigrane pour vous permettre de compléter le tableau en exercice.
 
   #{
     let hide(body) = table.cell()[#text(
@@ -324,7 +324,7 @@ qui se lit
 Une fois de plus on remarque que chaque segment contribue en fonction de sa masse et de la vitesse de son centre de masse.
 Par exemple, si je réalise un squat jump sans ou avec les bras, la performance sera différente, car lorsque j'utilise mes bras, ceux-ci apportent une quantité de mouvement supplémentaire qui améliore la performance.
 Dans de nombreuses activités, la vitesse peut être augmentée juste en utilisant les segments libres: #eg, lancer les bras pour sauter, lancer le genou vers le haut lors d'un saut sur une jambe, lancer ses bras vers l'avant lors de la course.
-Comme le tronc représente plus de $50%$ de la masse totale, il est important de donner des consignes sur son mouvement et sa vitesse, qui conditionnent grandement la performance des mouvements en translation.
+Comme le tronc représente près de $50%$ de la masse totale, il est important de donner des consignes sur son mouvement et sa vitesse, qui conditionnent grandement la performance des mouvements en translation.
 
 Il en est de même pour les quantités d'accélération, produits de la masse par l'accélération; la quantité d'accélération du corps (ou la somme des forces extérieures d'après le principe fondamental de la dynamique) est égale à la somme des quantités d'accélération segmentaires:$ m arrow(a)= sum_(k=1)^n m_k arrow(a)_k. $
 
