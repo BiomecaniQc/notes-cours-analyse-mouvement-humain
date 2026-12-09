@@ -80,6 +80,23 @@ typst compile main.typ --input config=configs/<nom>.local.toml
 
 Le PDF est produit à côté de `main.typ` (les PDF sont ignorés par Git).
 
+### Compilation rapide
+
+Le mannequin 3D est de loin l'élément le plus lent à compiler.
+Son rendu se règle avec `mannequin-render` dans la configuration :
+
+| Valeur    | Rendu                             | Usage                            |
+|-----------|-----------------------------------|----------------------------------|
+| `"3d"`    | Volumes ombrés (défaut)           | Version finale                   |
+| `"stick"` | En bâtons                         | Rédaction, aperçu dans VS Code   |
+| `"none"`  | Cadre pointillé de substitution   | Vérifications, compilation éclair |
+
+La valeur peut aussi être imposée ponctuellement sans modifier la configuration :
+
+```bash
+typst compile main.typ --input mannequin-render=none
+```
+
 Toujours compiler `main.typ` : les chapitres se référencent entre eux et ne peuvent pas être compilés seuls.
 Dans VS Code, épingler `main.typ` comme fichier principal (`Ctrl+Shift+P` → « Typst: Pin the Main file to the currently opened document » depuis `main.typ`) pour que l'aperçu reste sur le document complet pendant l'édition d'un chapitre.
 

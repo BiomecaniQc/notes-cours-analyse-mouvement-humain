@@ -28,11 +28,25 @@
 #import "../palette.typ": palette
 #import "../config.typ": config
 
-// Rendu 3D (volumes ombrés) ou, plus rapide à compiler, en bâtons. Réglé par
-// `render-3d-mannequin` dans la configuration (vrai par défaut); mettre
-// `render-3d-mannequin = false` pendant le développement accélère beaucoup la
-// compilation. Les points d'ancrage sont les mêmes dans les deux cas.
-#let _render-3d = config.at("render-3d-mannequin", default: true)
+// Mode de rendu, réglé par `mannequin-render` dans la configuration :
+//   "3d"    : volumes ombrés (défaut; lent à compiler)
+//   "stick" : en bâtons (rapide, pour le développement)
+//   "none"  : simple cadre de substitution (le plus rapide, pour les
+//             vérifications automatiques)
+// Peut aussi être imposé à la compilation, sans modifier la configuration :
+//   typst compile main.typ --input mannequin-render=none
+// Les points d'ancrage sont les mêmes dans tous les cas.
+#let _render-modes = ("3d", "stick", "none")
+#let _render = sys.inputs.at(
+  "mannequin-render",
+  default: config.at("mannequin-render", default: "3d"),
+)
+#assert(
+  _render in _render-modes,
+  message: "mannequin-render doit valoir \"3d\", \"stick\" ou \"none\" (reçu : \""
+    + str(_render)
+    + "\")",
+)
 
 // ---------------------------------------------------------------------------
 // Algèbre 3D
@@ -572,6 +586,22 @@
   }
 }
 
+// Cadre de substitution : rectangle pointillé barré, couvrant l'étendue
+// projetée du squelette (marge pour la tête et les volumes).
+#let _placeholder(skeleton, size, to-screen, color) = {
+  import cetz.draw: *
+  let pts = skeleton.points.values().map(to-screen)
+  let xs = pts.map(p => p.at(0))
+  let ys = pts.map(p => p.at(1))
+  let m = 0.06 * size
+  let a = (calc.min(..xs) - m, calc.min(..ys) - m)
+  let b = (calc.max(..xs) + m, calc.max(..ys) + m)
+  let s = (paint: color, thickness: 0.6pt, dash: "dashed")
+  rect(a, b, stroke: s, fill: color.lighten(85%))
+  line(a, b, stroke: s)
+  line((a.at(0), b.at(1)), (b.at(0), a.at(1)), stroke: s)
+}
+
 #let mannequin(
   pose: (:),
   view: (:),
@@ -590,7 +620,8 @@
   let cam = _camera(view)
   let to-screen(p) = _add(_project(cam, p), origin)
 
-  let parts = _parts(skeleton, size, sex).filter(part => part.name not in hidden).map(part => {
+  // Les volumes ne sont calculés qu'en rendu 3D
+  let parts = (if _render == "3d" { _parts(skeleton, size, sex) } else { () }).filter(part => part.name not in hidden).map(part => {
     let depth = part.spheres.map(((c, r)) => _dot(c, cam.depth)).sum() / part.spheres.len()
     (..part, depth: depth, order: depth + part.priority * 0.002 * size)
   })
@@ -598,10 +629,13 @@
   let reference = _dot(skeleton.points.pelvis, cam.depth)
 
   group(name: name, {
-    if visible and not _render-3d {
+    if visible and _render == "stick" {
       _stick-figure(skeleton, size, cam, to-screen, color, hidden: hidden)
     }
-    for part in if visible and _render-3d { parts.sorted(key: p => p.order) } else { () } {
+    if visible and _render == "none" {
+      _placeholder(skeleton, size, to-screen, color)
+    }
+    for part in if visible and _render == "3d" { parts.sorted(key: p => p.order) } else { () } {
       let outline = _hull(
         part.spheres.map(((c, r)) => _circle-points(to-screen(c), r)).flatten().chunks(2),
       )
