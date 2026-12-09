@@ -33,7 +33,10 @@ Si on comprend facilement comment créer de la vitesse linéaire avec nos segmen
 Ce premier exemple avec le pingouin illustre le phénomène du croche-pied.
 Une personne qui se déplace possède une certaine quantité de mouvement; lorsque que son pied se retrouve bloqué et devient un centre de rotation, ses segments distaux (tronc-tête-bras) ont toujours une quantité de mouvement qui crée #moment-cinetique.un vers l'avant… et elle tombe en tournant vers l'avant.
 
-<_Toc82333039>Vidéo X.1. Rotation par quantité de mouvement et blocage #link("https://fr.youtube.com/watch?v=Rp8Inx5caSs&feature=related")\[1\]
+#video-figure(
+  caption: [Rotation par quantité de mouvement et blocage.],
+  url: "https://www.youtube.com/watch?v=p5b8aE6neGY",
+)
 
 Dans l'exemple ci-dessous le gymnaste réalise un salto avant à partir d'une course d'élan.
 La quantité de mouvement de la course d'élan a pour effet la création #moment-cinetique.du lorsque les pieds viennent se bloquer sur le sol au moment de l'appel.
@@ -50,9 +53,8 @@ De ce fait il est souvent plus simple d'apprendre à faire des acrobaties à par
 
 #video-figure(
   caption: [Lors d'un salto avant avec élan, #moment-cinetique.le provient principalement du moment de la quantité de mouvement acquise lors de la course.],
-)[
-  #todo[Trouver vidéo]
-]
+  url: "https://youtu.be/lxTym8I9X98",
+)
 
 === Mise en rotation des segments
 Comme les segments sont liés les uns aux autres par des articulations, il est difficile de les mettre tous en rotation dans le même sens.
@@ -60,9 +62,10 @@ Dans la vidéo suivante, le trampoliniste peut créer #moment-cinetique.un impor
 Il ne possède pas initialement une quantité de mouvement horizontale car il doit rester au centre de la toile du trampoline.
 Il doit alors mettre ses segments en rotation et accélérer les segments distaux (membres supérieurs et tronc) lors de la phase de contact.
 
-#video-figure(caption: [Rotation mise en rotation des segments.])[
-  #todo[https://www.youtube.com/watch?v=S_Nns4CRknY]
-]
+#video-figure(
+  caption: [Rotation mise en rotation des segments.],
+  url: "https://www.youtube.com/watch?v=QAfBj9kAU6I",
+)
 
 Lors d'un salto avant à l'arrêt, que l'on peut comparer à celui avec élan, on remarque que les segments distaux sont mis en rotation et balayent une large amplitude pour créer #moment-cinetique.le nécessaire à réaliser une rotation.
 
@@ -74,9 +77,8 @@ Lors d'un salto avant à l'arrêt, que l'on peut comparer à celui avec élan, o
 #video-figure(
   caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient principalement #moment-cinetique.du de chacun des segments.
     Il faut aussi créer une grande vitesse avec les segments distaux.],
-)[
-  #todo[Trouver vidéo]
-]
+  url: "https://youtu.be/tTQqFWDyBJk",
+)
 
 == #moment-cinetique.Name en phase aérienne
 La phase aérienne présente une cinématique en translation simple avec la conservation de la vitesse horizontale et une accélération verticale égale à la gravité quel que soit l'objet.
@@ -120,9 +122,8 @@ En adoptant une posture groupée, sa vitesse de rotation augmente en proportion 
 
 #video-figure(
   caption: [Effet du changement de moment d'inertie sur la vitesse de rotation.],
-)[
-  #todo[Trouver vidéo]
-]
+  url: "https://youtu.be/9fWBOcbTnek",
+)
 
 Si on reprend les valeurs données à la @fig:inertia-moment-of-human, on remarque que le moment d'inertie passe de $12$ unités pour une position anatomique de référence à $4$ unités en position corps regroupé.
 De ce fait la vitesse de rotation va augmenter selon la même proportion ($times 3$).
@@ -173,18 +174,18 @@ Pour éviter que le tronc tourne vers l'avant il faut que les segments éloigné
 
   #video-figure(
     caption: [Conservation #moment-cinetique.du lors de rotation de bras.],
-  )[
-    #todo[Trouver vidéo]
-  ]
+    url: "https://youtube.com/shorts/A273i9UMmTY",
+  )
 
   Pour le pédalage, le phénomène est similaire.
   Les rotations combinées des membres inférieures (MI) correspondent à #moment-cinetique.un vers l'avant.
   De ce fait, si quelqu'un fait un mouvement de marche dans une condition d'apesanteur, le reste de son corps va tourner vers l'arrière:   $ arrow(#moment-cinetique.symbol) = arrow(#moment-cinetique.symbol)_"MI" + arrow(#moment-cinetique.symbol)_"RC" = arrow(0). $
 
 
-  #video-figure(caption: [Marche dans une condition d'apesanteur.])[
-    #todo[Trouver vidéo]
-  ]
+  #video-figure(
+    caption: [Marche dans une condition d'apesanteur.],
+    url: "https://youtube.com/shorts/Dk6oTBUOGQc",
+  )
 ]
 
 En saut en longueur, #moment-cinetique.le vers l'avant créé#moment-cinetique.e au décollage est compensé#moment-cinetique.e par les mouvements des membres pour conserver le tronc droit.

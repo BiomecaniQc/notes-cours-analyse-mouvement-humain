@@ -364,9 +364,8 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
 
 #video-figure(
   caption: [Dynamique (cinématique et force) d'une abduction des bras (animation au ralenti durée réelle du mouvement 1 s)],
-)[
-  #todo[Trouver vidéo]
-]
+  url: "https://youtube.com/shorts/ap4WFUgaaWU",
+)
 
 #interesting-note[
   Exercice:
