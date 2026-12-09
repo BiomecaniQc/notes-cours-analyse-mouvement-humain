@@ -31,12 +31,12 @@ $
   caption: [La force de frottement $arrow(R)_t_arrow(W)$ selon la loi de Coulomb dépend de la force normale du poids $arrow(R)_n_arrow(W)$.],
   scaled-include(path("media/frottement-coulomb.typ"), width: 55%),
 )
-de sorte que, si une force de traction $arrow(F)$ est appliquée à cet objet, celui-ci ne se mettra en mouvement que si la force de traction est supérieure à la force de friction, soit $norm(arrow(F)) >= mu norm(arrow(W))$.
+de sorte que, si une force de traction $arrow(F)$ est appliquée à cet objet, celui-ci ne se mettra en mouvement que si la force de traction est supérieure à la force de friction, soit $norm(arrow(F)) > mu_s norm(arrow(W))$.
 C'est une valeur limite, et on parle dans ce cas de frottement statique ($mu_s$).
 
 Lorsque la force de traction (axe des $x$ de la @fig:friction-coefficients) augmente, la force de frottement augmente sans que l'objet bouge.
 Pour conserver l'équilibre, cette force de frottement est l'opposée de la force de traction (même direction, sens opposé et même intensité ou norme).
-Lorsque la force de traction dépasse l'intensité seuil (la valeur limite), $norm(arrow(F)_t) >= mu norm(arrow(F)_n)$, la boite commence à bouger.
+Lorsque la force de traction dépasse l'intensité seuil (la valeur limite), $norm(arrow(F)) > mu_s norm(arrow(F)_n)$, la boite commence à bouger.
 D'après le Principe Fondamental de la Dynamique, l'accélération de l'objet dépendra de la différence entre la force de traction et la force de frottement ainsi que de la masse de l'objet trainé.
 
 Une fois la boite mise en mouvement, quelle que soit la vitesse de déplacement, la force de frottement devient constante et dépend du coefficient de frottement #coefficient-cinetique.name ($mu_(#coefficient-cinetique.symbol)$).
@@ -58,7 +58,8 @@ et $arrow(R)_t$ est toujours de sens opposé au déplacement (ou à la force de 
 
 Il est possible de représenter la loi de Coulomb par un cône de frottement.
 Tant que le vecteur force de la réaction du sol est à l'intérieur du cône, l'objet ne bouge pas, c'est un frottement statique.
-Lorsque la résultante (vecteur vertical + vecteur horizontal) atteint le bord du cône, l'objet bouge, et le vecteur reste sur le bord du cône tant que l'objet est en mouvement, car c'est une force seuil.
+Lorsque la résultante (vecteur vertical + vecteur horizontal) atteint le bord du cône, l'objet bouge.
+Pendant le glissement, le vecteur reste sur le bord d'un cône un peu plus étroit, car le coefficient de frottement cinétique est plus faible que le coefficient statique ($mu_c < mu_s$).
 L'évasement du cône représente le coefficient de friction.
 Par exemple, pour un coefficient de $1.0$, ce qui signifie que l'objet ne glissera pas tant que la force horizontale restera inférieure à la force verticale, le demi-angle du cône sera de #to-degree(45).
 Si le coefficient de frottement augmente, le cône devient plus évasé et inversement.
@@ -153,6 +154,7 @@ La dynamique des fluides repose également sur des équations qui sont tirées d
 De nombreuses mesures sont indispensables dans cette branche de la mécanique pour avoir une idée précise des caractéristiques #link("https://fr.wikipedia.org/wiki/Aerodynamique")[aérodynamiques] ou hydrodynamiques d'un objet.
 Par exemple, des essais sont effectués en soufflerie pour mesurer l'aérodynamisme des nouvelles voitures, et en bassin de carènes pour les coques de bateau.
 En Formule 1, le règlement contraint le temps passé en soufflerie afin de ne pas avantager les grosses écuries qui bénéficieraient de plus d'informations pour optimiser la forme des voitures.
+Depuis 2021, ce temps (ainsi que celui de simulation numérique) est même attribué selon le classement : les écuries les mieux classées en ont moins.
 
 L'aérodynamique est une branche de la dynamique des fluides qui porte sur la compréhension et l'analyse des écoulements d'air et de leurs effets sur les éléments solides qu'ils environnent.
 En aérodynamique, on peut répondre à plusieurs questions sur des phénomènes ou objets qui nous entourent quotidiennement:
@@ -179,7 +181,9 @@ Plutôt que de déplacer un objet à grande vitesse dans un fluide, l'idée est 
 L'effet aérodynamique est le même, mais il faut beaucoup moins d'espace pour atteindre des vitesses relatives importantes, ce qui permet de mesurer facilement les efforts occasionnés par le fluide.
 
 === L'effet Bernoulli ou comment faire voler un avion
-Grâce à leur forme spécifique, les ailes d'un avion profitent d'un effet de portance dans le fluide, c'est-à-dire que l'écoulement d'air va générer une force perpendiculaire à l'aile pour permettre le vol de l'avion.
+Grâce à leur forme spécifique, les ailes d'un avion profitent d'un effet de portance dans le fluide, c'est-à-dire que l'écoulement d'air va générer une force perpendiculaire à l'écoulement pour permettre le vol de l'avion.
+Pour un avion, l'aile est presque parallèle à l'écoulement : cette force est donc aussi presque perpendiculaire à l'aile.
+Ce n'est pas forcément le cas dans le sport (#eg, sauteur à ski, pale de kayak), où l'angle entre la surface et l'écoulement peut être important.
 Illustrons cet effet, appelé couramment effet Bernoulli, par un schéma très simple.
 L'aile est profilée et inclinée de sorte que l'air qui passe au-dessus (extrados) est dévié et accéléré, tandis que celui qui passe en dessous (intrados) est ralenti.
 Selon le principe de Bernoulli, là où l'air va plus vite, la pression est plus faible : il se crée une basse pression sur le dessus de l'aile et une pression plus élevée en dessous.
@@ -198,13 +202,14 @@ Ces forces peuvent être estimées par des équations de la forme:
 $
   R = 1/2 times rho times C times S times v^2
 $
-où $rho$ représente la #link("https://fr.wikipedia.org/wiki/Masse_volumique")[masse volumique] de l'air (#qty[1.204][kg / m^3] à #to-degree(20)C contre #qty[1.293][kg / m^3] à #to-degree(0)C), $C$ le coefficient de trainée ou de portance, $S$ la surface de référence $[#unit[m^2]]$ (celle vue par l'écoulement, également appelée surface frontale), et $v$ la vitesse relative $[#unit[m / s]]$.
+où $rho$ représente la #link("https://fr.wikipedia.org/wiki/Masse_volumique")[masse volumique] de l'air (#qty[1.204][kg / m^3] à #to-degree(20)C contre #qty[1.293][kg / m^3] à #to-degree(0)C), $C$ le coefficient de trainée ou de portance, $S$ la surface de référence $[#unit[m^2]]$ (pour la trainée, la surface vue par l'écoulement, également appelée surface frontale; pour la portance, la surface de l'aile, ou surface alaire), et $v$ la vitesse relative $[#unit[m / s]]$.
 Il faut tout d'abord noter que la vitesse relative est au carré, ce qui veut dire que si la vitesse est multipliée par $2$ (#eg, de $50$ à $#qty[100][km/h]$), la résistance sera multipliée par $4$.
 C'est ce qui explique principalement que l'on consomme plus de carburant quand on roule vite pour parcourir la même distance (le rendement du moteur intervient également).
 La masse volumique $[#unit[kg / m^3]]$ de l'air est quant à elle influencée par l'altitude.
 Ainsi, des performances plus élevées peuvent être atteintes en altitude (#eg, Mexico), notamment dans les courses de courte distance, où la filière aérobie entre peu en jeu.
 Le coefficient de trainée ou de portance est une caractéristique intrinsèque du profil.
 Le coefficient de trainée est noté $C_x$, car la trainée agit dans la dimension horizontale, alors que celui de portance est noté $C_z$, car la portance agit dans la dimension verticale.
+Cette notation vient de l'aéronautique : dans le sport, la portance est simplement perpendiculaire à l'écoulement et peut être horizontale (#eg, effet Magnus sur une balle frappée avec un effet latéral, pale de kayak).
 
 Le produit de la surface de référence par le coefficient ($C_x S$) est déterminé en soufflerie: une turbine envoie un écoulement laminaire d'air à une vitesse contrôlée.
 L'objet (#eg, skieur, cycliste sur son vélo, voiture) est fixé au sol, et les forces de réaction du sol sont mesurées à l'aide de plateformes de force.
