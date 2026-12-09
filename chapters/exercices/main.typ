@@ -230,7 +230,7 @@
 #multiple-choice(
   [
     L'avion vole à une vitesse constante et laisse tomber un objet.
-    L'objet touche le sol alors que l'avion se trouve en t#sub[1].
+    L'objet touche le sol alors que l'avion se trouve en $t_f$.
     À quel endroit tombe-t-il?
     #align(center, scaled-include(
       path("media/avion-chute-objet.typ"),

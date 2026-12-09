@@ -2,10 +2,10 @@
 #import "@preview/cetz:0.4.1"
 
 
-// Un avion vole à vitesse constante et laisse tomber un objet en t_0 ; l'objet
-// touche le sol quand l'avion est en t_1. Cinq trajectoires possibles (A à E)
+// Un avion vole à vitesse constante et laisse tomber un objet en t_i ; l'objet
+// touche le sol quand l'avion est en t_f. Cinq trajectoires possibles (A à E)
 // partent du point de largage ; toutes ont la même couleur (gris neutre) pour
-// ne pas donner la réponse (E : parabole qui atterrit sous l'avion en t_1, car
+// ne pas donner la réponse (E : parabole qui atterrit sous l'avion en t_f, car
 // la vitesse horizontale de l'objet reste celle de l'avion). Vitesse de
 // l'avion en bleu.
 
@@ -18,7 +18,7 @@
   ("D", 2.2, "straight"),
   ("E", 5.2, "curve"),
 )
-#let x-t1 = 5.2 // position de l'avion en t_1 (au-dessus de E)
+#let x-tf = 5.2 // position de l'avion en t_f (au-dessus de E)
 
 // Avion vu de profil, nez vers la droite, centré en `c`
 #let plane(c, shade) = {
@@ -58,7 +58,7 @@
   let drop = (0, drop-height)
 
   // Sol
-  line((-3.2, 0), (x-t1 + 1, 0), stroke: 1pt + palette.neutral.line)
+  line((-3.2, 0), (x-tf + 1, 0), stroke: 1pt + palette.neutral.line)
 
   // Trajectoires possibles
   for (name, x, shape) in landings {
@@ -76,12 +76,13 @@
     content((x, 0), anchor: "north", padding: 0.15, text(weight: "bold", name))
   }
 
-  // Avion en t_0 (largage) et en t_1 (atterrissage de l'objet)
+  // Avion en t_i (largage) et en t_f (atterrissage de l'objet); indice i = instant
+  // initial, f = instant final (l'indice 0 est réservé à l'origine)
   plane((0.1, drop-height + 0.2), palette.neutral)
-  plane((x-t1 + 0.1, drop-height + 0.2), palette.neutral)
+  plane((x-tf + 0.1, drop-height + 0.2), palette.neutral)
   circle(drop, radius: 0.07, fill: path.line, stroke: none)
-  content((0, drop-height + 0.75), anchor: "south")[$t_0$]
-  content((x-t1, drop-height + 0.75), anchor: "south")[$t_1$]
+  content((0, drop-height + 0.75), anchor: "south")[$t_i$]
+  content((x-tf, drop-height + 0.75), anchor: "south")[$t_f$]
 
   // Vitesse constante de l'avion
   line((1.4, drop-height + 0.2), (3.4, drop-height + 0.2), stroke: 2pt + palette.blue.line, mark: (

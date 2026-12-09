@@ -59,11 +59,11 @@ En tennis, la vitesse maximale de la balle au service est mesurée par des radar
 Le compteur d'une voiture ou d'un vélo mesure la vitesse à partir d'un compteur d'impulsions; chaque tour de roue génère une impulsion.
 Connaissant le nombre d'impulsions pour un temps donné et la circonférence de la roue, on en déduit la vitesse.
 
-En cinématique, la *vitesse* ($arrow(v)$) est une grandeur vectorielle qui mesure, pour un mouvement, le rapport de la distance parcourue au temps.
-La vitesse moyenne est la variation de position ($Delta arrow(p)$) divisée par le temps écoulé ($Delta t$) pour l'effectuer:
+En cinématique, la *vitesse* ($arrow(v)$) est une grandeur vectorielle qui mesure, pour un mouvement, le rapport du déplacement au temps.
+La vitesse moyenne est la variation de position ($Delta arrow(r)$) divisée par le temps écoulé ($Delta t$) pour l'effectuer:
 
 $
-  overline(V) = (Delta p) / (Delta t) = ("Position finale" - "Position initiale") / ("Instant final" - "Instant initial")
+  overline(V) = (Delta r) / (Delta t) = ("Position finale" - "Position initiale") / ("Instant final" - "Instant initial")
 $
 
 La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne calculée entre deux instants, l'instant initial et l'instant final.
@@ -146,12 +146,12 @@ La vitesse instantanée fait appel à la notion de dérivée.
   caption: [Fonctions, dérivées et primitives utiles en biomécanique],
   align(center)[#table(
       columns: 3,
-      align: (col, row) => (auto, auto, auto).at(col),
+      align: center + horizon,
       inset: 6pt,
       [primitive], [fonction], [dérivée],
-      [½ x#super[2]], [x], [1],
-      [ ], [x#super[n]], [n x#super[n-1]],
-      [kx], [k], [0],
+      [$display(1/2) x^2$], [$x$], [$1$],
+      [$display(x^(n+1) / (n+1))$ #h(0.3em) ($n != -1$)], [$x^n$], [$n x^(n-1)$],
+      [$k x$], [$k$], [$0$],
     )
   ],
 )<tab:derivatives-primitives>
@@ -227,9 +227,9 @@ Sa position finale est $60 + 4 = #qty[64][m]$.
 C'est pourquoi lorsqu'on définit un système il est important de donner son état initial (position et vitesse).
 
 === Accélération constante: mouvement rectiligne uniformément accéléré
-Dans ce dernier cas, l'accélération est constante $a(t) = k$.
+Dans ce dernier cas, l'accélération est constante: $a(t) = a$.
 De ce fait, la vitesse sera de plus en plus grande, ou de plus en plus petite si l'accélération est négative.
-La vitesse est linéaire: $v(t) = v_i + k t$.
+La vitesse est linéaire: $v(t) = v_i + a t$.
 Le déplacement devient plus compliqué car l'intégration de la vitesse amène des termes au carré (voir le @tab:derivatives-primitives).
 Le déplacement est $x(t) = x_i + v_i t + 1/2 a t^2$.
 C'est une fonction polynomiale du second degré qui a la forme d'une parabole.

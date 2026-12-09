@@ -96,7 +96,7 @@ On peut en extraire des conséquences directes pour le sport et l'éducation phy
   L'importance de la position initiale sera développée dans un prochain chapitre, sur la géométrie des masses.
 
 *Selon l'axe $O_y$* (vertical), l'accélération est celle de la gravité: $a_y (t) = -9.81$.
-La vitesse va diminuer de plus en plus.
+La vitesse verticale diminue de façon constante (de #qty[9.81][m/s] chaque seconde).
 Le plus souvent, l'objet est lancé avec une vitesse positive (orientée vers le haut); cette vitesse va diminuer au cours du temps sous l'effet de la gravité jusqu'à devenir nulle.
 Le projectile a alors atteint le sommet de sa trajectoire.
 Sa vitesse qui était positive puis nulle devient à présent négative; elle continue de décroitre jusqu'à toucher le sol.
@@ -126,7 +126,7 @@ $
   y = tan(theta) x + (-9.81) / (2 v_i^2 cos^2(theta)) x^2
 $
 
-Ce qu'il faut remarquer, c'est que l'équation est de la forme $y = a x^2 + b x$.
+Ce qu'il faut remarquer, c'est que l'équation est de la forme $y = A x^2 + B x$.
 Il s'agit de l'équation d'une parabole.
 En somme, il est important de retenir que la chute libre dépend de la position initiale, de la vitesse d'éjection et de son angle, et que la trajectoire décrit une parabole.
 
