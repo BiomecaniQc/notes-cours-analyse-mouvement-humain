@@ -1,0 +1,59 @@
+name: Vérification des liens
+
+# Teste tous les liens http(s) des sources et publie un rapport :
+# - dans le résumé de l'exécution (onglet « Summary »);
+# - comme artefact téléchargeable « rapport-liens ».
+# L'exécution échoue s'il y a au moins un lien brisé.
+
+on:
+  push:
+    branches: [main]
+    paths: &sources
+      - "**.typ"
+      - "**.toml"
+      - "**.md"
+      - ".github/scripts/check_links.py"
+      - ".github/workflows/liens.yml"
+  pull_request:
+    paths: *sources
+  schedule:
+    # Tous les lundis à 6 h UTC : un lien peut mourir sans que le dépôt change.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: liens-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  liens:
+    name: Tester les liens
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Vérifier les liens
+        run: python .github/scripts/check_links.py --output rapport-liens.md
+
+      - name: Publier le rapport dans le résumé
+        if: always()
+        run: |
+          if [ -f rapport-liens.md ]; then
+            cat rapport-liens.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Téléverser le rapport
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rapport-liens
+          path: rapport-liens.md
+          if-no-files-found: warn

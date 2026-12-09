@@ -35,3 +35,6 @@ configs/*.local.toml
 
 # Compiled documents
 *.pdf
+
+# Link-check report (generated)
+rapport-liens.md

@@ -1,0 +1,72 @@
+name: Génération des PDF
+
+# Compile un PDF par configuration de `configs/*.toml` et les publie comme
+# artefacts téléchargeables (un par configuration) depuis la page de
+# l'exécution. Sert aussi de test : une erreur de compilation fait échouer
+# l'exécution.
+
+on:
+  push:
+    branches: [main]
+    paths: &sources
+      - "**.typ"
+      - "configs/**"
+      - "chapters/**"
+      - "common/**"
+      - ".github/workflows/pdf.yml"
+  pull_request:
+    paths: *sources
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Version de Typst utilisée pour compiler (« latest » pour la plus récente).
+  TYPST_VERSION: "0.15"
+
+jobs:
+  configurations:
+    name: Lister les configurations
+    runs-on: ubuntu-latest
+    outputs:
+      liste: ${{ steps.liste.outputs.liste }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: liste
+        run: |
+          liste=$(ls configs/*.toml | xargs -n1 basename -s .toml | jq -Rnc '[inputs]')
+          echo "liste=$liste" >> "$GITHUB_OUTPUT"
+          echo "Configurations : $liste"
+
+  pdf:
+    name: PDF (${{ matrix.config }})
+    needs: configurations
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        config: ${{ fromJson(needs.configurations.outputs.liste) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: typst-community/setup-typst@v5
+        with:
+          typst-version: ${{ env.TYPST_VERSION }}
+
+      - name: Compiler
+        run: |
+          typst compile main.typ "notes-de-cours-${{ matrix.config }}.pdf" \
+            --input "config=configs/${{ matrix.config }}.toml"
+
+      - name: Téléverser le PDF
+        uses: actions/upload-artifact@v7
+        with:
+          name: notes-de-cours-${{ matrix.config }}
+          path: notes-de-cours-${{ matrix.config }}.pdf
+          if-no-files-found: error

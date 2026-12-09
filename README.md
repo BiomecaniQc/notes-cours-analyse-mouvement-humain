@@ -83,6 +83,22 @@ Le PDF est produit à côté de `main.typ` (les PDF sont ignorés par Git).
 Toujours compiler `main.typ` : les chapitres se référencent entre eux et ne peuvent pas être compilés seuls.
 Dans VS Code, épingler `main.typ` comme fichier principal (`Ctrl+Shift+P` → « Typst: Pin the Main file to the currently opened document » depuis `main.typ`) pour que l'aperçu reste sur le document complet pendant l'édition d'un chapitre.
 
+## Automatisation (GitHub Actions)
+
+Deux workflows s'exécutent sur GitHub (onglet **Actions**) :
+
+- **Génération des PDF** (`.github/workflows/pdf.yml`) : compile un PDF par fichier `configs/*.toml` à chaque _push_ sur `main` et à chaque _pull request_.
+  Les PDF se téléchargent dans la section **Artifacts** au bas de la page de l'exécution.
+- **Vérification des liens** (`.github/workflows/liens.yml`) : teste tous les liens `http(s)` des sources (à chaque modification et tous les lundis) et produit un rapport des liens brisés, visible dans le résumé de l'exécution et téléchargeable (artefact `rapport-liens`).
+  L'exécution échoue s'il y a au moins un lien brisé.
+
+Les deux peuvent être lancés à la main avec le bouton **Run workflow**.
+Pour vérifier les liens localement (Python 3.10 ou plus récent, sans dépendance) :
+
+```bash
+python .github/scripts/check_links.py --output rapport-liens.md
+```
+
 ## Ajouter un chapitre
 
 1. Créer `chapters/<nouveau-chapitre>/main.typ`, en commençant par des imports **relatifs** (jamais `"/common/..."`, qui dépend de la racine choisie) :
