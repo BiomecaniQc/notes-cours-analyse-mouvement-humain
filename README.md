@@ -12,7 +12,7 @@ chapters/<nom>/media/    Images et autres médias du chapitre
 configs/default.toml     Ordre des chapitres par défaut (partagé)
 configs/<nom>.toml       Configurations personnelles (voir plus bas)
 common/                  Gabarit du livre et variables communes
-.vscode/                 Réglages VS Code par défaut
+.vscode/                 Réglages VS Code par défaut et tâches
 ```
 
 ## Première installation
@@ -121,3 +121,15 @@ Un nom de chapitre mal orthographié dans une configuration provoque une erreur 
 
 Retirer un chapitre d'une configuration casse les références (`@...`) qui pointent vers lui depuis les autres chapitres : la compilation échoue en indiquant l'étiquette introuvable.
 Il faut alors aussi retirer ou adapter ces références.
+
+## Automatisations GitHub
+
+Deux actions GitHub sont définies dans `.github/workflows/` :
+
+- **Vérification des liens** (à chaque PR, et à chaque nouveau commit sur celle-ci) : les adresses web sont extraites du document compilé pour chaque configuration versionnée (`typst eval`), puis vérifiées.
+  Les pages et documents sont testés par [lychee](https://github.com/lycheeverse/lychee); les vidéos YouTube, qui répondent « OK » même supprimées, sont testées à part (`.github/scripts/check-youtube.py`).
+  Les liens brisés sont listés dans le résumé de l'action.
+  Pour faire la même vérification localement : dans VS Code, `Ctrl+Shift+P` → « Tasks: Run Task » → « Vérifier les liens » (toutes les configurations, ou seulement celle de l'aperçu, lue dans `.vscode/settings.json`), ou en ligne de commande `.github/scripts/check-links.sh [configs/<nom>.toml | --vscode]`.
+  [lychee](https://lychee.cli.rs) est utilisé s'il est installé; sinon, une vérification simplifiée avec `curl` est faite.
+- **Compilation** (à la publication d'une version, « Release ») : un PDF est compilé pour chaque `configs/<nom>.toml` (sauf `default.toml`) et ajouté à la version sous le nom `notes-de-cours-<nom>.pdf`.
+  Elle peut aussi être lancée à la main depuis l'onglet « Actions » : les PDF sont alors disponibles comme artefact.

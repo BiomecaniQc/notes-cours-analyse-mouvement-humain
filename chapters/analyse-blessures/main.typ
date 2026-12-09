@@ -129,7 +129,7 @@ Un tiers des enfants de 9 ans et la moitié des 13-16 ans se plaignent de maux d
 Pour la moitié des écoliers, le sac est trop lourd; il peut représenter $20%$ de leur masse corporelle (environ #qty[9][kg]).
 Afin de conserver une certaine stabilité, la posture est modifiée avec notamment une flexion du tronc pour ne pas être déséquilibré vers l'arrière et l'élévation d'une scapula pour maintenir le sac sur une seule épaule.
 
-L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de conseils destinés aux enfants et aux parents pour le port du sac#footnote[#link("https://www.oppq.qc.ca/docs/bonsac.pdf")]:
+L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de conseils destinés aux enfants et aux parents pour le port du sac#footnote[#link("https://oppq.qc.ca/blogue/maux-de-dos-sac-a-dos/")]#todo(compact: true)[Lien remplacé (l'ancien PDF n'existe plus) : vérifier que les conseils ci-dessous correspondent au nouvel article.]:
 - masse (sac + contenu) inférieure à 10% de la masse corporelle;
 - dos rembourré;
 - des courroies rembourrées aux épaules, larges sur le dessus et plus étroites sous les bras;

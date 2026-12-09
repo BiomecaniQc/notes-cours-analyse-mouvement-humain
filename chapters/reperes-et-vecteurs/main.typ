@@ -10,7 +10,7 @@
 
 
 
-L'analyse cinématique du mouvement humain et du sport trouve son origine chez #link("https://www.expo-marey.com/")[Marey] (1830-1904) et son brillant ingénieur #link("https://georges-demeny.blogspot.com/")[Demenÿ] (1850-1917), souvent qualifié d'inventeur oublié du cinéma.
+L'analyse cinématique du mouvement humain et du sport trouve son origine chez #link("https://fr.wikipedia.org/wiki/%C3%89tienne-Jules_Marey")[Marey] (1830-1904) et son brillant ingénieur #link("https://georges-demeny.blogspot.com/")[Demenÿ] (1850-1917), souvent qualifié d'inventeur oublié du cinéma.
 Ces Français ont eu un contemporain outre-Atlantique, #link("https://fr.wikipedia.org/wiki/Eadweard_Muybridge")[Muybridge] (1830-1904), qui réalisa des expérimentations similaires sur le mouvement des hommes et des animaux.
 
 == Axes et plans de mouvement

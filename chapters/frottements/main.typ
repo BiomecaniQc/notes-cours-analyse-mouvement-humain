@@ -446,7 +446,7 @@ $
   R_V & = 1/2 times rho_"eau" times C_V times S times v^2 \
   R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2
 $
-avec $rho_"eau"$ représentant la masse volumique de l'eau, $S$ la surface de référence, qui est en fait la surface mouillée#footnote[#link("https://www.guillemot-kayaks.com/guillemot/information/kayak_design/kayak_design_terms")[https://www.guillemot-kayaks.com/guillemot/information/kayak\_design/kayak\_design\_terms] pour des détails sur la terminologie.] et $C_V$ le coefficient de viscosité.
+avec $rho_"eau"$ représentant la masse volumique de l'eau, $S$ la surface de référence, qui est en fait la surface mouillée#footnote[#link("https://guillemot-kayaks.com/kayak-design-terms") pour des détails sur la terminologie.] et $C_V$ le coefficient de viscosité.
 Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.
 
 De ce fait, plus la surface mouillée est grande, plus la trainée est importante, ce qui explique pourquoi les bateaux rapides se soulèvent à grande vitesse pour limiter cette surface de contact.

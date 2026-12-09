@@ -1,0 +1,47 @@
+# À la publication d'une version (Release), compile un PDF par configuration
+# versionnée de configs/ (sauf default.toml) et l'ajoute à la version.
+# Lancé manuellement, les PDF sont seulement disponibles comme artefact.
+name: Compilation
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write # nécessaire pour ajouter les PDF à la version
+
+jobs:
+  compilation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.15.1"
+
+      - name: Compiler chaque configuration
+        run: |
+          mkdir -p pdf
+          for config in configs/*.toml; do
+            name=$(basename "$config" .toml)
+            case "$name" in default | *.local) continue ;; esac
+            echo "::group::$name"
+            typst compile main.typ "pdf/notes-de-cours-$name.pdf" \
+              --input config="$config"
+            echo "::endgroup::"
+          done
+          ls -l pdf
+
+      - name: Conserver les PDF comme artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: notes-de-cours
+          path: pdf/*.pdf
+
+      - name: Ajouter les PDF à la version
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" pdf/*.pdf --clobber
