@@ -454,8 +454,8 @@
   ],
   [
     $
-      E_"C" = 1/2 times m times v^2 = 1 / 2 times 1000 times V^2 = #qty[4937][J]\
-      v^2 = 4937 / 500\
+      E_"C" = 1/2 times m times v^2 = 1 / 2 times 1000 times v^2 = #qty[4938][J]\
+      v^2 = 4938 / 500\
       v = #qty[3.14][m/s], #[soit environ #qty[11][km/h] ($3.14 times 3600 / 1000$)].
     $
 
@@ -643,11 +643,11 @@
     L'athlète suivante peut-elle produire une accélération horizontale de #qty[5.2][m/s^2], sachant qu'elle a les caractéristiques suivantes:
     - masse = #qty[50][kg];
     - coefficient de frottement statique: $0.5$;
-    - lors de sa course, elle produit au sol une poussée verticale de #qty[1000][N].
+    - lors de sa course, le sol exerce sur elle une réaction verticale de #qty[1000][N].
   ],
   [
-    - déterminer la force de frottement limite $arrow(F)_"lim" = mu arrow(F) = 0.5 times 1000 = #qty[500][N]$;
-    - selon $arrow(F) = m times arrow(a)$, ceci correspond à une accélération limite de $arrow(a) = 500 / 50 = #qty[10][m / s^2]$;
+    - déterminer la force de frottement limite $F_"lim" = mu N = 0.5 times 1000 = #qty[500][N]$;
+    - selon $arrow(F) = m times arrow(a)$, ceci correspond à une accélération limite de $a = F_"lim" / m = 500 / 50 = #qty[10][m / s^2]$;
     - donc, oui, l’athlète peut produire une accélération de #qty[5.2][m/s^2] (car $5.2 < 10$) et ne glissera pas.
 
   ],

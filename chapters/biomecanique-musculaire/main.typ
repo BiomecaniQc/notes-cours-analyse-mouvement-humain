@@ -113,10 +113,10 @@ Plus le nombre de ponts actomyosine sera important, plus la force générée ser
 Avec les années, les modèles musculaires se sont améliorés pour devenir de plus en plus physiologiques.
 Le premier modèle ($["A"]$ Weber, 1846) réduit le muscle à un simple ressort.
 Ce ressort sera ensuite amorti pour tenir compte des pertes d'énergie lors des mouvements ($["B"]$ Hill, 1922).
-Quelques années plus tard, un nouvel élément élastique, qui correspond aux propriétés élastiques du tendon, est ajouté en série avec le ressort amorti.
+Quelques années plus tard, un nouvel élément élastique, qui correspond aux propriétés élastiques du tendon, est ajouté en série avec le ressort amorti ($["C"]$ Levin et Wyman, 1927).
 En 1938, Hill $["D"]$ introduit un élément important de la contraction musculaire: l'élément contractile.
 Ce dernier peut créer de la force sans être préalablement étiré.
-D'expérience en expérience sur la fibre isolée, Hill propose un nouveau modèle composé d'un élément contractile en série avec un élément élastique et, en parallèle de ceux-ci, d'un autre élément élastique.
+D'expérience en expérience sur la fibre isolée, Hill propose un nouveau modèle composé d'un élément contractile en série avec un élément élastique et, en parallèle de ceux-ci, d'un autre élément élastique ($["E"]$ Hill, 1950).
 On commence progressivement à dissocier les composants du muscle (tendons, fascia, myofilaments, etc.).
 
 

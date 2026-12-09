@@ -102,7 +102,7 @@
     ),
     (
       "E",
-      [Hill\ 1951],
+      [Hill\ 1950],
       x => {
         link(x, bottom, 0.75)
         // Branche droite : un ressort de 6 dents en haut (comme D), l'élément

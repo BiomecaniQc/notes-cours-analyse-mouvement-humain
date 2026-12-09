@@ -98,7 +98,7 @@ Le rapprochement des pieds vers l'axe médian traduit une meilleure stabilité.
 Afin de tenir compte des différences de morphologie, les forces sont le plus souvent exprimées en newtons par kilogramme $[#unit[N / kg]]$.
 La force est en fait divisée par la masse corporelle de chaque individu afin de pouvoir comparer les individus entre eux.
 Le profil de force antéropostérieure lors d'une marche à vitesse constante est représenté à la @fig:gait-curves A.
-On observe tout d'abord une aire négative qui correspond à une phase de ralentissement depuis l'attaque du talon jusqu'à la prise d'appui.
+On observe tout d'abord une aire négative qui correspond à une phase de ralentissement depuis l'attaque du talon jusqu'au milieu de la phase d'appui.
 La seconde aire, positive, est la phase de poussée; le sujet récupère la vitesse perdue.
 Comme la variation de vitesse est globalement nulle lors d'un cycle, la somme des impulsions est égale à zéro.
 
@@ -113,7 +113,7 @@ Le second pic correspond à la poussée: les fléchisseurs plantaires de la chev
 Entre les deux, la force descend sous le poids alors que le centre de masse passe au-dessus du pied d'appui et commence à redescendre.
 
 On remarque que l'angle du genou varie tout au long du cycle de marche (@fig:gait-curves C).
-Alors que le genou est tendu lors de l'attaque du talon, on remarque une première flexion lors de la prise d'appui, suivie d'une extension durant la phase de poussée.
+Alors que le genou est tendu lors de l'attaque du talon, on remarque une première flexion lors de la prise d'appui, suivie d'une extension en milieu d'appui; la flexion reprend dès la phase de poussée.
 Par la suite, une flexion importante se produit lors de l'oscillation pour que le pied puisse éviter le sol tout en conservant le bassin horizontal.
 
 En analysant les moments articulaires, on peut comprendre plus en profondeur les mécanismes de la marche.
