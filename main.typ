@@ -19,6 +19,8 @@
   - Valider les informations dans tous les chapitres
   - Valider la correspondance entre les figures et le texte
   - Corriger le français de façon générale
+  - Github action pour compilation du document
+  - Github action pour vérification des liens
 ]
 
 #outlines()

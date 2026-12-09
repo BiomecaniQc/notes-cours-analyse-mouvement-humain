@@ -56,13 +56,11 @@ et $arrow(R)_t$ est toujours de sens opposé au déplacement (ou à la force de 
   scaled-include(path("media/frottement-traction.typ"), width: 85%),
 )<fig:friction-coefficients>
 
-
-#todo[Ce n'est pas la force de frottement qui reste dans le cône, mais la réaction du sol]
 Il est possible de représenter la loi de Coulomb par un cône de frottement.
-Tant que le vecteur force de frottement est à l'intérieur du cône, l'objet ne bouge pas, c'est un frottement statique.
+Tant que le vecteur force de la réaction du sol est à l'intérieur du cône, l'objet ne bouge pas, c'est un frottement statique.
 Lorsque la résultante (vecteur vertical + vecteur horizontal) atteint le bord du cône, l'objet bouge, et le vecteur reste sur le bord du cône tant que l'objet est en mouvement, car c'est une force seuil.
 L'évasement du cône représente le coefficient de friction.
-Par exemple, pour un coefficient de $1.0$, ce qui signifie que l'objet ne glissera pas tant que la force horizontale restera inférieure à la force verticale, l'angle #todo(compact: true)[c'est le demi-angle] du cône sera de #to-degree(45).
+Par exemple, pour un coefficient de $1.0$, ce qui signifie que l'objet ne glissera pas tant que la force horizontale restera inférieure à la force verticale, le demi-angle du cône sera de #to-degree(45).
 Si le coefficient de frottement augmente, le cône devient plus évasé et inversement.
 Le tableau suivant présente quelques valeurs de coefficients de frottement.
 

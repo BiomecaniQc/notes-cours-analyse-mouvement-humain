@@ -121,8 +121,8 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
     La mouche quant à elle, très légère et lente, a conséquemment une énergie cinétique de translation très faible.
 ]
 
-=== Énergie totale
-L'énergie totale ($E_"T"$) du corps humain est la somme de l'énergie potentielle de pesanteur ($E_"PP"$), de l'énergie cinétique de translation ($E_"CT" = 1/2 m v^2$) et de l'énergie cinétique de rotation ($E_"CR" = 1/2 I omega^2$):
+=== Énergie mécanique externe totale
+L'énergie mécanique externe totale ($E_"T"$) du corps humain est la somme de l'énergie potentielle de pesanteur ($E_"PP"$), de l'énergie cinétique de translation ($E_"CT" = 1/2 m v^2$) et de l'énergie cinétique de rotation ($E_"CR" = 1/2 I omega^2$):
 $
   E_"T" = E_"PP" + E_"CT" + E_"CR" \
   E_"T" = m g h + 1/2 m v^2 + 1/2 I omega^2.
@@ -160,8 +160,7 @@ $
 Ainsi, modifier l'énergie potentielle de pesanteur ($E_"PP"$) ou cinétique ($E_"C"$) est toujours le résultat d'un travail.
 Conséquemment, si déplacer un objet n'entraine pas de changement d'énergie, alors le travail réalisé est nul.
 
-Selon le théorème de l'énergie cinétique, la variation de l'énergie cinétique totale d'un système en mouvement ($Delta E_"C"$) est égale à la somme des travaux pour les déplacements élémentaires réels, de toutes les forces intérieures ($W_F_"int"$) et extérieures ($W_F_"ext"$) appliquées aux points d'un système:
-#todo[Discuter avec Mickaël]
+Selon le théorème de l'énergie cinétique, la variation de l'énergie cinétique totale (incluant les énergies cinétiques externe et interne) d'un système en mouvement ($Delta E_"C"$) est égale à la somme des travaux pour les déplacements élémentaires réels, de toutes les forces intérieures ($W_F_"int"$) et extérieures ($W_F_"ext"$) appliquées aux points d'un système:
 $
   Delta E_"C" = W_F_"int" + W_F_"ext".
 $
@@ -388,20 +387,20 @@ Rappelons le théorème de l'énergie cinétique:
   La variation de l'énergie cinétique totale d'un système en mouvement est égale à la somme des travaux pour les déplacements élémentaires réels, de toutes les forces intérieures et extérieures appliquées aux points d'un système: $Delta E_"C" = W_F_"int" + W_F_"ext"$.
 ]
 
-Considérons deux forces extérieures: le poids ($arrow(W)$) et une force de contact ($arrow(F)$).
-Pour que la force de contact travaille, il faut que son point d'application se déplace (si le déplacement est nul alors le travail est nul) c'est-à-dire qu'il doit y avoir glissement.
+Considérons deux forces extérieures: le poids ($arrow(W)$) et une force de contact ($arrow(F)_"c"$).
+Pour que la force de contact travaille, il faut que son point d'application ($arrow(r)_"c"$) se déplace (si le déplacement est nul, #ie $Delta arrow(r)_"c" = 0$, alors le travail est nul) c'est-à-dire qu'il doit y avoir glissement, ou que la surface de contact elle-même se déplace ou se déforme (par exemple, un trampoline).
 Le travail des forces externes peut donc être défini par la somme du travail du poids et de celui de la force de contact:
 $
-  W_arrow(F)_"ext" = W_arrow(W) + W_arrow(F)
+  W_arrow(F)_"ext" = W_arrow(W) + W_arrow(F)_"c"
 $
 La variation d'énergie cinétique devient alors:
 $
-  Delta E_"C" = W_F_"int" + W_arrow(W) + W_arrow(F).
+  Delta E_"C" = W_arrow(F)_"int" + W_arrow(W) + W_arrow(F)_"c".
 $
 Nous avons vu précédemment que le travail du poids est l'opposé de la variation d'énergie potentielle ($W_arrow(W) = -Delta E_"PP"$); l'expression devient alors, après avoir isolé le travail des forces internes:
 $
-  Delta E_"C" = W_arrow(F)_"int" + W_arrow(F) - Delta E_"PP" \
-  W_arrow(F)_"int" = Delta E_"C" + Delta E_"PP" - W_arrow(F)
+  Delta E_"C" = W_arrow(F)_"int" + W_arrow(F)_"c" - Delta E_"PP" \
+  W_arrow(F)_"int" = Delta E_"C" + Delta E_"PP" - W_arrow(F)_"c"
 $
 
 Cette expression se lit:
@@ -412,22 +411,28 @@ Pour trouver le travail des forces internes, travail des actionneurs (#ie, muscl
 
 On introduit la valeur absolue dans l'expression, car les travaux excentriques et concentriques demandent tous deux de l'énergie (un travail excentrique ne redonne pas d'énergie au muscle).
 On note ce travail $W_1$:
-#todo[Discuter de l'absence de dt]
 $
-  W_1=integral_(t_i)^(t_f) abs(Delta E_"C" + Delta E_"PP" - W_arrow(F)).
+  W_1 = integral_(t_i)^(t_f) abs(dif E_"C" + dif E_"PP" - delta W_arrow(F)_"c"), quad "avec" delta W_arrow(F)_"c" = arrow(F)_"c" dot dif arrow(r)_"c"\
+  W_1 approx sum_(t=0)^(T-1) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t)), quad "avec" W_(arrow(F)_"c",t) = arrow(F)_("c",t) dot Delta arrow(r)_("c",t)
 $
+où les $Delta$ sont calculés entre les instants $t$ et $t+1$, et $arrow(F)_("c",t)$ est la force de contact moyenne sur ce même intervalle.
 
 La dépense énergétique (ou le travail mécanique des forces internes) peut également se calculer comme l'intégrale des puissances articulaires, qu'on notera $W_2$.
 Comme il y a plusieurs articulations et que les aires peuvent être positives ou négatives, le problème se complique.
 Il existe deux formulations principales:
 $
-  W_(2a) = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t "et"
+  W_(2a) = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t quad quad "et" quad quad
   W_(2b) = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t.
 $
 
 La différence tient à la position de la valeur absolue $norm("")$.
 La première formulation ($W_(2a)$) se lit comme l'intégrale, au cours du temps et du début à la fin du mouvement, de la valeur absolue de la somme des puissances articulaires.
 La seconde formulation ($W_(2b)$) prend la valeur absolue des puissances articulaires plutôt que la valeur absolue de la somme des puissances.
+Leur version discrétisée au cours du temps, donne :
+$
+  W_(2a) = sum_(t=0)^(T-1) abs(sum_k P_k (t)) Delta t quad quad "et" quad quad
+  W_(2b) = sum_(t=0)^(T-1) sum_k abs(P_k (t)) Delta t.
+$
 
 Nous allons tout d'abord présenter un exemple graphique pour bien comprendre les étapes de ce calcul (@fig:power-work).
 #figure(
@@ -462,7 +467,7 @@ $
   On s'intéresse à un mouvement quelconque de l'épaule et du coude.
   Les aires élémentaires se calculent par la méthode des trapèzes (avec $Delta t = #qty[0.1][s]$), par exemple pour la méthode 2a :
   $
-    "Aire"_k = (a_(k-1) + a_k) / 2 Delta t,
+    "Aire"_k = (a_k + a_(k+1)) / 2 Delta t,
   $
   et de même avec $b_k$ pour la méthode 2b.
 
