@@ -85,7 +85,7 @@ L'utilisation d'une caméra vidéo permet de faire de premiers calculs, car nous
   Par exemple, calculons la vitesse moyenne pour ce quadruple salto arrière.
   Il y a $18$ images espacées de #qty[0.1][s].
   Si on considère qu'à l'image $1$, $t_i=0$ s et que la rotation est de $1/4$ de salto, la dernière image correspond à $t=#qty[1.7][s]$ avec $4$ saltos.
-  La vitesse moyenne est alors $(4-0.25) / (1.7-0) = #qty[2.2][rev / s]$ ou encore #qty(quantity-separator: none)[792][#sym.degree / s] ou #qty[13.82][rad/s].
+  La vitesse moyenne est alors $(4-0.25) / (1.7-0) = #qty[2.21][rev / s]$ ou encore #qty(quantity-separator: none)[794][#sym.degree / s] ou #qty[13.86][rad/s].
 
   #figure(
     scaled-include(path("media/salto-sequence.typ"), width: 100%),
@@ -186,7 +186,7 @@ L'aire de réception correspond à un secteur de #to-degree(34.92).
   Nous allons simplement montrer, à l'aide de la rotation d'une éolienne, à quel point le rayon est un facteur important.
 
   Le diamètre de cette éolienne est de #qty[50][m] (soit un rayon de #qty[25][m]).
-  La figure provient d'une vidéo à #qty[25][Hz], où seule une image sur trois est représentée (1 #strike[2 3] 4 #strike[5 6] 7 #strike[8]...).
+  La figure provient d'une vidéo à #qty[25][Hz], où seule une image sur dix est représentée (images 1, 11, 21...).
 
   Approche:
   + numéroter les images

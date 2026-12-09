@@ -179,7 +179,7 @@ Il faut rechercher un angle autour de 40 degrés.
 
 #figure(
   scaled-include(path("media/lancer-vitesse-angle.typ"), width: 100%),
-  caption: [Effet de la vitesse et de l'angle de lâcher sur la performance au lancer du poids (même lancer de référence). Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de quelques centimètres.],
+  caption: [Effet de la vitesse et de l'angle de lâcher sur la performance au lancer du poids (même lancer de référence). Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de 10 à 30 cm.],
 )
 
 #video-figure(

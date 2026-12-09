@@ -7,7 +7,7 @@
   import cetz.draw: *
 
   // Les côtés des cubes (1.3 et 1.0) donnent un rapport de masses
-  // d'environ 2.2 : l'équilibre impose donc OB = 2.2 OA.
+  // d'environ 2.2 : l'équilibre impose donc OG2 = 2.2 OG1.
   let (side-a, side-b) = (1.3, 1.0)
   let (xa, xo, xb) = (1, 3.35, 8.5)
   let height = 0.45
@@ -27,9 +27,9 @@
     size: 12pt,
     body,
   ))
-  label((xa + 0.4, top + side-a + 0.4), "south", $m_A$)
-  label((xb + 0.4, top + side-b + 0.4), "south", $m_B$)
-  label((xa, y - 0.15), "north", $A$)
-  label((xb, y - 0.15), "north", $B$)
+  label((xa + 0.4, top + side-a + 0.4), "south", $m_1$)
+  label((xb + 0.4, top + side-b + 0.4), "south", $m_2$)
+  label((xa, y - 0.15), "north", $G_1$)
+  label((xb, y - 0.15), "north", $G_2$)
   label((xo + 0.45, y - 0.3), "west", $O$)
 })

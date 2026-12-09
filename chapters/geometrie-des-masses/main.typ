@@ -42,7 +42,7 @@ Nous emploierons donc indifféremment l'un ou l'autre de ces trois termes pour d
   caption: [Le centre de masse est trouvé lorsque l'objet est en équilibre.],
 )
 
-Si l'on a deux corps $1$ et $2$ de masses $m_1$ et $m_2$ et de positions $G_1$ et $G_2$ par rapport à l'origine $O$, l'équilibre s'obtient quand: $m_1 arrow(O G_1) = - m_2 arrow(O G_2)$.
+Si l'on a deux corps $1$ et $2$ de masses $m_1$ et $m_2$ et de positions $G_1$ et $G_2$ par rapport au point d'appui $O$, l'équilibre s'obtient quand: $m_1 arrow(O G_1) = - m_2 arrow(O G_2)$.
 La position du centre de masse $G$ du système se calcule alors comme une moyenne pondérée:
 $
   m arrow(O G) = m_1 arrow(O G_1) + m_2 arrow(O G_2),\ " avec" m = m_1 + m_2. \
