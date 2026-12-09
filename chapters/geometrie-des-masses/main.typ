@@ -91,7 +91,7 @@ On peut situer approximativement le centre de masse d'un segment sur l'axe longi
 Ce qu'il faut retenir, c'est que la position du centre de masse du corps humain dépend de la position de chacun des segments, pondérée par sa masse.
 On comprend dès lors que le centre de masse se déplace en même temps que les segments.
 Si les centres de masse segmentaires se trouvent à l'intérieur des segments, le centre de masse du corps humain, lui, peut se situer hors du corps; c'est un point immatériel!
-En position anatomique de référence, le centre de masse se situe à l'intérieur de l'abdomen à la hauteur du nombril.
+En position anatomique de référence, le centre de masse se situe à l'intérieur de l'abdomen, légèrement sous le nombril (en avant de la deuxième vertèbre sacrée, S2).
 Il existe toutefois une différence entre les hommes et les femmes.
 Chez les hommes, qui ont plus de masse musculaire au niveau du thorax, le centre de masse se situe en moyenne à une hauteur correspondant à 57% de la taille.
 Chez les femmes, la valeur est plus proche de 55%, en raison d'une morphologie différente, avec des masses plus importantes au niveau du bassin et des cuisses.
@@ -134,7 +134,7 @@ Le @table:winter regroupe les paramètres utiles pour le calcul de la position d
 
 Les modèles les plus complexes sont de type *géométrique* comme ceux de Hanavan (1964), de Jensen (1978) et de Hatze (1980), qui considèrent le corps humain comme une chaine arborescente de respectivement 15, 16 et 17 volumes polyarticulés.
 Les formes irrégulières des segments sont modélisées par des formes géométriques simples et diverses (#eg, troncs de cônes, boules).
-Ils nécessitent de nombreuses mesures anthropométriques (256 pour le modèle de Hatze), dont des longueurs, des profondeurs, des largeurs et des périmètres.
+Ils nécessitent de nombreuses mesures anthropométriques (242 pour le modèle de Hatze), dont des longueurs, des profondeurs, des largeurs et des périmètres.
 
 
 Il est important de noter dans la table de Winter que le segment tête-cou-tronc représente presque 60% de la masse totale.
@@ -310,7 +310,7 @@ Garder les bras le long du corps permet d'atteindre plus haut avec la tête; aba
 
 == Moment d'inertie
 === Notion
-Le moment d'inertie quantifie la résistance d'un corps soumis à une mise en rotation (ou plus généralement à une accélération angulaire), et a pour grandeur physique $[#unit[kg m^2]]$.
+Le moment d'inertie quantifie la résistance d'un corps soumis à une mise en rotation (ou plus généralement à une accélération angulaire), et s'exprime en $[#unit[kg m^2]]$.
 C'est l'analogue de la masse inertielle qui, elle, mesure la résistance d'un corps soumis à une accélération linéaire.
 Son expression est $I_O = m d^2$.
 Le moment d'inertie calculé au point $O$ est égal à la masse ($m$) multipliée par la distance ($d$) au *carré*.
