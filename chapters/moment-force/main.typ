@@ -191,9 +191,9 @@ On comprend aisément comment des différences interindividuelles sur les insert
     m = rho V \
     m = 0.001 times 3058 = #qty[3.058][kg]
   $
-  Ceci équivaut à un poids de $arrow(W)_"cube" = 3.058 times 9.81 = #qty[30][N]$.
+  Ceci équivaut à un poids de $norm(arrow(W)_"cube") = 3.058 times 9.81 = #qty[30][N]$.
   Le moment du poids s'écrit donc:
-  $ M_"cube" = arrow(W)_"cube" times d_"cube" = 30 times 0.3 = #qty[9][N m]. $
+  $ M_"cube" = norm(arrow(W)_"cube") times d_"cube" = 30 times 0.3 = #qty[9][N m]. $
   On sait que $M_"cube"$ est égal à $M_"muscle"$ qui est le produit de la force musculaire $F_"muscle"$ par le bras de levier ($d_"muscle"$) soit :
   $
     "Pour le sujet 1:" M_1 = F_"muscle" times 0.024 = 9\

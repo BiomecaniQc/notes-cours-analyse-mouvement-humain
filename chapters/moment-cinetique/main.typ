@@ -12,7 +12,7 @@
 #moment-cinetique.article.Le#link("https://fr.wikipedia.org/wiki/Moment_angulaire")[#moment-cinetique.name]#footnote([Les termes _quantité de rotation ($arrow(q)$)_ et _moment cinétique ($arrow(sigma)$)_ sont tous deux acceptés; dans ce recueil de notes, nous utilisons le terme _#(moment-cinetique.name)_ avec le symbole $arrow(#moment-cinetique.symbol)$.]) est le paramètre cinétique de rotation qui correspond, en translation, à la quantité de mouvement.
 #moment-cinetique.Il fait appel à la vitesse angulaire et au moment d'inertie.
 #moment-cinetique.Le s'exprime simplement comme le produit de ces deux entités pour un solide rigide: $ arrow(#moment-cinetique.symbol)_O = I_O arrow(omega), $ expression qui se lit:
-#quote[#moment-cinetique.Le calculé#moment-cinetique.e en $O$ est égal#moment-cinetique.e au produit du moment d'inertie exprimé par rapport à un axe passant par $O$ par la vitesse de rotation calculée selon ce même point.]
+#quote[#moment-cinetique.Le calculé#moment-cinetique.e en $O$ est égal#moment-cinetique.e au produit du moment d'inertie exprimé par rapport à un axe passant par $O$ par la vitesse de rotation.]
 Une fois de plus, il faut prêter attention au point ou à l'axe d'expression des entités en rotation.
 
 == #moment-cinetique.Name du corps humain
@@ -61,7 +61,7 @@ De ce fait, il est souvent plus simple d'apprendre à faire des acrobaties à pa
 Comme les segments sont liés les uns aux autres par des articulations, il est difficile de les mettre tous en rotation dans le même sens.
 Dans la vidéo suivante, le trampoliniste peut créer #moment-cinetique.un important#moment-cinetique.e pour réaliser des triples saltos ou des doubles saltos corps tendu.
 Il ne possède pas initialement de quantité de mouvement horizontale, car il doit rester au centre de la toile du trampoline.
-Il doit donc mettre ses segments en rotation et accélérer les segments distaux (membres supérieurs et tronc) lors de la phase de contact.
+Il doit donc mettre ses segments en rotation et accélérer les segments éloignés des pieds (membres supérieurs et tronc) lors de la phase de contact.
 
 #video-figure(caption: [Rotation par mise en rotation des segments.])[
   #todo[https://www.youtube.com/watch?v=S_Nns4CRknY]
@@ -71,11 +71,11 @@ Lors d'un salto avant à l'arrêt, que l'on peut comparer à celui avec élan, o
 
 #figure(
   scaled-include(path("media/kinogramme-salto-sans-elan.typ"), width: 100%),
-  caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient principalement #moment-cinetique.du de chacun des segments. Il faut aussi créer une grande vitesse avec les segments distaux.],
+  caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient surtout de la mise en rotation active des segments. Il faut aussi créer une grande vitesse avec les segments distaux.],
 )
 
 #video-figure(
-  caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient principalement #moment-cinetique.du de chacun des segments.
+  caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient surtout de la mise en rotation active des segments.
     Il faut aussi créer une grande vitesse avec les segments distaux.],
 )[
   #todo[Trouver vidéo]
