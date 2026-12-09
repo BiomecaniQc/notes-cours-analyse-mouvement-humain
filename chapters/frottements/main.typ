@@ -260,7 +260,7 @@ Le sillage (zone de basse pression derrière la balle) est alors plus petit et l
 Dans d'autres activités où les vitesses sont moindres, la résistance aérodynamique ne doit pas être négligée.
 En sprint (#qty[100][m]) par exemple, $13%$ du travail ou de la dépense énergétique est dû à la résistance de l'air.
 Lorsque la vitesse diminue, comme au marathon, cette valeur chute à environ $7.5%$, et une économie d'énergie de $6.5%$ est observée lorsqu'on court à l'intérieur du peloton.
-En cyclisme à haut niveau, les cyclistes dans le peloton peuvent économiser jusqu'à $30%$ de leur énergie, ce qui se traduit par 30 à 40 pulsations cardiaques par minute (bpm) de moins.
+En cyclisme à haut niveau, la trainée d'un cycliste au cœur du peloton peut descendre à $5$ à $10%$ de celle d'un coureur isolé.
 La stratégie d'équipe en cyclisme consiste à se relayer en tête du peloton pour que les coéquipiers fournissent moins d'effort.
 
 === Trainée de surface
@@ -294,7 +294,7 @@ le ballon décolle avec une rotation d'axe vertical dans le sens direct (sens in
 Sans les forces dues à l'écoulement aérodynamique, le ballon passerait à côté du but.
 Dans une première phase, où la vitesse du ballon est très élevée, l'écoulement du fluide autour du ballon est #link("https://fr.wikipedia.org/wiki/Turbulence")[turbulent].
 À ce moment, le fluide ralentit le ballon mais il est trop instable et désordonné pour que la rotation du ballon sur lui-même puisse modifier sa trajectoire.
-Lorsque la vitesse du ballon diminue, l'écoulement devient #link("https://fr.wikipedia.org/wiki/%C3%89coulement_laminaire")[laminaire] et stable.
+Lorsque la vitesse du ballon diminue, la couche limite redevient #link("https://fr.wikipedia.org/wiki/%C3%89coulement_laminaire")[laminaire].
 
 Une différence de vitesse du fluide se crée alors entre le côté gauche et le côté droit du ballon (vue de dessus).
 La vitesse du fluide s'ajoute à la vitesse de rotation.
@@ -308,7 +308,7 @@ Le ballon voit sa vitesse initiale vers la droite diminuer puis, au bout de quel
 )
 
 Il est à noter qu'une rotation d'une balle ou d'un ballon va également avoir des conséquences sur la trajectoire lors du rebond.
-Cet aspect ne dépend pas des forces aérodynamiques mais des énergies cinétiques de translation et de rotation, qui modifient la trajectoire lors de la phase de contact à cause des forces de frottement.
+Cet aspect ne dépend pas des forces aérodynamiques, mais de la force de frottement au point de contact : la rotation fait glisser la balle sur le sol, et ce frottement modifie sa vitesse et sa rotation pendant la phase de contact.
 Ces changements de trajectoire sont illustrés par la figure suivante:
 
 #figure(
@@ -400,7 +400,7 @@ C'est ce qui se produit lorsqu'on cherche à enfoncer une planche de natation so
 
 Pour savoir si un corps flotte dans l'eau, il suffit de calculer sa #link("https://fr.wikipedia.org/wiki/Densit%C3%A9")[densité].
 Contrairement à la masse volumique en kg/m#super[3], la densité est une valeur sans unité égale au rapport entre la masse volumique d'un corps et celle de l'eau (#qty[1000][kg / m^3]) pour les solides et les liquides, ou celle de l'air pour les gaz.
-Si la densité est inférieure ou égale à $1$, le corps flotte, tandis qu'il coule si sa densité est supérieure à $1$.
+Si la densité est inférieure à $1$, le corps flotte; si elle est égale à $1$, il reste en équilibre dans l'eau; et il coule si sa densité est supérieure à $1$.
 
 
 Pourquoi le corps humain flotte-t-il plus ou moins bien?
@@ -452,7 +452,7 @@ $
   R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2
 $
 avec $rho_"eau"$ représentant la masse volumique de l'eau, $S$ la surface de référence, qui est en fait la surface mouillée#footnote[#link("https://guillemot-kayaks.com/kayak-design-terms") pour des détails sur la terminologie.] et $C_V$ le coefficient de viscosité.
-Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.
+Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons. Vérifier la source ou préciser l'unité de $C_W$.]
 
 De ce fait, plus la surface mouillée est grande, plus la trainée est importante, ce qui explique pourquoi les bateaux rapides se soulèvent à grande vitesse pour limiter cette surface de contact.
 Pour réduire la résistance de vagues, il faut utiliser un bateau long.

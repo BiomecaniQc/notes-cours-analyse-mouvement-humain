@@ -147,7 +147,7 @@
     rspan(2)[Résistance visqueuse (hydrodynamique)],
     lspan(2)[$R_V & = 1/2 times rho_"eau" times C_V times S times v^2$],
     rspan(2)[Résistance de vague (hydrodynamique)],
-    lspan(2)[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$],
+    lspan(2)[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons. Vérifier la source ou préciser l'unité de $C_W$.]],
 
     rspan(2)[Poussée d'Archimède],
     lspan(2)[$arrow(P)_A = - rho V arrow(g)$],
