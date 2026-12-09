@@ -58,7 +58,7 @@ Un vecteur unitaire donne trois informations:
 - un *sens* positif (si un vecteur va dans le sens du vecteur unitaire il est positif et s'il va dans le sens opposé il est négatif)
 - l'*unité* (le vecteur unitaire a une norme ou longueur égale à 1)
 
-Les trois vecteurs sont *orthogonaux* (perpendiculaires) les uns par rapport aux autres et organisés selon le sens direct, c'est-à-dire qu'une rotation d'un quart de tour dans le sens inverse des aiguilles d'une montre autour de l'axe $x$ amène $y$ vers $z$, la rotation autour de $y$ amène $z$ vers $x$ et la rotation autour de $z$ amène $x$ vers $y$.
+Les trois vecteurs sont *orthogonaux* (perpendiculaires) les uns par rapport aux autres et organisés selon le sens direct, c'est-à-dire qu'une rotation d'un quart de tour dans le sens inverse des aiguilles d'une montre (vu depuis la pointe de l'axe de rotation) autour de l'axe $x$ amène $y$ vers $z$, la rotation autour de $y$ amène $z$ vers $x$ et la rotation autour de $z$ amène $x$ vers $y$.
 On tourne toujours dans le même sens $x arrow y arrow z arrow x$, appelé sens direct ou sens inverse des aiguilles d'une montre.
 On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pouce, $y$ l'index et $z$ le majeur.
 
@@ -157,7 +157,7 @@ $ arrow(A B) = vec(x, y, z) $
 nous obtenons $norm(arrow(A B)) = sqrt(x^2 + y^2 + z^2)$.
 
 #interesting-note[
-  Par exemple, le vecteur force $F_1$ est défini par
+  Par exemple, le vecteur force $arrow(F)_1$ est défini par
   $ arrow(F)_1 = vec(40, -5, 10). $
   Sa norme sera
   $
@@ -166,7 +166,7 @@ nous obtenons $norm(arrow(A B)) = sqrt(x^2 + y^2 + z^2)$.
   $
   L'unité dépend de la nature du vecteur.
 
-  Faites de même pour le vecteur position $F_2 = vec(4, -50, 67)$ et le vecteur accélération $F_3 = vec(11, 30, -100)$.
+  Faites de même pour le vecteur position $arrow(r)_2 = vec(4, -50, 67)$ et le vecteur accélération $arrow(a)_3 = vec(11, 30, -100)$.
 ]
 
 Les vecteurs permettent de nombreuses opérations comme l'addition.
@@ -176,7 +176,7 @@ $
   vec(x_B - x_A, y_B - y_A, z_B - z_A) & = -vec(x_A - x_B, y_A - y_B, z_A - z_B)
 $
 Additionner deux vecteurs revient à additionner leurs composantes:
-$ arrow(A) + arrow(B) = vec(x_A + x_B, y_A + y_B, z_A + z_B) $
+$ arrow(u) + arrow(v) = vec(u_x + v_x, u_y + v_y, u_z + v_z) $
 
 La relation de Chasles est souvent utilisée pour additionner des vecteurs:
 $ arrow(A B) + arrow(B C) = arrow(A C) $
