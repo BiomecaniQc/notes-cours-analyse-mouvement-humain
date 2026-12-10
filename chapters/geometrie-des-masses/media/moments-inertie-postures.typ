@@ -57,12 +57,18 @@
   // ---- Axe transversal (vues de profil) ----
   let side = (azimuth: -90deg)
   let y1 = 0
-  let label-y1 = y1 - 3.1
+  let label-y1 = y1 - 3.45
 
   // Droit
   place((:), side, (0, y1), "droit")
   rotation((0, y1))
   label(0, label-y1, [$I_T = #qty[12][kg m^2]$])
+
+  // Droit, bras levés dans le prolongement du corps
+  let arms-up = (shoulder-r: 180deg, shoulder-l: 180deg)
+  place(arms-up, side, (3.2, y1), "bras-leves")
+  rotation((3.2, y1))
+  label(3.2, label-y1, [$I_B = #qty[15][kg m^2]$])
 
   // Carpé : jambes tendues, tronc penché sur les jambes
   // (les angles d'épaule s'ajoutent à l'inclinaison du tronc)
@@ -74,9 +80,9 @@
     shoulder-r: 108deg,
     shoulder-l: 108deg,
   )
-  place(pike, side, (3.6, y1), "carpe")
-  rotation((3.6, y1))
-  label(3.6, label-y1, [$I_C = #qty[6][kg m^2]$])
+  place(pike, side, (6.6, y1), "carpe")
+  rotation((6.6, y1))
+  label(6.6, label-y1, [$I_C = #qty[6][kg m^2]$])
 
   // Groupé : genoux ramenés sur la poitrine, bras autour des jambes
   let tuck = (
@@ -92,9 +98,9 @@
     elbow-r: 80deg,
     elbow-l: 80deg,
   )
-  place(tuck, side, (7, y1), "groupe")
-  rotation((7, y1))
-  label(7, label-y1, [$I_G = #qty[4][kg m^2]$])
+  place(tuck, side, (10, y1), "groupe")
+  rotation((10, y1))
+  label(10, label-y1, [$I_G = #qty[4][kg m^2]$])
 
   // ---- Axes longitudinal et antéropostérieur (vues de face) ----
   let front = (azimuth: 0deg)
@@ -109,12 +115,12 @@
 
   // Axe longitudinal, bras écartés
   let arms-out = (shoulder-r: (abduction: 90deg), shoulder-l: (abduction: 90deg))
-  place(arms-out, front, (3.6, y2), "long-2")
-  spin((3.6, y2), top, bottom)
-  label(3.6, label-y2, [$I_2 = #qty[2][kg m^2]$])
+  place(arms-out, front, (5, y2), "long-2")
+  spin((5, y2), top, bottom)
+  label(5, label-y2, [$I_2 = #qty[2][kg m^2]$])
 
   // Axe antéropostérieur
-  place((:), front, (7.4, y2), "antero")
-  rotation((7.4, y2))
-  label(7.4, label-y2, [$I_3 = #qty[14][kg m^2]$])
+  place((:), front, (10, y2), "antero")
+  rotation((10, y2))
+  label(10, label-y2, [$I_3 = #qty[14][kg m^2]$])
 })

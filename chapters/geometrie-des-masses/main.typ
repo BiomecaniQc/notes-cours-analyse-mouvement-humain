@@ -374,7 +374,7 @@ L'Homme est en général plus large qu'épais!
   scaled-include(path("media/moments-inertie-postures.typ"), width: 75%),
   caption: [
     Moments d'inertie calculés par rapport au centre de masse pour diverses postures.
-    En haut : axe transversal (droit, carpé, groupé).
+    En haut : axe transversal (droit, droit avec les bras levés dans le prolongement du corps, carpé, groupé).
     En bas : axe longitudinal (bras le long du corps, bras écartés) et axe antéropostérieur.
   ],
 )<fig:inertia-moment-of-human>
