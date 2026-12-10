@@ -129,7 +129,7 @@ Prenons l'exemple d'un poste de travail de bureautique (travail devant un ordina
 De nombreuses indications existent pour améliorer le confort et réduire le stress qui s'accumule au fil des heures, des jours et des années de travail:
 - les pieds doivent être en appui sur le sol pour éviter des contraintes sur le creux poplité et le genou;
 - la hauteur du clavier doit permettre de garder les coudes contre le corps et fléchis à un angle de #to-degree(90) afin de réduire les tensions dans les épaules et le haut du dos;
-- l'écran doit être placé à $50-75 #unit[cm]$ des yeux pour le confort visuel et le haut de l'écran doit correspondre approximativement à la hauteur des yeux;
+- l'écran doit être placé entre $50$ et $75$ #unit[cm] des yeux pour le confort visuel et le haut de l'écran doit correspondre approximativement à la hauteur des yeux;
 - l'écran doit être vertical ou légèrement incliné vers l'arrière pour limiter les tensions dans le cou.
 
 Le sac à dos pour écoliers est aussi une cause de maux de dos et de problèmes posturaux.
@@ -158,7 +158,7 @@ Les objets pointus doivent être dirigés vers l'extérieur pour éviter les poi
 Pour soulever un sac, il est préférable de se placer devant celui-ci et de le soulever par un mouvement de flexion-extension des genoux en gardant le dos droit.
 Une fois en position droite, on peut le placer sur les deux épaules.
 Il est vivement déconseillé de mettre son sac par un mouvement combiné d'extension-torsion avec des accélérations.
-Ensuite, on ajuste les courroies sur chaque épaule de telle sorte que le bas du sac se situe à $5-10 #unit[cm]$ sous la taille, pour reposer sur le bassin sans descendre sous les fesses, afin de ne pas gêner la locomotion.
+Ensuite, on ajuste les courroies sur chaque épaule de telle sorte que le bas du sac se situe de $5$ à $10$ #unit[cm] sous la taille, pour reposer sur le bassin sans descendre sous les fesses, afin de ne pas gêner la locomotion.
 Le sac ne doit pas ballotter et doit s'appuyer le long du dos pour répartir les pressions.
 
 === Alignement du pied

@@ -431,9 +431,9 @@ Voici un petit tableau (@tab:human-tissue-density) qui récapitule la densité d
 )[#table(
     columns: 2,
     [Tissu], [Densité],
-    [Graisse], [$0.90$--$0.95$],
-    [Muscle], [$1.04$--$1.05$],
-    [Os], [$1.4$--$1.9$],
+    [Graisse], [$0.90$ à $0.95$],
+    [Muscle], [$1.04$ à $1.05$],
+    [Os], [$1.4$ à $1.9$],
     [Eau], [$1.0$],
   )
 ])<tab:human-tissue-density>

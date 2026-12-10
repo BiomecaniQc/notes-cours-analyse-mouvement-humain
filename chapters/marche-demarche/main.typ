@@ -134,7 +134,6 @@ En analysant les moments articulaires, on peut comprendre plus en profondeur les
 Par exemple, la cheville, qui effectue également des mouvements de flexion et d'extension lors du cycle de marche, a une activité musculaire quasi exclusivement de flexion plantaire.
 Comme cette action de flexion plantaire se produit à la fois lors des mouvements de flexion dorsale et plantaire, on peut déterminer si l'activité musculaire est concentrique ou excentrique.
 
-Quand la vitesse de marche augmente, la période de double appui se réduit de plus en plus jusqu'à devenir inexistante.
-À cet instant, on court.
-La course se caractérise par une succession de simples appuis ($70-80%$ du temps d'un cycle) et de phases aériennes ($20-30%$).#todo[Proposition à vérifier : la transition marche-course est brusque (vers #qty[2][m/s]) plutôt que progressive; les pourcentages $70-80%$ / $20-30%$ valent pour une course lente, alors qu'en sprint l'appui descend sous $50%$ du cycle (ils dépendent donc de la vitesse).]
+Quand la vitesse de marche augmente, la période de double appui se réduit, puis, vers #qty[2][m/s], on passe à la course : le double appui disparait au profit de phases aériennes.
+La course se caractérise par une succession de simples appuis ($70$ à $80%$ du temps d'un cycle) et de phases aériennes ($20$ à $30%$).
 Le simple appui se divise en une période de réception suivie d'une période de poussée; vient ensuite la phase d'oscillation.

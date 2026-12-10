@@ -80,8 +80,7 @@
     MultipleChoiceAnswer([#qty[11][m/s]]),
     MultipleChoiceAnswer([#qty[1][m/s]], is-right: true),
   ),
-  extra-content-to-answer: [Le ballon avance et il y aura une faute.#todo[Vérifier la faute : selon la loi 11.7 de World Rugby, c'est la direction du ballon à la sortie des mains qui compte (passe vers l'arrière par rapport au joueur).
-      Le ballon peut donc avancer par rapport au sol sans qu'il y ait faute.]],
+  extra-content-to-answer: [Le ballon avance (par rapport au sol) même s'il est lancé vers l'arrière (par rapport au joueur).],
   answer-in-bold: show-answers,
 )
 
@@ -896,9 +895,9 @@
     #set enum(numbering: "(a)")
     + bipodal
     + aériennes
-    + $20-30$
+    + $20$ à $30$
   ],
-  extra-content-to-answer: emph[La course se caractérise par l'absence d'appui _bipodal_ et par des phases _aériennes_ représentant _$20-30%$_ de la durée du cycle.],
+  extra-content-to-answer: emph[La course se caractérise par l'absence d'appui _bipodal_ et par des phases _aériennes_ représentant _$20$ à $30%$_ de la durée du cycle.],
   show-answer: show-answers,
 )
 
