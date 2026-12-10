@@ -1,0 +1,96 @@
+# Checks that every web address in the document (pages, PDFs, videos) still
+# responds. Links are extracted from the compiled document for each tracked
+# configuration (see .github/scripts/extract-links.sh), so commented-out links
+# are ignored and links built by functions or configurations are included.
+name: Link check
+
+on:
+  pull_request: # opened, new commits, reopened
+    paths: &sources
+      - "**.typ"
+      - "configs/**"
+      - ".github/lychee.toml"
+      - ".github/scripts/**"
+      - ".github/workflows/link-check.yml"
+  push:
+    branches: [main]
+    paths: *sources
+  schedule:
+    # Every Monday at 06:00 UTC: a link can die without the repository changing.
+    - cron: "0 6 * * 1"
+  workflow_dispatch: # manual run from the "Actions" tab
+
+permissions:
+  contents: read
+  issues: write # weekly run: open, update or close the "Broken links" issue
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    name: Check links
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: typst-community/setup-typst@v5
+        with:
+          typst-version: "0.15.1"
+
+      - name: Extract links from the document
+        run: |
+          .github/scripts/extract-links.sh > links.txt
+          echo "$(wc -l < links.txt) unique addresses found"
+
+      - name: Check web pages
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Settings shared with the local check (YouTube is excluded: its
+          # videos are checked in the next step).
+          args: --config .github/lychee.toml links.txt
+          format: markdown
+          output: lychee-report.md
+          jobSummary: true
+          fail: true
+
+      - name: Check YouTube videos
+        if: ${{ !cancelled() }}
+        env:
+          YOUTUBE_REPORT: youtube-report.md
+        run: python3 .github/scripts/check-youtube.py links.txt
+
+      # Weekly run only: GitHub notifies only the last editor of the cron line
+      # about failed scheduled runs, so the result is reported in an issue that
+      # every watcher of the repository sees.
+      - name: Report broken links in an issue
+        if: ${{ failure() && github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          {
+            echo "The weekly link check found broken links ([run details]($RUN_URL))."
+            echo
+            cat lychee-report.md youtube-report.md 2> /dev/null || true
+          } > issue.md
+          number=$(gh issue list --state open --search 'in:title "Broken links"' \
+            --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file issue.md
+          else
+            gh issue create --title "Broken links" --body-file issue.md
+          fi
+
+      - name: Close the issue when all links work again
+        if: ${{ success() && github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --state open --search 'in:title "Broken links"' \
+            --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "The weekly link check passes again."
+          fi

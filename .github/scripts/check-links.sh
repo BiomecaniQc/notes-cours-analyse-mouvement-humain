@@ -1,54 +1,54 @@
 #!/usr/bin/env bash
-# Vérifie localement toutes les adresses web du document, comme l'action
-# GitHub « Vérification des liens ».
+# Checks every web address of the document locally, like the "Link check"
+# GitHub action.
 #
-# Usage (depuis n'importe quel dossier) :
-#   .github/scripts/check-links.sh                     # toutes les configs versionnées
-#   .github/scripts/check-links.sh configs/EPS230.toml # une config précise
-#   .github/scripts/check-links.sh --vscode            # la config de l'aperçu VS Code
+# Usage (from any folder):
+#   .github/scripts/check-links.sh                     # all tracked configs
+#   .github/scripts/check-links.sh configs/EPS230.toml # a single config
+#   .github/scripts/check-links.sh --vscode            # the VS Code preview config
 #
-# Avec --vscode, la configuration est lue dans .vscode/settings.json
-# (`"config=configs/<nom>.toml"` de `tinymist.typstExtraArgs`), comme pour
-# l'aperçu; sans cette ligne, configs/default.toml est utilisé.
+# With --vscode, the configuration is read from .vscode/settings.json
+# (`"config=configs/<name>.toml"` in `tinymist.typstExtraArgs`), as for the
+# preview; without that line, configs/default.toml is used.
 #
-# Utilise lychee s'il est installé (https://lychee.cli.rs), sinon une
-# vérification simplifiée avec curl.
+# Uses lychee if it is installed (https://lychee.cli.rs), otherwise a
+# simplified check with curl.
 set -uo pipefail
 cd "$(dirname "$0")/../.."
 
 if [ "${1:-}" = "--vscode" ]; then
   config=$(grep -oP '"config=\K[^"]+' .vscode/settings.json 2> /dev/null | head -1)
   set -- "${config:-configs/default.toml}"
-  echo "Configuration de l'aperçu VS Code : $1"
+  echo "VS Code preview configuration: $1"
 fi
 
 links=$(mktemp)
 trap 'rm -f "$links"' EXIT
 .github/scripts/extract-links.sh "$@" > "$links" || exit 1
-echo "$(wc -l < "$links") adresses uniques trouvées"
+echo "$(wc -l < "$links") unique addresses found"
 status=0
 
 echo
-echo "== Pages web"
+echo "== Web pages"
 if command -v lychee > /dev/null; then
   lychee --config .github/lychee.toml "$links" || status=1
 else
-  echo "(lychee n'est pas installé : vérification simplifiée avec curl)"
+  echo "(lychee is not installed: simplified check with curl)"
   broken=$(grep -vE 'youtube\.com|youtu\.be' "$links" \
     | xargs -P 16 -I{} curl -s -o /dev/null -L --max-time 30 \
       -A "Mozilla/5.0" -w "%{http_code} {}\n" {} \
     | grep -vE '^(2[0-9][0-9]|429) ' \
-    | sed 's/^000 /injoignable /')
+    | sed 's/^000 /unreachable /')
   if [ -n "$broken" ]; then
     echo "$broken"
     status=1
   else
-    echo "Toutes les pages répondent."
+    echo "All pages respond."
   fi
 fi
 
 echo
-echo "== Vidéos YouTube"
+echo "== YouTube videos"
 python3 .github/scripts/check-youtube.py "$links" || status=1
 
 exit $status

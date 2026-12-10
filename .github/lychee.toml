@@ -1,15 +1,15 @@
-# Réglages de lychee, partagés par l'action GitHub et par
-# .github/scripts/check-links.sh (vérification locale).
+# lychee settings, shared by the GitHub action and by
+# .github/scripts/check-links.sh (local check).
 
 no_progress = true
 max_concurrency = 8
 max_retries = 3
 timeout = 30
 
-# 429 (« trop de requêtes ») est accepté pour éviter les échecs dus à la
-# limitation de débit de certains sites (Wikipédia).
+# 429 ("too many requests") is accepted to avoid failures caused by the rate
+# limiting of some sites (Wikipedia).
 accept = ["200..=299", "429"]
 
-# YouTube répond toujours « 200 », même pour une vidéo supprimée : ses liens
-# sont vérifiés par .github/scripts/check-youtube.py.
+# YouTube always answers "200", even for a deleted video: its links are
+# checked by .github/scripts/check-youtube.py.
 exclude = ['youtube\.com', 'youtu\.be']

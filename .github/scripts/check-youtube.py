@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Vérifie que les vidéos YouTube d'une liste d'adresses sont encore visibles.
+"""Checks that the YouTube videos of a list of addresses are still available.
 
-YouTube répond « 200 OK » même pour une vidéo supprimée ou privée : un simple
-vérificateur de liens ne voit donc rien. On interroge plutôt :
-  1. l'API oEmbed : 200 = vidéo publique, 404/400 = vidéo inexistante;
-     401 = ambigu (vidéo privée, ou propriétaire ayant interdit l'intégration);
-  2. en cas d'ambiguïté, la page de la vidéo, dont le champ
-     `playabilityStatus` indique si elle peut être lue.
-Si YouTube bloque la requête (anti-robot), la vidéo est signalée en
-avertissement sans faire échouer la vérification.
+YouTube answers "200 OK" even for a deleted or private video, so a plain link
+checker sees nothing. Instead, this script queries:
+  1. the oEmbed API: 200 = public video, 404/400 = video does not exist;
+     401 = ambiguous (private video, or embedding disabled by the owner);
+  2. when ambiguous, the video page, whose `playabilityStatus` field tells
+     whether it can be played.
+If YouTube blocks the request (anti-bot), the video is reported as a warning
+without failing the check.
 
-Usage : check-youtube.py liens.txt   (une adresse par ligne)
-Code de sortie 1 si au moins une vidéo est introuvable.
+Usage: check-youtube.py links.txt   (one address per line)
+Exit code 1 if at least one video cannot be found.
+The Markdown summary is appended to $GITHUB_STEP_SUMMARY and to
+$YOUTUBE_REPORT when these variables are set.
 """
 
 import json
@@ -44,7 +46,7 @@ def fetch(url):
 
 
 def check(video_id):
-    """Renvoie (état, détail), état valant « ok », « broken » ou « unknown »."""
+    """Returns (state, detail), state being "ok", "broken" or "unknown"."""
     watch = f"https://www.youtube.com/watch?v={video_id}"
     status, _ = fetch(
         "https://www.youtube.com/oembed?format=json&url="
@@ -53,12 +55,12 @@ def check(video_id):
     if status == 200:
         return "ok", ""
     if status in (400, 404):
-        return "broken", "vidéo inexistante ou supprimée"
+        return "broken", "video does not exist or was deleted"
 
     status, page = fetch(watch)
     match = re.search(r'"playabilityStatus":(\{.*?\})\s*,\s*"', page)
     if status != 200 or not match:
-        return "unknown", f"réponse inattendue de YouTube (HTTP {status})"
+        return "unknown", f"unexpected response from YouTube (HTTP {status})"
     playability = match.group(1)
     state = re.search(r'"status":"(\w+)"', playability)
     reason = re.search(r'"reason":"((?:[^"\\]|\\.)*)"', playability)
@@ -67,9 +69,9 @@ def check(video_id):
     if state == "OK":
         return "ok", ""
     if "bot" in reason.lower():
-        return "unknown", f"vérification anti-robot de YouTube ({reason})"
+        return "unknown", f"YouTube anti-bot check ({reason})"
     if state == "LOGIN_REQUIRED" and "private" not in reason.lower():
-        return "ok", f"connexion requise, par ex. restriction d'âge ({reason})"
+        return "ok", f"sign-in required, e.g. age restriction ({reason})"
     return "broken", f"{state} : {reason}"
 
 
@@ -92,12 +94,13 @@ def main():
         if state != "ok":
             rows.append(f"| {icon} | {sources[0]} | {detail} |")
 
-    summary = [f"## Vidéos YouTube : {len(videos)} vérifiées, {broken} introuvable(s)"]
+    summary = [f"## YouTube videos: {len(videos)} checked, {broken} not found"]
     if rows:
-        summary += ["", "| | Adresse | Détail |", "|---|---|---|", *rows]
-    if path := os.environ.get("GITHUB_STEP_SUMMARY"):
-        with open(path, "a", encoding="utf-8") as file:
-            file.write("\n".join(summary) + "\n")
+        summary += ["", "| | Address | Detail |", "|---|---|---|", *rows]
+    for variable in ("GITHUB_STEP_SUMMARY", "YOUTUBE_REPORT"):
+        if path := os.environ.get(variable):
+            with open(path, "a", encoding="utf-8") as file:
+                file.write("\n".join(summary) + "\n")
     print(summary[0])
     sys.exit(1 if broken else 0)
 

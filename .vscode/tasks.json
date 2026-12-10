@@ -1,9 +1,9 @@
 {
-  // Lancer avec Ctrl+Shift+P → « Tasks: Run Task ».
+  // Run with Ctrl+Shift+P → "Tasks: Run Task".
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Vérifier les liens (toutes les configurations)",
+      "label": "Check links (all configurations)",
       "type": "shell",
       "command": "${workspaceFolder}/.github/scripts/check-links.sh",
       "problemMatcher": [],

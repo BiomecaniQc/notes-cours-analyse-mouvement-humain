@@ -124,12 +124,17 @@ Il faut alors aussi retirer ou adapter ces références.
 
 ## Automatisations GitHub
 
-Deux actions GitHub sont définies dans `.github/workflows/` :
+Deux actions GitHub sont définies dans `.github/workflows/` (en anglais) :
 
-- **Vérification des liens** (à chaque PR, et à chaque nouveau commit sur celle-ci) : les adresses web sont extraites du document compilé pour chaque configuration versionnée (`typst eval`), puis vérifiées.
+- **Link check** (`link-check.yml`) : à chaque PR et à chaque _push_ sur `main` qui modifie les sources, ainsi que tous les lundis (un lien peut mourir sans que le dépôt change).
+  Les adresses web sont extraites du document compilé pour chaque configuration versionnée (`typst eval`), puis vérifiées.
   Les pages et documents sont testés par [lychee](https://github.com/lycheeverse/lychee); les vidéos YouTube, qui répondent « OK » même supprimées, sont testées à part (`.github/scripts/check-youtube.py`).
   Les liens brisés sont listés dans le résumé de l'action.
-  Pour faire la même vérification localement : dans VS Code, `Ctrl+Shift+P` → « Tasks: Run Task » → « Vérifier les liens » (toutes les configurations, ou seulement celle de l'aperçu, lue dans `.vscode/settings.json`), ou en ligne de commande `.github/scripts/check-links.sh [configs/<nom>.toml | --vscode]`.
+  Lors de la vérification hebdomadaire, ils sont aussi signalés dans une _issue_ « Broken links » (créée, ou complétée par un commentaire si elle est déjà ouverte), ce qui avertit toutes les personnes qui suivent le dépôt; l'_issue_ est fermée automatiquement dès que tous les liens fonctionnent de nouveau.
+  Pour faire la même vérification localement : dans VS Code, `Ctrl+Shift+P` → « Tasks: Run Task » → « Check links », ou en ligne de commande `.github/scripts/check-links.sh [configs/<nom>.toml | --vscode]` (`--vscode` : seulement la configuration de l'aperçu, lue dans `.vscode/settings.json`).
   [lychee](https://lychee.cli.rs) est utilisé s'il est installé; sinon, une vérification simplifiée avec `curl` est faite.
-- **Compilation** (à la publication d'une version, « Release ») : un PDF est compilé pour chaque `configs/<nom>.toml` (sauf `default.toml`) et ajouté à la version sous le nom `notes-de-cours-<nom>.pdf`.
-  Elle peut aussi être lancée à la main depuis l'onglet « Actions » : les PDF sont alors disponibles comme artefact.
+- **Compilation** (`compilation.yml`) : un PDF est compilé, en parallèle, pour chaque `configs/<nom>.toml` (sauf `default.toml` et `*.local.toml`).
+  À chaque PR et à chaque _push_ sur `main`, elle sert de test de compilation : les PDF se téléchargent dans la section **Artifacts** au bas de la page de l'exécution (un par configuration).
+  À la publication d'une version (« Release »), les PDF sont aussi ajoutés à la version sous le nom `notes-de-cours-<nom>.pdf`.
+
+Les deux peuvent être lancées à la main avec le bouton **Run workflow** de l'onglet « Actions ».
