@@ -10,10 +10,11 @@
 
 
 == Résumé des paramètres cinétiques
+Le @tab:kinetic-parameters-summary résume les paramètres cinématiques, inertiels et cinétiques en translation et en rotation.
 #{
   show table.cell: it => if it.x == 0 { strong[#it] } else { it }
 
-  figure(
+  [#figure(
     caption: [Les paramètres cinétiques sont obtenus à partir des entités cinématiques et inertielles],
     align(center)[#table(
       columns: 3,
@@ -36,29 +37,29 @@
       [quantité d'accélération \ *$[#unit[kg m / s^2]]$*],
       [moment dynamique \ $arrow(delta) = I arrow(alpha)$ *$[#unit[kg m^2 / s^2]]$*],
     )],
-  )
+  )<tab:kinetic-parameters-summary>]
 }
 
 == Impulsion en translation
 === Impulsion élémentaire
 La force est un vecteur caractérisé par sa direction, son sens et sa norme.
-Des outils appelés plateformes de force permettent de mesurer la force d'action d'une personne sur le sol.
+Des outils appelés plateformes de force permettent de mesurer la force d'action d'une personne sur le sol (@vid:force-platform-measurement).
 La plateforme mesure cette force pour les trois directions de l'espace et à des fréquences très élevées: #eg, #qty[1000][Hz] ($1000$ valeurs de force par seconde).
 
 #video-figure(
   caption: [Plateforme de force (anglais)],
   url: "https://www.youtube.com/watch?v=-1CqNEMj_iU",
-)
+)<vid:force-platform-measurement>
 
 Comme les composantes de la force ($F_x$, $F_y$ et $F_z$) sont connues, la norme et la direction de la force peuvent être calculées en utilisant respectivement le théorème de Pythagore et l'arc tangente.
 
 #interesting-note[
-  Calculer la norme et la direction de la force $F$ dans le plan $x O y$.
+  Calculer la norme et la direction de la force $F$ dans le plan $x O y$ (@fig:force-components-5n-example).
 
   #figure(
     scaled-include(path("media/composantes-force.typ"), width: 75%),
     caption: [Vecteur force de norme #qty[5][N] orienté à #to-degree(36.9)],
-  )
+  )<fig:force-components-5n-example>
 
   #{
     set strong(delta: 0) // `strong` no longer bolds
@@ -111,7 +112,7 @@ Il est donc possible de calculer la variation de quantité de mouvement en mesur
 Calculer une impulsion revient à calculer l'aire sous la courbe de la force exprimée par rapport au temps.
 Les aires peuvent être positives si elles sont au-dessus de l'axe du temps et négatives si elles sont en dessous.
 En observant des courbes de force, il est possible d'estimer la variation de quantité de mouvement.
-Dans le premier exemple (figure ci-dessous), la force montre une impulsion positive suivie d'une impulsion négative.
+Dans le premier exemple (@fig:signed-impulses-zero-positive A), la force montre une impulsion positive suivie d'une impulsion négative.
 L'impulsion (l'aire) totale est nulle: cela signifie que la vitesse initiale et la vitesse finale sont identiques et qu'il n'y a pas eu de variation de quantité de mouvement entre le début et la fin du mouvement.
 Cela *ne* veut *pas* dire qu'il n'y a pas eu de déplacement entre le début et la fin.
 
@@ -126,7 +127,7 @@ Cela *ne* veut *pas* dire qu'il n'y a pas eu de déplacement entre le début et 
   #figure(
     scaled-include(path("media/impulsions-signees.typ"), width: 90%),
     caption: [Somme des forces au cours du temps avec impulsion nulle (A) et impulsion positive (B)],
-  )
+  )<fig:signed-impulses-zero-positive>
 ]
 
 === Impulsion totale
@@ -152,7 +153,7 @@ $
 $
 
 #interesting-note[
-  Par exemple, si vous avez mesuré la somme des forces externes consignée dans le tableau suivant, il est possible de calculer l'impulsion et la variation de vitesse.
+  Par exemple, si vous avez mesuré la somme des forces externes consignée dans le @tab:impulse-calculation-from-force-data, il est possible de calculer l'impulsion et la variation de vitesse.
   Les instants #qty[0.03][s] à #qty[0.08][s] sont écrits en filigrane pour vous permettre de compléter le tableau en exercice.
 
   #{
@@ -163,7 +164,7 @@ $
 
     set math.frac(style: "horizontal")
 
-    figure(
+    [#figure(
       caption: [Exemple de calcul d'une impulsion à partir des données de force],
       align(center)[#block(fill: white, table(
           columns: 5,
@@ -235,7 +236,7 @@ $
           [*$10.2$*],
         ))
       ],
-    )
+    )<tab:impulse-calculation-from-force-data>]
   }
 
   Si l'athlète a une masse de #qty[70][kg], sachant que l'impulsion est égale à la variation de la quantité de mouvement ($Delta arrow(p)$), sa variation de vitesse sera de:
@@ -262,16 +263,16 @@ Un sportif peut partir avec les genoux très fléchis et réaliser une extension
   Quelles sont les vitesses verticales d'éjection des deux sportifs? (prendre $g = #qty[9.8][m / s^2]$)
 
   Pour connaitre la variation de vitesse du centre de masse au moment du décollage, il faut considérer l'impulsion de la somme des forces extérieures.
-  Les forces extérieures appliquées au système sont le poids ($arrow(W)$) du sujet \[force verticale dirigée vers le bas (négative) d'intensité $arrow(W) = m arrow(g) = 70 times 9.8 = #qty[686][N]$\] et la force de réaction du sol sur l'athlète \[force verticale dirigée vers le haut (positive) d'intensité moyenne #qty[1336][N] ou #qty[2186][N]\].
+  Les forces extérieures appliquées au système sont le poids ($arrow(W)$) du sujet \[force verticale dirigée vers le bas (négative) d'intensité $arrow(W) = m arrow(g) = 70 times 9.8 = #qty[686][N]$\] et la force de réaction du sol sur l'athlète \[force verticale dirigée vers le haut (positive) d'intensité moyenne #qty[1336][N] ou #qty[2186][N]\] (@fig:vertical-jump-external-forces).
   La somme des forces donne alors pour le premier athlète $1336 - 686 = #qty[650][N]$ et $2186 - 686 = #qty[1500][N]$ pour le second.
 
   #figure(
     scaled-include(path("media/forces-saut-vertical.typ"), width: 60%),
     caption: [Forces appliquées à l'athlète],
-  )
+  )<fig:vertical-jump-external-forces>
 
   L'impulsion est alors calculée comme la force résultante moyenne multipliée par la durée de son application, soit $650 times 0.3 = #qty[195][N s] "et" 1500 times 0.13 = #qty[195][N s]$.
-  On remarque dès à présent que la variation de vitesse des deux sportifs sera identique.
+  On remarque dès à présent que la variation de vitesse des deux sportifs sera identique (@fig:vertical-jump-equivalent-impulses).
   L'étape suivante consiste à estimer la vitesse au décollage: $arrow(F) Delta t = m Delta arrow(v) = #qty[195][N s]$.
   La variation de vitesse s'exprime comme l'impulsion divisée par la masse:
   $Delta arrow(v) = (Delta arrow(p)) / m = 195 / 70 approx #qty[2.786][m /s]$.
@@ -280,7 +281,7 @@ Un sportif peut partir avec les genoux très fléchis et réaliser une extension
   #figure(
     scaled-include(path("media/impulsions-equivalentes.typ"), width: 80%),
     caption: [Deux impulsions apportant la même variation de vitesse],
-  )
+  )<fig:vertical-jump-equivalent-impulses>
 
 ]
 
@@ -291,14 +292,14 @@ Un sportif peut partir avec les genoux très fléchis et réaliser une extension
 
 
 === Préappel au saut en longueur
-La vitesse de la course d'élan en saut en longueur à l'approche de la planche avoisine les #qty[10][m / s].
+La vitesse de la course d'élan en saut en longueur à l'approche de la planche avoisine les #qty[10][m / s] (@vid:long-jump-men-world-record).
 À cette vitesse, la durée de chaque appui est très courte, ce qui rend difficile la création d'une vitesse verticale, paramètre déterminant de la performance en saut en longueur.
-Le préappel a pour objectif de préparer l'appel en abaissant le centre de masse.
+Le préappel a pour objectif de préparer l'appel en abaissant le centre de masse (@fig:long-jump-penultimate-step-lowering).
 
 #video-figure(
   caption: [Record du monde de saut en longueur chez les hommes.],
   url: "https://www.youtube.com/watch?v=9N7qMqx9rNs",
-)
+)<vid:long-jump-men-world-record>
 
 Si l'athlète ralentit légèrement durant cette phase, il arrivera sur la planche avec la jambe d'appel plus fléchie.
 Il aura ainsi plus de temps pour créer une force verticale, et ainsi augmenter son impulsion et par conséquent sa performance.
@@ -309,7 +310,7 @@ Il en résulte un angle d'éjection d'environ #to-degree(20).
 #figure(
   scaled-include(path("media/saut-longueur-pre-appel.typ"), width: 100%),
   caption: [Abaissement du corps lors du préappel en saut en longueur],
-)
+)<fig:long-jump-penultimate-step-lowering>
 
 #interesting-note[
   Le record du monde de saut en longueur, mesuré comme la distance la plus courte entre la planche d'appel et les marques dans le sable, est détenu par Mike Powell (États-Unis) chez les hommes avec #qty[8.95][m] en 1991, et par Galina Chistyakova (Union soviétique) chez les femmes avec #qty[7.52][m] en 1988.
@@ -329,7 +330,7 @@ Comme le tronc représente près de $50%$ de la masse totale, il est important d
 
 Il en est de même pour les quantités d'accélération, produits de la masse par l'accélération; la quantité d'accélération du corps (ou la somme des forces extérieures d'après le principe fondamental de la dynamique) est égale à la somme des quantités d'accélération segmentaires:$ m arrow(a)= sum_(k=1)^n m_k arrow(a)_k. $
 
-L'analyse de la phase d'impulsion d'un saut vertical permet d'illustrer la résultante cinétique.
+L'analyse de la phase d'impulsion d'un saut vertical permet d'illustrer la résultante cinétique (@fig:squat-jump-impulse-kinogram).
 Le modèle choisi ici est simplifié; l'athlète est modélisé par les pieds, les jambes, les cuisses et le complexe tronc-tête-membres supérieurs.
 Le mouvement est analysé dans le plan sagittal et considéré comme symétrique --- les segments à gauche et à droite sont considérés comme un seul corps (#eg, jambes \= jambe droite + jambe gauche).
 Dans le cas d'une application numérique d'un tel exercice, il ne faut pas oublier que l'athlète a toutefois deux cuisses, deux jambes, etc.
@@ -353,29 +354,29 @@ Elle aura de ce fait la même direction et le même sens que le vecteur vitesse.
 Seule sa norme est différente.
 La résultante cinétique est finalement la somme de ces vecteurs quantités de mouvement ($p = sum_(k=1)^n p_k$).
 Comme le tronc a une masse importante (près de $50%$ de la masse du corps), la quantité de mouvement du tronc est souvent importante dans les mouvements sportifs.
-D'un point de vue graphique, la somme de vecteurs se représente en plaçant les vecteurs bout à bout.
+D'un point de vue graphique, la somme de vecteurs se représente en plaçant les vecteurs bout à bout (@fig:kinetic-resultant-graphical-sum).
 Le vecteur résultant part de l'origine du premier vecteur pour se terminer à l'extrémité du dernier.
 La résultante cinétique, ou quantité de mouvement totale du système, s'applique au centre de masse.
 
 #figure(
   scaled-include(path("media/kinogramme-squat-jump.typ"), width: 90%),
   caption: [Kinogramme de la phase d'impulsion d'un squat jump ($t_i$ est le temps initial et $t_f$ le temps final)],
-)
+)<fig:squat-jump-impulse-kinogram>
 
 #figure(
   scaled-include(path("media/resultante-cinetique.typ"), width: 100%),
   caption: [Construction graphique de la résultante cinétique],
-)
+)<fig:kinetic-resultant-graphical-sum>
 
 Nous allons à présent travailler à partir d'un exemple sur les quantités d'accélération.
 Nous avons vu que tout segment contribue par son accélération à l'accélération du centre de masse en fonction de sa masse.
 Par conséquent, toute accélération d'un segment s'accompagne nécessairement d'une modification des forces extérieures.
-Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction de #to-degree(180) en #qty[1][s].
+Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction de #to-degree(180) en #qty[1][s] (@vid:arm-abduction-dynamics).
 
 #video-figure(
   caption: [Dynamique (cinématique et force) d'une abduction des bras (animation au ralenti durée réelle du mouvement 1 s)],
   url: "https://youtube.com/shorts/ap4WFUgaaWU",
-)
+)<vid:arm-abduction-dynamics>
 
 
 #interesting-note[
@@ -460,9 +461,9 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
     )<tab:raising-arms>
   ]
 
-  En traçant les autres colonnes en fonction du temps, vous obtenez:
+  En traçant les autres colonnes en fonction du temps, vous obtenez (@fig:arm-abduction-kinematics-graphs):
   #figure(
     scaled-include(path("media/abduction-bras-graphiques.typ"), width: 90%),
     caption: [Cinématique (position, vitesse, accélération) du centre de masse des membres supérieurs et, en bas à droite, leur quantité d'accélération],
-  )
+  )<fig:arm-abduction-kinematics-graphs>
 ]

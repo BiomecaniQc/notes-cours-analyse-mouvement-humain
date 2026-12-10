@@ -42,7 +42,7 @@ La contraction musculaire est en elle-même complexe et de nombreuses régulatio
 Ces contrôles et autorégulations permettent aussi bien le maintien de la posture (quasi statique) que des mouvements plus dynamiques allant de la locomotion à des mouvements balistiques.
 
 === Configuration des muscles
-On distingue plusieurs configurations de muscles qui confèrent des propriétés mécaniques différentes.
+On distingue plusieurs configurations de muscles qui confèrent des propriétés mécaniques différentes (@tab:muscle-configuration-examples).
 L'orientation des fibres dans le muscle modifie sa configuration et ses caractéristiques mécaniques.
 Les fibres peuvent être parallèles à l'axe longitudinal du muscle ou être obliques selon un angle dit de pennation.
 
@@ -51,12 +51,12 @@ Cette surface s'obtient en coupant le muscle perpendiculairement à l'orientatio
 La vitesse de contraction maximale tout comme l'amplitude de raccourcissement dépend, quant à elle, de la longueur des fibres musculaires, c'est-à-dire du nombre de sarcomères placés en série selon la direction de contraction du muscle.
 Lorsque les fibres sont parallèles à l'axe longitudinal du muscle, elles sont généralement longues (plusieurs sarcomères en série) et peu nombreuses en parallèle.
 Un tel muscle peut donc se raccourcir sur une grande amplitude, mais il ne produira pas beaucoup de force.
-Au contraire, les muscles pennés ou bipennés peuvent produire plus de force mais ont une amplitude de raccourcissement plus faible.
+Au contraire, les muscles pennés ou bipennés peuvent produire plus de force mais ont une amplitude de raccourcissement plus faible (@fig:muscle-fiber-orientation).
 
 #figure(
   scaled-include(path("media/configuration-fibres.typ"), width: 50%),
   caption: [L'orientation des fibres musculaires (muscle fusiforme versus penné) entraine plus ou moins de déplacement et de force lors de la contraction.],
-)
+)<fig:muscle-fiber-orientation>
 
 Pour un volume égal, un muscle penniforme peut produire une force plus grande, mais son amplitude de raccourcissement sera plus faible comparativement à un muscle fusiforme.
 
@@ -80,24 +80,24 @@ Pour un volume égal, un muscle penniforme peut produire une force plus grande, 
     [Bipenniforme], muscle-icon("bipenniforme"), [Droit fémoral],
     [En éventail], muscle-icon("eventail"), [Grand pectoral, temporal],
   )
-])
+])<tab:muscle-configuration-examples>
 
 === Production de force
 Entrons de façon succincte dans la structure du muscle.
 Le muscle est tout d'abord un complexe formé du corps musculaire et de tendons qui le rattachent aux os.
-Un muscle peut avoir plusieurs origines et terminaisons sur différents os et croiser une articulation (muscle monoarticulaire) ou plusieurs (muscle biarticulaire ou polyarticulaire).
+Un muscle peut avoir plusieurs origines et terminaisons sur différents os et croiser une articulation (muscle monoarticulaire) ou plusieurs (muscle biarticulaire ou polyarticulaire; @fig:mono-biarticular-muscle).
 
 #figure(
   scaled-include(path("media/muscle-mono-bi-articulaire.typ"), width: 70%),
   caption: [Muscle monoarticulaire (soléaire) et biarticulaire (gastrocnémien) : corps musculaire, tendons et articulations croisées.],
-)
+)<fig:mono-biarticular-muscle>
 
 Le muscle est principalement composé de cellules musculaires elles-mêmes constituées de myofibrilles.
 Ces cellules sont organisées et maintenues par de nombreuses structures, de l'échelle macroscopique à l'échelle microscopique.
 L'épimysium entoure le muscle; on trouve ensuite des paquets de fibres (fascicules ou faisceaux musculaires) qui sont maintenus ensemble par un autre tissu conjonctif appelé périmysium.
 Les fibres musculaires sont entourées individuellement d'un endomysium.
 Au niveau de la myofibrille, les myofilaments d'actine et de myosine sont organisés en sarcomères.
-C'est le glissement des myofilaments les uns sur les autres qui permet le raccourcissement du muscle dans sa globalité.
+C'est le glissement des myofilaments les uns sur les autres qui permet le raccourcissement du muscle dans sa globalité (@fig:sarcomere-actin-myosin-sliding).
 Les éléments de base ne changent pas de taille: ils se chevauchent plus ou moins.
 Les myofilaments épais sont appelés myosine.
 Ils sont entourés de plusieurs filaments fins d'actine.
@@ -109,11 +109,11 @@ Plus le nombre de ponts actomyosine sera important, plus la force générée ser
     Sarcomère relâché et contracté : les filaments d'actine glissent le long des filaments de myosine grâce aux ponts actomyosine.
     Les filaments ne changent pas de longueur, seul leur chevauchement augmente.
   ],
-)
+)<fig:sarcomere-actin-myosin-sliding>
 
 == Modèles musculaires
 === Évolution des modèles
-Avec les années, les modèles musculaires se sont améliorés pour devenir de plus en plus physiologiques.
+Avec les années, les modèles musculaires se sont améliorés pour devenir de plus en plus physiologiques (@fig:muscle-model-evolution).
 Le premier modèle ($["A"]$ Weber, 1846) réduit le muscle à un simple ressort.
 Ce ressort sera ensuite amorti pour tenir compte des pertes d'énergie lors des mouvements ($["B"]$ Hill, 1922).
 Quelques années plus tard, un nouvel élément élastique, qui correspond aux propriétés élastiques du tendon, est ajouté en série avec le ressort amorti ($["C"]$ Levin et Wyman, 1927).
@@ -129,13 +129,13 @@ On commence progressivement à dissocier les composants du muscle (tendons, fasc
 #figure(
   scaled-include(path("media/modeles-musculaires.typ"), width: 80%),
   caption: [Exemples de modèles musculaires.],
-)
+)<fig:muscle-model-evolution>
 
 === Relation force-longueur
 Le muscle produit une force maximale en fonction de son état, c'est-à-dire de son étirement (longueur par rapport à la longueur optimale $L_0$) et de sa vitesse de raccourcissement.
 On parle alors des relations force-longueur ($f_l$) et force-vitesse ($f_v$).
 
-La relation force-longueur, qui a grossièrement la forme d'un U inversé, s'explique par le nombre de ponts actomyosine au moment de la contraction.
+La relation force-longueur, qui a grossièrement la forme d'un U inversé, s'explique par le nombre de ponts actomyosine au moment de la contraction (@fig:sarcomere-active-force-length).
 Si le muscle est trop étiré, peu de têtes de myosine peuvent être en contact avec les filaments d'actine.
 Lorsque le muscle se rapproche de la longueur optimale --- longueur pour laquelle le muscle produit le plus de force --- alors le nombre de ponts augmente et la force générée devient plus importante.
 Lorsque le muscle se raccourcit de plus en plus, la force musculaire décroit à nouveau, car le recouvrement des myofilaments devient trop important.
@@ -147,7 +147,7 @@ Cette relation force-longueur explique pourquoi on est plus faible dans certaine
     Relation force-longueur active d'un sarcomère.
     La force dépend du nombre de ponts actomyosine possibles : elle augmente jusqu'à la longueur optimale, y reste maximale, puis diminue lorsque le sarcomère est étiré.
   ],
-)
+)<fig:sarcomere-active-force-length>
 
 #interesting-note[
   Prenons l'exemple simple des fléchisseurs plantaires lors d'une flexion plantaire réalisée alors que la tête des métatarsiens est largement surélevée par rapport au talon.
@@ -156,13 +156,13 @@ Cette relation force-longueur explique pourquoi on est plus faible dans certaine
 
 À cette composante active de la force, produite par les fibres musculaires, s'ajoute une composante passive qui provient de l'étirement des tissus conjonctifs entourant les fibres (épimysium, périmysium et endomysium) et de certaines protéines élastiques des myofilaments comme la titine.
 Cette relation est de forme exponentielle: lorsque le muscle est raccourci, la force due à la raideur des tissus conjonctifs est quasi nulle.
-Avec l'allongement du muscle et, par conséquent, des tissus non contractiles, la résistance augmente.
+Avec l'allongement du muscle et, par conséquent, des tissus non contractiles, la résistance augmente (@fig:muscle-force-length-active-passive).
 
 
 #figure(
   scaled-include(path("media/force-longueur-actif-passif.typ"), width: 100%),
   caption: [Relations force-longueur.],
-)
+)<fig:muscle-force-length-active-passive>
 
 On connait cette sensation, par exemple lors des étirements passifs des ischiojambiers.
 Nous disposons d'une grande amplitude de mouvement avant d'arriver à une sensation de "tiraillement" due à l'étirement des tissus conjonctifs; il ne reste alors que quelques degrés de flexion de la cuisse par rapport au bassin avant d'atteindre l'amplitude maximale et de sentir une très forte tension dans le muscle.
@@ -170,14 +170,14 @@ L'amplitude articulaire n'est pas toujours limitée par les tissus conjonctifs d
 
 Lorsqu'on s'intéresse au muscle non plus isolé, mais dans une condition anatomique réelle où il a pour objectif de mettre en rotation les segments corporels, la compréhension devient plus complexe, car il faut prendre en compte les insertions des muscles pour déterminer leurs leviers, qui peuvent être plus ou moins avantageux.
 Prenons l'exemple des tractions ou _chin-up_: la phase la plus difficile est de passer des coudes tendus à une légère flexion.
-Ce phénomène est dû principalement au très faible bras de levier des fléchisseurs du coude (#ie, biceps brachial et brachial) pour mettre en rotation l'avant-bras.
+Ce phénomène est dû principalement au très faible bras de levier des fléchisseurs du coude (#ie, biceps brachial et brachial) pour mettre en rotation l'avant-bras (@fig:chin-up-biceps-lever-arm).
 Une force très importante doit être générée pour créer un moment suffisant.
 C'est pourquoi les sportifs n'étendent pas totalement les coudes entre les répétitions.
 
 #figure(
   scaled-include(path("media/traction-bras-levier.typ"), width: 90%),
   caption: [Bras de levier du biceps brachial lors d'une traction : très faible coudes tendus, plus grand coudes fléchis.],
-)
+)<fig:chin-up-biceps-lever-arm>
 
 Pour déterminer la relation force-longueur d'un muscle isolé, on procède en plusieurs étapes qui peuvent se résumer de la façon suivante: le muscle est attaché d'un côté à une partie fixe munie d'un capteur de force.
 L'autre extrémité est attachée à une partie mobile qui permet de modifier sa longueur.
@@ -190,13 +190,13 @@ Il est enfin possible, par soustraction, d'obtenir la force produite par les él
 === Relation force-vitesse
 En ce qui concerne la relation force-vitesse, le muscle n'est pas non plus capable de produire une force égale quelle que soit sa vitesse de raccourcissement (pour une contraction concentrique) ou d'allongement (lors d'une contraction excentrique).
 
-La relation force-vitesse dépend du sens de la vitesse : en contraction concentrique (vitesse positive), elle suit une hyperbole (relation de Hill); en contraction excentrique (vitesse négative), la force augmente au-delà de la force isométrique puis plafonne.
+La relation force-vitesse dépend du sens de la vitesse : en contraction concentrique (vitesse positive), elle suit une hyperbole (relation de Hill); en contraction excentrique (vitesse négative), la force augmente au-delà de la force isométrique puis plafonne (@fig:muscle-force-velocity).
 
 
 #figure(
   scaled-include(path("media/relation-force-vitesse.typ"), width: 70%),
   caption: [Relations force-vitesse.],
-)
+)<fig:muscle-force-velocity>
 
 La référence est la force maximale isométrique.
 Lorsque le muscle produit de la force en se raccourcissant, la force maximale diminue progressivement jusqu'à tendre vers $0$.

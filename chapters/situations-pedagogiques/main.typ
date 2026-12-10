@@ -10,7 +10,7 @@ Il est alors tentant de s'en tenir à ce versant cinématique et de donner, en g
 Chaque phase du mouvement découle à la fois des actions faites durant celle-ci et de ce qui s'est passé dans la phase précédente.
 Il est alors plus intéressant et plus efficace de se concentrer sur "comment il faut faire" plutôt que sur "ce que doit être le résultat".
 
-Le tableau ci-dessous donne deux exemples simples.
+Le @tab:cause-vs-result-corrections donne deux exemples simples.
 
 #figure(caption: [Agir sur les causes plutôt que sur le résultat.], align(
   center,
@@ -44,17 +44,18 @@ Le tableau ci-dessous donne deux exemples simples.
 
     ["Cours plus vite"],
   )
-])
+])<tab:cause-vs-result-corrections>
 
 Lors de l'apprentissage du salto avant avec de jeunes élèves, la plupart d'entre eux tombent sur les fesses ou sur le dos à la réception.
 La cause première est le manque de #moment-cinetique.name pour compléter la rotation et avoir ensuite le temps de préparer la réception.
 Une façon rapide d'augmenter #moment-cinetique.le est de courir plus vite pour que le moment de la quantité de mouvement des segments distaux soit supérieur.
 Une autre raison est l'absence de repère visuel à la réception, ce qui oblige à faire de nombreuses répétitions avant de réussir à se réceptionner sur les pieds.
+Des éducatifs comme le saut de main, une rotation avant qui prépare au salto avant, permettent de travailler cette rotation (@vid:handspring-progressions).
 
 #video-figure(
   caption: [Exemple d'éducatifs pour le _saut de main_, une rotation avant qui prépare au salto avant.],
   url: "https://www.youtube.com/watch?v=96WU_77oRiM",
-)
+)<vid:handspring-progressions>
 
 == Le mouvement se conserve en l'absence de forces extérieures
 
@@ -186,7 +187,7 @@ Lorsque l'on met en place du matériel, il faut s'assurer qu'il est en équilibr
 Dans l'eau, ce principe d'équilibre avec un moment résultant nul est mis en évidence lorsque le corps se met à tourner alors que le poids et la poussée d'Archimède sont de même norme.
 Tant que leurs points d'application ne sont pas alignés, le corps n'est pas en équilibre car il y a des moments.
 
-Alors, comment fait-on pour maintenir un "drapeau humain" comme les artistes de cirque?
+Alors, comment fait-on pour maintenir un "drapeau humain" comme les artistes de cirque (@vid:human-flag-guinness-record)?
 En effet, les points d'application du poids et des forces de contact font qu'il peut y avoir un moment résultant.
 Le poids est une force dirigée vers le bas.
 Il faut tout d'abord que la force appliquée par le poteau sur les mains soit dirigée vers le haut.
@@ -197,7 +198,7 @@ C'est pourquoi les artistes ont les bras écartés: ainsi, les forces de contact
 #video-figure(
   caption: [Record Guinness du drapeau humain.],
   url: "https://www.youtube.com/watch?v=JmHtLycyIvQ",
-)
+)<vid:human-flag-guinness-record>
 
 == L'énergie dépend de la vitesse au carré, de la masse et de la hauteur
 En faisant appel à l'énergie potentielle de pesanteur et à l'énergie cinétique de translation, les paramètres qui ressortent sont la masse, la hauteur et la vitesse au carré.

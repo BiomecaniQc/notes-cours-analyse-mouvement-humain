@@ -15,7 +15,7 @@ L'énergie est la capacité d'un système à produire un travail entrainant un m
 
 - La *première loi* de la thermodynamique stipule que l'énergie est toujours conservée; les évènements sont des transformations de certaines formes d'énergie en d'autres formes.
 - La *seconde loi* dit qu'une transformation n'est pas réversible car il y a toujours une part d'énergie gaspillée sous forme de chaleur.
-  Ce phénomène est appelé #link("https://fr.wikipedia.org/wiki/Entropie")[entropie].
+  Ce phénomène est appelé #link("https://fr.wikipedia.org/wiki/Entropie")[entropie] (@fig:entropy-energy-conversions).
   De ce fait, l'énergie contenue dans le pétrole ne peut pas être entièrement transformée en énergie mécanique pour faire avancer l'automobile, et l'énergie contenue dans les aliments ne peut pas être entièrement utilisée pour produire un effort musculaire.
   La chaleur libérée lors de la transformation permet de réchauffer l'habitacle l'hiver, doit être diffusée par le radiateur l'été ou permet de maintenir le corps à une température autour de $#to-degree(37)#unit[C]$.
 
@@ -26,14 +26,14 @@ L'énergie est la capacité d'un système à produire un travail entrainant un m
     Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur.
     Même en reconvertissant l'énergie dans sa forme initiale (retour à la forme _Énergie 1_), on ne retrouve pas la quantité de départ.
   ],
-)
+)<fig:entropy-energy-conversions>
 
 L'unité la plus commune dans la vie de tous les jours pour parler d'énergie est la #link("https://fr.wikipedia.org/wiki/Calorie")[calorie].
 En regardant dans un ouvrage de diététique ou directement sur les emballages des aliments, il est facile de savoir s'il est préférable de manger une pomme ou une poutine comme collation.
 Une calorie correspond à l'énergie nécessaire pour élever la température de $1$ gramme d'eau de $14.5$ à $#to-degree(15.5)#unit[C]$, ce qui équivaut à #qty[4.186][J].
 Le plus souvent, les informations diététiques sont données en #unit[Cal] (avec un #unit[C] majuscule) qui équivaut en fait à #qty[1000][cal], #qty[1][kcal] ou encore #qty[4186][J].
 
-La chaine est longue entre l'énergie chimique contenue dans les aliments et le travail mécanique externe qui est donné à titre indicatif sur les ergomètres (vélo stationnaire, rameur, etc.) des salles d'entrainement.
+La chaine est longue entre l'énergie chimique contenue dans les aliments et le travail mécanique externe qui est donné à titre indicatif sur les ergomètres (vélo stationnaire, rameur, etc.) des salles d'entrainement (@fig:metabolic-power-to-performance-chain).
 Une fois les aliments digérés et métabolisés pour régénérer l'ATP, l'arrachement d'un phosphate de cette molécule libère de l'énergie utilisable par les cellules musculaires.
 Une partie de cette énergie libérée sert au maintien de la température corporelle; la contraction musculaire peut elle-même créer un excédent de chaleur qui sera évacué par un processus de sudation.
 Une autre partie de l'énergie sert simplement à résister à la gravité, c'est-à-dire à ne pas tomber.
@@ -47,7 +47,7 @@ Au bout du compte, environ les trois quarts de l'énergie sont dissipés sous fo
 #figure(
   scaled-include(path("media/puissance-chaine.typ"), width: 100%),
   caption: [De la puissance métabolique à la performance.],
-)
+)<fig:metabolic-power-to-performance-chain>
 
 
 == Énergie mécanique
@@ -73,12 +73,12 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
 #interesting-note[
   Exercices
 
-  + Calculer l'énergie potentielle de pesanteur ($E_"PP"$) d'un mètre cube d'eau retenue par le barrage Manic-2, sachant que l'eau chute de #qty[70][m] avant d'atteindre les turbines.
+  + Calculer l'énergie potentielle de pesanteur ($E_"PP"$) d'un mètre cube d'eau retenue par le barrage Manic-2, sachant que l'eau chute de #qty[70][m] avant d'atteindre les turbines (@fig:manic2-dam-cross-section).
 
     #figure(
       scaled-include(path("media/barrage-manic2.typ"), width: 100%),
       caption: [Barrage hydroélectrique en coupe : l'eau du réservoir chute de #qty[70][m] avant d'atteindre la turbine.],
-    )
+    )<fig:manic2-dam-cross-section>
 
     $
       E_"PP" = m g h \
@@ -87,12 +87,12 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
       E_"PP" = 686" "700 #unit[J] "ou" #qty[686.7][kJ]
     $
 
-  + Calculer l'énergie potentielle de pesanteur d'un plongeur de la tour du #qty[10][m], en supposant que le plongeur a une masse de #qty[60][kg].
+  + Calculer l'énergie potentielle de pesanteur d'un plongeur de la tour du #qty[10][m], en supposant que le plongeur a une masse de #qty[60][kg] (@fig:ten-meter-platform-diver).
 
     #figure(
       scaled-include(path("media/plongeon-10m.typ"), width: 45%),
       caption: [Plongeur en haut de la tour de #qty[10][m]; la hauteur est mesurée à partir de la surface de l'eau.],
-    )
+    )<fig:ten-meter-platform-diver>
     $
       E_"PP" = m g h \
       E_"PP" = 60 times 9.81 times 10 \
@@ -146,13 +146,13 @@ $
     url: "https://www.youtube.com/watch?v=77ZF50ve6rs",
   )<vid:dropping-ball>
   Une fois le boulet lâché, son énergie potentielle se transforme progressivement en énergie cinétique, puis redevient de l'énergie potentielle.
-  En l'absence de frottement avec l'air, le boulet effectuerait ce mouvement de pendule indéfiniment, passant alternativement de l'énergie potentielle à l'énergie cinétique.
+  En l'absence de frottement avec l'air, le boulet effectuerait ce mouvement de pendule indéfiniment, passant alternativement de l'énergie potentielle à l'énergie cinétique (@fig:pendulum-energy-exchange).
   Ainsi, on note qu'une force de frottement produit un travail négatif qui réduit l'énergie du système jusqu'à l'arrêt de celui-ci.
 
   #figure(
     scaled-include(path("media/pendule-energie.typ"), width: 90%),
     caption: [Dans un système conservatif comme le pendule, l'énergie potentielle devient de l'énergie cinétique puis revient à l'état d'énergie potentielle; l'énergie totale reste constante.],
-  )
+  )<fig:pendulum-energy-exchange>
 ]
 
 == Travail d'une force
@@ -172,13 +172,13 @@ Le travail des forces internes correspond au travail des actionneurs du mouvemen
 
 Le travail d'une force dépend de celle-ci (la force) et du déplacement de son point d'application.
 *Une force dont le point d'application ne bouge pas ne produit pas de travail.*
-Dans la figure ci-dessous, la force $arrow(F)$ produit un travail car elle se déplace de $A$ vers $B$.
+Dans la @fig:work-force-displacement-a-b, la force $arrow(F)$ produit un travail car elle se déplace de $A$ vers $B$.
 Le déplacement est le vecteur $arrow(d)$.
 
 #figure(
   scaled-include(path("media/travail-force.typ"), width: 70%),
   caption: [La force $arrow(F)$ produit un travail car son point d'application se déplace de $A$ vers $B$.],
-)
+)<fig:work-force-displacement-a-b>
 
 Le travail de cette force se calcule à l'aide du #link("https://fr.wikipedia.org/wiki/Produit_scalaire")[produit scalaire] du vecteur force par le vecteur déplacement#footnote([
   Voir un peu plus bas dans le document pour une définition du produit scalaire.
@@ -189,12 +189,12 @@ $
 $
 Comme le montre l'équation, le produit scalaire peut s'exprimer comme le produit de trois entités: l'intensité du déplacement ($norm(arrow(d))$), l'intensité de la force ($norm(arrow(F))$), et le cosinus de l'angle entre la force et le déplacement ($cos(theta)$), ou en d'autres mots la portion de $arrow(F)$ alignée avec $arrow(d)$.
 Le cosinus de l'angle détermine le signe du travail (positif ou négatif), car les intensités de la force et du déplacement sont positives (ce sont des normes).
-En reprenant le #link("https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique")[cercle trigonométrique], on remarque que le cosinus varie de 1 à (-1).
+En reprenant le #link("https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique")[cercle trigonométrique] (@fig:work-sign-cosine-angle), on remarque que le cosinus varie de 1 à (-1).
 
 #figure(
   scaled-include(path("media/travail-cosinus.typ"), width: 70%),
   caption: [Le signe du travail dépend du cosinus de l'angle $theta$ entre la force et le déplacement : positif (moteur) de #to-degree(0) à #to-degree(90), nul à #to-degree(90) et négatif (résistant) au-delà.],
-)
+)<fig:work-sign-cosine-angle>
 
 Lorsque la force et le déplacement ont strictement la même direction et le même sens, le cosinus vaut~$1$; lorsque la force ont la même direction, mais de sens opposés, le cosinus vaut~$-1$; lorsque la force est perpendiculaire au déplacement, le cosinus est nul et, de ce fait, tout le produit est nul.
 *Une force appliquée perpendiculairement au déplacement ne travaille pas.*
@@ -258,7 +258,7 @@ Si l'on applique à présent le produit scalaire pour calculer le travail du poi
 $
   W_arrow(W) = arrow(W) dot arrow(d) = vec(0, 0, -m g) dot vec(d_x, d_y, d_z) = 0 d_x + 0 d_y - m g d_z = -m g d_z.
 $
-Comme le poids n'a qu'une composante selon l'axe vertical, le poids ne fait un travail que dans la direction verticale.
+Comme le poids n'a qu'une composante selon l'axe vertical, le poids ne fait un travail que dans la direction verticale (@fig:weight-work-path-independence).
 Le corollaire est que le poids ne travaille pas lors des déplacements dans le plan horizontal, car ces déplacements sont perpendiculaires à la force.
 En supposant que $d$ est un déplacement qui a débuté au point $A$ et s'est terminé au point $B$, on peut décomposer le déplacement vertical de la façon suivante: $d_z = h_B - h_A$, où $h_A$ et $h_B$ sont les hauteurs initiale et finale.
 Après développement et réarrangement de l'expression du travail du poids, on obtient:
@@ -272,7 +272,7 @@ Le travail du poids est donc l'opposé de la variation d'énergie potentielle en
 #figure(
   scaled-include(path("media/travail-poids.typ"), width: 65%),
   caption: [Travail du poids de $A$ vers $B$ : le poids étant vertical et constant, seul le déplacement vertical compte, quel que soit le chemin suivi.],
-)
+)<fig:weight-work-path-independence>
 
 Dans le mouvement humain, en raison de sa nature temporelle, la force et le déplacement ne peuvent pas être représentés par seulement deux vecteurs.
 Comme pour les analyses précédentes, on s'intéresse à de petits intervalles de temps, où il est possible de mesurer à la fois le déplacement et la force; une fois regroupés, ces intervalles donnent une image complète du phénomène étudié.
@@ -281,7 +281,7 @@ Le travail total est la somme des travaux élémentaires, ou l'intégrale si $De
 $
   W = sum_(t=t_i)^(t_(f-1)) arrow(F)_t dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot dif arrow(d).
 $
-Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps.
+Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps (@fig:elementary-work-segmented-path).
 
 #figure(
   scaled-include(path("media/travaux-elementaires.typ"), width: 85%),
@@ -290,7 +290,7 @@ Le travail élémentaire peut être positif, négatif ou nul selon les intervall
     Le chemin est ici découpé en quatre déplacements, mais ce découpage est arbitraire : plus les déplacements sont petits, plus le calcul est précis.
     Sur chacun, le travail élémentaire peut être positif ou négatif.
   ],
-)
+)<fig:elementary-work-segmented-path>
 
 
 == Puissance
@@ -332,7 +332,7 @@ Pour une articulation, la puissance est le produit scalaire entre le moment arti
 C'est donc une seule valeur qui rend compte de la puissance de l'articulation selon tous les degrés de liberté.
 
 Prenons l'exemple du mouvement de flexion (positive) --- extension (négative) à l'épaule.
-On peut avoir quatre cas s'il y a du mouvement (sinon la puissance est nulle):
+On peut avoir quatre cas (@tab:joint-power-concentric-eccentric) s'il y a du mouvement (sinon la puissance est nulle):
 
 
 #figure(
@@ -352,7 +352,7 @@ On peut avoir quatre cas s'il y a du mouvement (sinon la puissance est nulle):
       [Effort concentrique d'extension \ _puissance positive_],
     )
   ],
-)
+)<tab:joint-power-concentric-eccentric>
 
 Lorsque la vitesse du mouvement et l'effort ont le même sens (même signe), c'est un effort concentrique et, s'ils sont de sens opposés, c'est un effort excentrique.
 Une contraction est dite concentrique lorsque les fibres musculaires produisent de la force alors qu'elles se raccourcissent.
@@ -476,7 +476,7 @@ Cet encadrement reste approximatif : les cocontractions, invisibles dans le mome
 De plus, la dépense métabolique réelle est environ quatre fois plus grande que ce travail mécanique, puisque les trois quarts de l'énergie sont dissipés sous forme de chaleur.
 
 #interesting-note[
-  Afin de bien comprendre la différence entre les deux calculs de la dépense énergétique mécanique à partir des puissances articulaires, vous pouvez compléter le tableau ci-dessous.
+  Afin de bien comprendre la différence entre les deux calculs de la dépense énergétique mécanique à partir des puissances articulaires, vous pouvez compléter le @tab:energy-expenditure-joint-powers-exercise.
   On s'intéresse à un mouvement quelconque de l'épaule et du coude.
   Les aires élémentaires se calculent par la méthode des trapèzes (avec $Delta t = #qty[0.1][s]$), par exemple pour la méthode 2a :
   $
@@ -487,7 +487,7 @@ De plus, la dépense métabolique réelle est environ quatre fois plus grande qu
   #figure(
     include "media/tableau-puissances.typ",
     caption: [Calcul de la dépense énergétique à partir des puissances articulaires.],
-  )
+  )<tab:energy-expenditure-joint-powers-exercise>
 
 ]
 

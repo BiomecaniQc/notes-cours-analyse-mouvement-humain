@@ -65,7 +65,7 @@ Les connaissances en anatomie fonctionnelle permettent de comprendre les causes 
 Chaque articulation assure une fonction motrice par rapport à un ensemble de muscles, ligaments et autres structures anatomiques.
 Toutes présentent des faiblesses selon certaines amplitudes ou degrés de liberté.
 Ce type de blessures est souvent causé par une amplitude de mouvement excessive avec des efforts importants.
-Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer une déchirure musculaire, une entorse ou une fracture.
+Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer une déchirure musculaire, une entorse ou une fracture (@tab:joint-injury-structures).
 
 #figure(
   caption: [Exemples de structures blessées selon les degrés de liberté articulaires.],
@@ -83,7 +83,7 @@ Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer 
       [coude en hyperextension], [olécrane],
     )
   ],
-)
+)<tab:joint-injury-structures>
 
 Les ligaments ont une certaine élasticité avec un comportement quasi linéaire.
 Toutefois, une déformation trop importante va causer des microdéchirures, jusqu'à la rupture.
@@ -147,13 +147,13 @@ L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de
 - une courroie à la taille, à la poitrine;
 - des courroies latérales pour stabiliser les objets.
 
-De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin.
+De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin (@fig:backpack-load-placement).
 Les objets pointus doivent être dirigés vers l'extérieur pour éviter les points de pression.
 
 #figure(
   scaled-include(path("media/sac-a-dos.typ"), width: 75%),
   caption: [Rangement du sac à dos : un objet lourd placé en haut et loin du dos a un grand bras de levier $d$ par rapport au rachis lombaire ; placé en bas et près du dos, son bras de levier est faible et le sac repose sur le bassin.],
-)
+)<fig:backpack-load-placement>
 
 Pour soulever un sac, il est préférable de se placer devant celui-ci et de le soulever par un mouvement de flexion-extension des genoux en gardant le dos droit.
 Une fois en position droite, on peut le placer sur les deux épaules.

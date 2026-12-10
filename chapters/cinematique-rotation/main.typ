@@ -20,7 +20,7 @@ En sachant que #qty[1][tour] représente #to-degree(360) ou $2 pi #unit[rad] "ou
 #interesting-note[
   Par exemple, une rotation de #to-degree(30) équivaut à $30/360 times 2 pi = pi / 6 approx #qty[0.52][rad]$.
 
-  En utilisant le produit en croix, on écrit: $360 x = 2 pi times 30$; en divisant des deux côtés par $360$, on obtient $x = 2 pi times 30 / 360$.
+  En utilisant le produit en croix (@fig:cross-multiplication-angle), on écrit: $360 x = 2 pi times 30$; en divisant des deux côtés par $360$, on obtient $x = 2 pi times 30 / 360$.
 
   // Produit en croix : les cases en diagonale (même couleur) se multiplient
   #figure(caption: [Produit en croix.], kind: image)[
@@ -47,7 +47,7 @@ En sachant que #qty[1][tour] représente #to-degree(360) ou $2 pi #unit[rad] "ou
         #text(fill: palette.gold.text)[$360 times x$] = #text(fill: palette.blue.text)[$2 pi times 30$]
       $,
     )
-  ]
+  ]<fig:cross-multiplication-angle>
 ]
 
 Pour savoir si une rotation est positive ou négative, on s'en remet toujours au repère (voir @fig:orthonormal-reference-frame).
@@ -80,10 +80,10 @@ L'utilisation d'une caméra vidéo permet de faire de premiers calculs, car nous
   #video-figure(
     caption: [Quadruple salto arrière au trapèze.],
     url: "https://www.youtube.com/watch?v=RyS6Z7qoXrE",
-  )
+  )<vid:quadruple-backward-salto-trapeze>
 
-  Par exemple, calculons la vitesse moyenne pour ce quadruple salto arrière.
-  Il y a $18$ images espacées de #qty[0.1][s].
+  Par exemple, calculons la vitesse moyenne pour ce quadruple salto arrière (@vid:quadruple-backward-salto-trapeze).
+  Il y a $18$ images espacées de #qty[0.1][s] (@fig:quadruple-salto-sequence).
   Si on considère qu'à l'image $1$, $t_i=0$ s et que la rotation est de $1/4$ de salto, la dernière image correspond à $t=#qty[1.7][s]$ avec $4$ saltos.
   La vitesse moyenne est alors $(4-0.25) / (1.7-0) = #qty[2.21][rev / s]$ ou encore #qty(quantity-separator: none)[794][#sym.degree / s] ou #qty[13.86][rad/s].
 
@@ -93,7 +93,7 @@ L'utilisation d'une caméra vidéo permet de faire de premiers calculs, car nous
       Séquence d'un quadruple salto arrière avec une image toutes les #qty[0.1][s].
       La vitesse en $k = 7$ se calcule à partir des images $k - 1$ et $k + 1$.
     ],
-  )
+  )<fig:quadruple-salto-sequence>
 ]
 
 L'avantage d'utiliser une caméra vidéo est de pouvoir calculer une vitesse moyenne pour chaque image en utilisant l'image d'avant (notée $k-1$) et l'image d'après (notée $k+1$).
@@ -110,7 +110,7 @@ Comme il faut une image avant et une image après, on ne peut pas calculer la vi
 
 #interesting-note[
   Par exemple, si on a une caméra vidéo à 25 images par seconde, la période est de $1/25 #unit[s]$, soit #qty[0.04][s].
-  On peut à nouveau utiliser le produit en croix:
+  On peut à nouveau utiliser le produit en croix (@tab:frame-duration-25hz):
 
   #figure(
     caption: [Calcul de la durée d'une image pour une caméra à 25 Hz.],
@@ -122,7 +122,7 @@ Comme il faut une image avant et une image après, on ne peut pas calculer la vi
         [$1$ image], [$x$],
       )
     ]),
-  )
+  )<tab:frame-duration-25hz>
 ]
 
 == Cinématique angulaire --- cinématique linéaire
@@ -139,14 +139,14 @@ $
   "pour obtenir" overline(v) = (r Delta theta) / (Delta t) = r overline(omega)
 $
 
-Le vecteur vitesse est tangent à la trajectoire et sa norme dépend du rayon et de la vitesse angulaire.
+Le vecteur vitesse est tangent à la trajectoire et sa norme dépend du rayon et de la vitesse angulaire (@fig:angular-linear-velocity-relation).
 Concrètement, pour augmenter la vitesse linéaire, il faut soit augmenter la vitesse de rotation, soit augmenter le rayon.
 C'est pourquoi il faut avoir les bras tendus lors d'un lancer du disque pour avoir la plus grande vitesse d'éjection possible.
 
 #figure(
   scaled-include(path("media/vitesse-angulaire-lineaire.typ"), width: 50%),
   caption: [Relation entre vitesse angulaire et vitesse linéaire.],
-)
+)<fig:angular-linear-velocity-relation>
 
 La seconde information importante est que la vitesse linéaire est tangentielle à la rotation; ce vecteur vitesse est perpendiculaire au rayon.
 Examinons les conséquences à travers le lancer du marteau.
@@ -154,17 +154,17 @@ Dans tous les lancers en rotation, il faut connaitre le moment adéquat pour lâ
 Une fois lâché, le projectile suivra une trajectoire parabolique en fonction des paramètres d'éjection.
 
 #interesting-note[
-  Par exemple, après plusieurs rotations de plus en plus rapides, à quel moment [1 à 6] l'athlète doit-il lâcher le marteau pour avoir la meilleure performance?
+  Par exemple, après plusieurs rotations de plus en plus rapides, à quel moment [1 à 6] l'athlète doit-il lâcher le marteau pour avoir la meilleure performance (@fig:hammer-release-timing)?
 
   #figure(
     scaled-include(path("media/lancer-marteau.typ"), width: 55%),
     caption: [Quand faut-il lâcher le marteau pour qu'il retombe dans l'aire de réception?],
-  )
+  )<fig:hammer-release-timing>
 ]
 
 Comme la vitesse linéaire est tangente à la trajectoire, à l'instant du lâcher, le projectile part avec cette vitesse initiale.
 L'objet va donc partir dans une direction perpendiculaire au rayon.
-Au lancer du marteau ou du disque, il ne faut pas lâcher l'objet en 4 ou en 5, sinon le projectile terminera sa course dans la cage de sécurité ou très près d'un élève qui se trouverait à côté.
+Au lancer du marteau (@vid:hammer-throw-rotation) ou du disque (@vid:discus-throw-rotation), il ne faut pas lâcher l'objet en 4 ou en 5, sinon le projectile terminera sa course dans la cage de sécurité ou très près d'un élève qui se trouverait à côté.
 Comme la représentation des concepts mécaniques est souvent erronée chez les élèves, il faut anticiper leur comportement.
 Les élèves peuvent avoir tendance à lâcher le disque trop tard et ainsi ne pas avoir la trajectoire voulue, ce qui pourrait être dangereux.
 Il est donc important de travailler la maitrise des trajectoires lors des mouvements de rotation, en donnant des repères visuels (#ie, de réception), avant de rechercher la performance.
@@ -174,11 +174,11 @@ Il faut donc laisser suffisamment d'espace entre les lanceurs et les placer avec
 #video-figure(
   caption: [Lancer du marteau.],
   url: "https://www.youtube.com/watch?v=GJHAdSqCjuk",
-)
+)<vid:hammer-throw-rotation>
 #video-figure(
   caption: [Lancer du disque.],
   url: "https://www.youtube.com/watch?v=Lh50gF5l0dw",
-)
+)<vid:discus-throw-rotation>
 
 Au lancer du disque, les records sont de #qty[75.56][m] ($"masse" = #qty[2][kg]$) chez les hommes, établi par Mykolas Alekna en 2025, et de #qty[76.80][m] ($"masse" = #qty[1][kg]$) chez les femmes, établi par Gabriele Reinsch en 1988, ce qui correspond à des vitesses d'éjection supérieures à #qty[25][m / s].
 
@@ -190,7 +190,7 @@ L'aire de réception correspond à un secteur de #to-degree(34.92).
   Nous allons simplement montrer, à l'aide de la rotation d'une éolienne, à quel point le rayon est un facteur important.
 
   Le diamètre de cette éolienne est de #qty[50][m] (soit un rayon de #qty[25][m]).
-  La figure provient d'une vidéo à #qty[25][Hz], où seule une image sur dix est représentée (images 1, 11, 21...).
+  La @fig:wind-turbine-sequence provient d'une vidéo à #qty[25][Hz], où seule une image sur dix est représentée (images 1, 11, 21...).
 
   Approche:
   + numéroter les images
@@ -204,7 +204,7 @@ L'aire de réception correspond à un secteur de #to-degree(34.92).
       Séquence d'images d'une éolienne à Cap-Chat (rotation dans le sens direct).
       Le point rouge marque le bout d'une pale.
     ],
-  )
+  )<fig:wind-turbine-sequence>
 ]
 
 Le pédalage est une autre application intéressante, dans le milieu sportif, de la relation entre vitesse angulaire et vitesse linéaire.
@@ -216,12 +216,12 @@ Compte tenu de la taille de la roue motrice (arrière), le braquet détermine le
   let pedalling = $frac(style: "horizontal", 90, 60)$
 
   interesting-note[
-    À partir des dimensions du vélo, il est possible de calculer sa vitesse de déplacement.
+    À partir des dimensions du vélo (@fig:bike-transmission-data), il est possible de calculer sa vitesse de déplacement.
 
     #figure(
       scaled-include(path("media/velo-transmission.typ"), width: 80%),
       caption: [Données d'un problème de développement à vélo.],
-    )
+    )<fig:bike-transmission-data>
 
     Vitesse de rotation du plateau ($omega_("plateau")$) en radians par seconde ($1$ tour correspond à $2 pi$ et $1$ minute à $60$ secondes)
     $

@@ -37,11 +37,12 @@ Un autre exemple est la sonde _Voyager 1_, lancée en 1977.
 Après avoir été accélérée par ses moteurs, puis par le passage près de Jupiter et de Saturne, elle file aujourd'hui dans l'espace interstellaire, à plus de 24 milliards de kilomètres de la Terre.
 Aucun moteur ne la pousse plus et, si loin de tout astre, presque aucune force ne s'exerce sur elle : il n'y a ni air pour la freiner, ni planète proche pour dévier sa trajectoire.
 Elle poursuit donc sa route en ligne droite, à vitesse presque constante (environ #qty[17][km/s]), et continuera ainsi pendant des milliers d'années.
+La @vid:motion-conservation-microgravity illustre la conservation du mouvement en microgravité.
 
 #video-figure(
   caption: [Conservation du mouvement en microgravité],
   url: "https://www.youtube.com/watch?v=N6ZJnIJRUCI",
-)
+)<vid:motion-conservation-microgravity>
 
 == Principe fondamental de la dynamique
 #quote[
@@ -58,7 +59,7 @@ On peut décrire ce principe par des phrases plus compréhensibles:
 - _Pour une même force, un objet léger aura une plus grande accélération_.
 
 #interesting-note[
-  Par exemple, il suffit de trois ressorts identiques posés verticalement et de billes de masses différentes.
+  Par exemple, il suffit de trois ressorts identiques posés verticalement et de billes de masses différentes (@fig:springs-marbles-second-law).
   Chaque ressort est comprimé de la même longueur, puis relâché pour lancer sa bille vers le haut.
   Pour une même compression, un ressort exerce la même force : chaque bille subit donc la même poussée.
   La bille de masse plus importante aura une accélération moindre, donc une vitesse moins importante en quittant le ressort, et montera finalement moins haut que la bille légère.
@@ -68,7 +69,7 @@ On peut décrire ce principe par des phrases plus compréhensibles:
     caption: [Expérience simple de la seconde loi de Newton.
       Trois ressorts identiques, comprimés de la même longueur, lancent vers le haut trois billes de masses différentes.
       Laquelle monte le plus haut?],
-  )
+  )<fig:springs-marbles-second-law>
 ]
 
 

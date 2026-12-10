@@ -22,7 +22,7 @@ On dit que la force de frottement est une force tangentielle (force dans la mêm
 Son intensité maximale est donnée d'une façon très simplifiée par la #link("https://fr.wikipedia.org/wiki/Loi_de_Coulomb_%28m%C3%A9canique%29")[loi de Coulomb]: $norm(arrow(F)_t) = mu norm(arrow(F)_n)$; elle est égale au produit du coefficient de frottement ($mu$) (également appelé coefficient d'adhérence ou de friction) par l'intensité de la force normale ($F_n$), c'est-à-dire la force perpendiculaire à la surface de contact.
 
 Dans le cas de l'objet posé sur le sol, le coefficient de frottement dépend des matériaux qui composent le revêtement du sol et la boite, et la force normale est la réaction du poids ($arrow(R)_arrow(W)$).
-Ainsi, pour un objet de poids $arrow(W)$ déposé au sol avec lequel il existe une friction de coefficient $mu$, il y a une force de friction causée par le poids ($arrow(R)_t_arrow(W)$) :
+Ainsi, pour un objet de poids $arrow(W)$ déposé au sol avec lequel il existe une friction de coefficient $mu$, il y a une force de friction causée par le poids ($arrow(R)_t_arrow(W)$, voir @fig:coulomb-friction-weight) :
 $
   norm(arrow(R)_t_arrow(W)) & = mu norm(arrow(R)_n_arrow(W)) \
   norm(arrow(R)_t_arrow(W)) & = mu norm(-arrow(W)) = mu norm(arrow(W)).
@@ -30,7 +30,7 @@ $
 #figure(
   caption: [La force de frottement $arrow(R)_t_arrow(W)$ selon la loi de Coulomb dépend de la force normale du poids $arrow(R)_n_arrow(W)$.],
   scaled-include(path("media/frottement-coulomb.typ"), width: 55%),
-)
+)<fig:coulomb-friction-weight>
 de sorte que, si une force de traction $arrow(F)$ est appliquée à cet objet, celui-ci ne se mettra en mouvement que si la force de traction est supérieure à la force de friction, soit $norm(arrow(F)) > mu_s norm(arrow(W))$.
 C'est une valeur limite, et on parle dans ce cas de frottement statique ($mu_s$).
 
@@ -56,14 +56,14 @@ et $arrow(R)_t$ est toujours de sens opposé au déplacement (ou à la force de 
   scaled-include(path("media/frottement-traction.typ"), width: 85%),
 )<fig:friction-coefficients>
 
-Il est possible de représenter la loi de Coulomb par un cône de frottement.
+Il est possible de représenter la loi de Coulomb par un cône de frottement (@fig:friction-cone).
 Tant que le vecteur force de la réaction du sol est à l'intérieur du cône, l'objet ne bouge pas, c'est un frottement statique.
 Lorsque la résultante (vecteur vertical + vecteur horizontal) atteint le bord du cône, l'objet bouge.
 Pendant le glissement, le vecteur reste sur le bord d'un cône un peu plus étroit, car le coefficient de frottement cinétique est plus faible que le coefficient statique ($mu_c < mu_s$).
 L'évasement du cône représente le coefficient de friction.
 Par exemple, pour un coefficient de $1.0$, ce qui signifie que l'objet ne glissera pas tant que la force horizontale restera inférieure à la force verticale, le demi-angle du cône sera de #to-degree(45).
 Si le coefficient de frottement augmente, le cône devient plus évasé et inversement.
-Le tableau suivant présente quelques valeurs de coefficients de frottement.
+Le @tab:friction-coefficient-values présente quelques valeurs de coefficients de frottement.
 
 #figure(
   caption: [
@@ -71,7 +71,7 @@ Le tableau suivant présente quelques valeurs de coefficients de frottement.
     Si la réaction touche les bords du cône, il y a glissement.
   ],
   scaled-include(path("media/cone-frottement.typ"), width: 50%),
-)
+)<fig:friction-cone>
 
 
 #figure(
@@ -88,7 +88,7 @@ Le tableau suivant présente quelques valeurs de coefficients de frottement.
     [Garniture de frein --- acier], [$0.4$], [$0.3$],
     [Caoutchouc --- bitume], [$0.9$], [$0.7$],
   )),
-)
+)<tab:friction-coefficient-values>
 
 
 #interesting-note[
@@ -130,12 +130,12 @@ Le tableau suivant présente quelques valeurs de coefficients de frottement.
 
   Pour la troisième question, il faut d'abord remarquer que la musculature pousse le pied vers l'arrière, contre le sol.
   Sans frottement, le pied glisserait donc vers l'arrière (comme sur la glace).
-  Le frottement s'oppose à ce glissement : il est dirigé vers l'avant, et c'est lui qui propulse la personne.
+  Le frottement s'oppose à ce glissement : il est dirigé vers l'avant, et c'est lui qui propulse la personne (@fig:walking-friction-forward).
 
   #figure(
     caption: [Lors de la poussée, le pied pousse le sol vers l'arrière; le frottement du sol sur le pied est dirigé vers l'avant et propulse la personne.],
     scaled-include(path("media/marche-frottement.typ"), width: 60%),
-  )
+  )<fig:walking-friction-forward>
 ]
 
 Comment les patrons de marche et de course s'adaptent-ils à la glace?
@@ -144,12 +144,12 @@ Pourquoi?
 Commençons par le pourquoi: le coefficient de frottement statique entre la semelle (caoutchouc) et le revêtement des chaussées et des trottoirs (bitume ou asphalte) est plus important que celui entre la semelle et la glace.
 De ce fait, les risques de glisser sont plus importants sur la glace, puisqu'on glisse lorsque la force antéropostérieure devient égale au produit du coefficient de frottement statique par la force d'action verticale du pied sur le sol.
 En d'autres termes, on glisse sur la glace dès lors qu'on cherche à produire trop de force vers l'avant (période de réception) ou vers l'arrière (période de poussée) alors que l'appui n'est pas chargé, par exemple lorsque notre poids est encore sur l'autre pied.
-La technique consiste alors à faire de plus petits pas, pour réduire l'intensité de la force antéropostérieure, et à marcher les pieds à plat, pour limiter l'impact du talon en grande enjambée et la poussée jusqu'au bout des orteils, périodes où la force verticale serait trop faible pour éviter le glissement.
+La technique consiste alors à faire de plus petits pas, pour réduire l'intensité de la force antéropostérieure, et à marcher les pieds à plat, pour limiter l'impact du talon en grande enjambée et la poussée jusqu'au bout des orteils, périodes où la force verticale serait trop faible pour éviter le glissement (@vid:running-on-ice).
 
 #video-figure(
   caption: [Exemple de course et de course sur la glace.],
   url: "https://www.youtube.com/watch?v=sFhoDQbWlk4",
-)
+)<vid:running-on-ice>
 
 == Aérodynamique
 Dans ces sections concernant la #link("https://fr.wikipedia.org/wiki/Dynamique_des_fluides")[dynamique des fluides], nous nous intéressons spécifiquement aux forces générées par l'air et l'eau.
@@ -187,7 +187,7 @@ L'effet aérodynamique est le même, mais il faut beaucoup moins d'espace pour a
 Grâce à leur forme spécifique, les ailes d'un avion profitent d'un effet de portance dans le fluide, c'est-à-dire que l'écoulement d'air va générer une force perpendiculaire à l'écoulement pour permettre le vol de l'avion.
 Pour un avion, l'aile est presque parallèle à l'écoulement : cette force est donc aussi presque perpendiculaire à l'aile.
 Ce n'est pas forcément le cas dans le sport (#eg, sauteur à ski, pale de kayak), où l'angle entre la surface et l'écoulement peut être important.
-Illustrons cet effet, appelé couramment effet Bernoulli, par un schéma très simple.
+Illustrons cet effet, appelé couramment effet Bernoulli, par un schéma très simple (@fig:wing-lift-bernoulli).
 L'aile est profilée et inclinée de sorte que l'air qui passe au-dessus (extrados) est dévié et accéléré, tandis que celui qui passe en dessous (intrados) est ralenti.
 Selon le principe de Bernoulli, là où l'air va plus vite, la pression est plus faible : il se crée une basse pression sur le dessus de l'aile et une pression plus élevée en dessous.
 L'aile est alors "aspirée" vers le haut.
@@ -196,7 +196,7 @@ Notons que, contrairement à une idée répandue, les deux filets d'air n'arrive
 #figure(
   caption: [L'aile d'avion produit de la portance lorsqu'elle se déplace dans un fluide : l'air s'écoule plus vite sur le dessus (basse pression) que sur le dessous.],
   scaled-include(path("media/aile-portance.typ"), width: 85%),
-)
+)<fig:wing-lift-bernoulli>
 
 On parle alors d'une force de #link("https://fr.wikipedia.org/wiki/Portance")[portance].
 Cette force agit perpendiculairement à la direction de l'écoulement.
@@ -216,19 +216,19 @@ Cette notation vient de l'aéronautique : dans le sport, la portance est simplem
 
 Le produit de la surface de référence par le coefficient ($C_x S$) est déterminé en soufflerie: une turbine envoie un écoulement laminaire d'air à une vitesse contrôlée.
 L'objet (#eg, skieur, cycliste sur son vélo, voiture) est fixé au sol, et les forces de réaction du sol sont mesurées à l'aide de plateformes de force.
-On mesure ainsi les forces de portance et de trainée pour différentes vitesses de vent, et, connaissant la masse volumique de l'air, il est possible de déterminer le produit de la surface par le coefficient.
+On mesure ainsi les forces de portance et de trainée (@fig:lift-drag-resultant) pour différentes vitesses de vent, et, connaissant la masse volumique de l'air, il est possible de déterminer le produit de la surface par le coefficient.
 
 
 #figure(
   caption: [Le déplacement dans un fluide provoque une force de portance et une force de trainée, dont la somme est la force aérodynamique résultante.],
   scaled-include(path("media/portance-trainee.typ"), width: 75%),
-)
+)<fig:lift-drag-resultant>
 
 Pour augmenter la vitesse relative, et par conséquent la force de portance, les avions décollent généralement face au vent.
 
 === Trainée de forme
 Des variations brutales de la forme de l'objet entrainent des turbulences et, par conséquent, une résistance supplémentaire; c'est la trainée de forme.
-Entre un cube, une boule et un profil en goutte d'eau (de même surface frontale), la trainée de forme passe de $100%$ à $50%$, puis à $5%$.
+Entre un cube, une boule et un profil en goutte d'eau (de même surface frontale), la trainée de forme passe de $100%$ à $50%$, puis à $5%$ (@fig:shape-drag-comparison).
 Ainsi, la forme a un effet très important sur la résistance aérodynamique.
 C'est cet aspect qui permet de qualifier un objet de forme plus ou moins aérodynamique.
 
@@ -239,13 +239,13 @@ C'est cet aspect qui permet de qualifier un objet de forme plus ou moins aérody
     Pour une même surface frontale, la trainée de forme d'une goutte d'eau n'est que de $5%$ de celle d'un cube.
   ],
   scaled-include(path("media/trainee-forme.typ"), width: 85%),
-)
+)<fig:shape-drag-comparison>
 
 Dans les activités de lancer en athlétisme, notamment le lancer de disque, la position de l'engin en phase aérienne a une importance majeure sur la performance.
 Il faut que le disque se déplace à plat dans l'écoulement pour réduire la force de trainée, mais un léger angle favorise la portance.
 
 ==== La posture en cyclisme
-Le produit $C_x S$ en cyclisme est fortement modifié par la posture du cycliste sur le vélo.
+Le produit $C_x S$ en cyclisme est fortement modifié par la posture du cycliste sur le vélo (@fig:cyclist-postures-drag).
 Pour une position traditionnelle, avec les bras tendus, le produit est d'environ $0.4$.
 Si on applique l'équation de la force de trainée à une vitesse de #qty[10][m/s] (attention à exprimer la vitesse en unités du Système international), on obtient alors $R = 1/2 times 1.204 times 0.4 times 10^2 = #qty[24.08][N]$.
 Lorsque le tronc se courbe vers l'avant et que les bras fléchissent, le produit descend à $0.35$ voire $0.3$ si les coudes sont posés en avant du guidon.
@@ -254,7 +254,7 @@ Lorsque le tronc se courbe vers l'avant et que les bras fléchissent, le produit
 #figure(
   caption: [Plus le cycliste s'abaisse et s'allonge sur son vélo, plus le produit $C_x S$, et donc la force de trainée, diminue.],
   scaled-include(path("media/cycliste-postures.typ"), width: 90%),
-)
+)<fig:cyclist-postures-drag>
 
 ==== La balle de golf
 La forme de la balle de golf, avec ses creux, est très complexe.
@@ -284,7 +284,7 @@ Le poids est la seule force appliquée sur le système et, comme sa direction es
 Dès lors que l'on considère les frottements aérodynamiques, les choses deviennent plus complexes, mais on peut alors expliquer pourquoi, en parachutisme, le sauteur atteint une vitesse limite: la résistance aérodynamique (force de trainée, car l'écoulement est vertical) s'oppose au poids, de telle sorte que la somme des forces extérieures devient nulle et que le sauteur conserve sa vitesse.
 En jouant sur sa posture, et donc en modifiant son $C_x S$, il peut modifier sa vitesse jusqu'à retrouver une vitesse stable.
 
-Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_Magnus_et_turbulence_dans_le_football")[l'effet Magnus]: la trajectoire d'une frappe au soccer s'incurve en fin de course, ce qui permet par exemple d'éviter un mur lors d'un coup de pied arrêté.
+Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_Magnus_et_turbulence_dans_le_football")[l'effet Magnus]: la trajectoire d'une frappe au soccer s'incurve en fin de course, ce qui permet par exemple d'éviter un mur lors d'un coup de pied arrêté (@fig:magnus-free-kick-trajectory et @vid:magnus-effect-demo).
 
 
 #figure(
@@ -293,11 +293,11 @@ Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_M
     Frappé avec une rotation, le ballon part presque en ligne droite (étape turbulente) puis sa trajectoire s'incurve en fin de course (étape laminaire), ce qui lui permet de contourner le mur.
   ],
   scaled-include(path("media/effet-magnus-soccer.typ"), width: 50%),
-)
+)<fig:magnus-free-kick-trajectory>
 #video-figure(
   caption: [Démonstration de l'effet Magnus dans divers contextes.],
   url: "https://www.youtube.com/watch?v=2OSrvzNW9FE",
-)
+)<vid:magnus-effect-demo>
 
 Ce changement de trajectoire implique une force et comme le ballon n'est en contact qu'avec l'air, c'est une force aérodynamique.
 L'explication est la suivante:
@@ -310,17 +310,17 @@ Lorsque la vitesse du ballon diminue, la couche limite redevient #link("https://
 Une différence de vitesse du fluide se crée alors entre le côté gauche et le côté droit du ballon (vue de dessus).
 La vitesse du fluide s'ajoute à la vitesse de rotation.
 Ainsi, la vitesse à gauche devient plus importante et celle à droite est réduite.
-Comme pour l'aile d'avion, une différence de pression se crée entre les deux côtés du ballon, et une force dirigée de la droite (haute pression) vers la gauche (basse pression) agit sur le ballon.
+Comme pour l'aile d'avion, une différence de pression se crée entre les deux côtés du ballon, et une force dirigée de la droite (haute pression) vers la gauche (basse pression) agit sur le ballon (@fig:magnus-pressure-difference).
 Le ballon voit sa vitesse initiale vers la droite diminuer puis, au bout de quelques instants, cette vitesse devient dirigée vers la gauche pour prendre la direction du but.
 
 #figure(
   caption: [L'effet Magnus provient de la rotation de la balle sur elle-même qui crée des variations de pression et une force des hautes vers les basses pressions (ballon vu de dessus, qui avance vers le haut).],
   scaled-include(path("media/effet-magnus-pression.typ"), width: 70%),
-)
+)<fig:magnus-pressure-difference>
 
 Il est à noter qu'une rotation d'une balle ou d'un ballon va également avoir des conséquences sur la trajectoire lors du rebond.
 Cet aspect ne dépend pas des forces aérodynamiques, mais de la force de frottement au point de contact : la rotation fait glisser la balle sur le sol, et ce frottement modifie sa vitesse et sa rotation pendant la phase de contact.
-Ces changements de trajectoire sont illustrés par la figure suivante:
+Ces changements de trajectoire sont illustrés à la @fig:spin-bounce-trajectory :
 
 #figure(
   caption: [
@@ -328,7 +328,7 @@ Ces changements de trajectoire sont illustrés par la figure suivante:
     Le rebond sans rotation est en pointillé.
   ],
   scaled-include(path("media/rebond-rotation.typ"), width: 75%),
-)
+)<fig:spin-bounce-trajectory>
 
 == Flottaison
 Avant d'aborder les résistances hydrodynamiques qui nous ralentissent dans nos déplacements mais permettent également au nageur ou au kayakiste d'avancer, nous allons présenter les aspects mécaniques associés à la flottaison d'un corps.
@@ -424,7 +424,7 @@ Si la densité est inférieure à $1$, le corps flotte; si elle est égale à $1
 Pourquoi le corps humain flotte-t-il plus ou moins bien?
 
 Il existe des facteurs intrinsèques au corps humain (#ie, la densité des tissus et également la respiration) et des facteurs extrinsèques (température et composition de l'eau).
-Voici un petit tableau qui récapitule la densité des tissus humains:
+Voici un petit tableau (@tab:human-tissue-density) qui récapitule la densité des tissus humains:
 
 #figure(caption: [Exemple de densité des tissus humains], align(center)[#table(
     columns: 2,
@@ -434,7 +434,7 @@ Voici un petit tableau qui récapitule la densité des tissus humains:
     [Os], [1,4 - 1,9],
     [Eau], [1,0],
   )
-])
+])<tab:human-tissue-density>
 
 En regardant les densités, on peut déduire que le squelette et les muscles coulent, alors que la graisse flotte.
 La densité globale du corps humain se situe en moyenne à $0.985$; par conséquent, il flotte.
@@ -447,14 +447,14 @@ Au contraire, la densité monte à $1.025$ après une expiration forcée; de ce 
 #figure(
   caption: [Un corps plongé dans l'eau tourne jusqu'à ce que le poids et la poussée d'Archimède s'alignent verticalement pour obtenir l'équilibre des moments.],
   scaled-include(path("media/flottaison-rotation.typ"), width: 85%),
-)
+)<fig:floating-body-rotation>
 
 Le plus souvent, le corps humain flotte.
 Toutefois, le volume immergé peut être très proche du volume total, ce qui ne permet pas de respirer facilement.
 Parfois, seul un petit volume reste hors de l'eau ce qui oblige à mettre la tête en arrière pour avoir le nez hors de l'eau.
 Selon la répartition des masses et des volumes, le corps va trouver une posture d'équilibre différente.
 En effet, le point d'application du poids (#ie, le centre de gravité) et celui de la poussée d'Archimède (#ie, le centre géométrique du volume immergé) peuvent ne pas être alignés.
-Cela entraine des moments de force qui font tourner le corps jusqu'à obtenir l'équilibre en rotation.
+Cela entraine des moments de force qui font tourner le corps jusqu'à obtenir l'équilibre en rotation (@fig:floating-body-rotation).
 La position en étoile, avec les jambes écartées et les bras dans le prolongement du corps, a pour objectif de déplacer le centre de masse vers la tête et ainsi de rapprocher le centre de masse de celui du volume, pour que le corps puisse rester horizontal.
 
 Les accessoires tels que les bouées, les gilets de sauvetage ou les planches de natation sont constitués de matériaux de très faible masse volumique pour faciliter la flottaison.
@@ -508,9 +508,9 @@ Le kayakiste doit alors sortir la pale de l'eau et enchainer avec le coup de pag
     La pale creuse (à droite) peut aussi s'écarter de la coque : sa trainée et sa portance se combinent en une force propulsive dirigée vers l'avant.
   ],
   scaled-include(path("media/pales-kayak.typ"), width: 60%),
-)
+)<fig:kayak-flat-vs-curved-blade>
 
-La pale creuse qui reprend le principe de l'aile d'avion est plus efficace en kayak.
+La pale creuse qui reprend le principe de l'aile d'avion est plus efficace en kayak (@fig:kayak-flat-vs-curved-blade).
 La pale creuse permet de créer une force propulsive lors de ses déplacements vers l'arrière et vers l'extérieur.
 Lors de déplacements latéraux, les flux d'eau en avant et en arrière de la pale n'ont pas la même vitesse, ce qui crée une différence de pression propice à la création d'une force propulsive.
 Le kayakiste peut alors poursuivre son geste en déplaçant la pale vers l'extérieur.

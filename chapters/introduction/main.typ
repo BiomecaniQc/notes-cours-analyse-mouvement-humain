@@ -36,13 +36,13 @@ De ce fait, il doit, à partir de ses connaissances en physiologie, en biomécan
 Il est toujours possible d'aller chercher dans des livres qui proposent une multitude d'exercices en fonction de l'âge et du niveau des pratiquants.
 Cette approche présente des limites et n'est pas celle que l'on pourrait attendre d'un enseignant.
 Une autre approche (et je parle ici de mouvements techniques, pour lesquels la biomécanique prend toute sa pertinence) consisterait à analyser dans un premier temps le mouvement pour en dégager les "points importants", les difficultés potentielles, les prérequis techniques, etc.
-À partir de cette analyse, il sera possible de sélectionner, dans une banque exhaustive d'exercices, des exercices pertinents qui répondent aux besoins.
+À partir de cette analyse, il sera possible de sélectionner, dans une banque exhaustive d'exercices, des exercices pertinents qui répondent aux besoins (@fig:exercise-selection-approaches).
 Ce cours de biomécanique a pour objet d'apporter les éléments théoriques nécessaires pour mener une analyse des mouvements humains.
 
 #figure(
   scaled-include(path("media/choix-activites.typ"), width: 45%),
   caption: [Démarches pour le choix d'exercices],
-)
+)<fig:exercise-selection-approaches>
 
 
 == Corriger le mouvement

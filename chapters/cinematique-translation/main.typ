@@ -24,7 +24,7 @@ La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la c
 
 
 #interesting-note[
-  Par exemple, sur une piste d'athlétisme un élève court du point $A$ au point $B$.
+  Par exemple, sur une piste d'athlétisme un élève court du point $A$ au point $B$ (@fig:running-track-distance-vs-displacement).
   Sa distance parcourue est estimée à #qty[220][m].
   Son déplacement peut se calculer en connaissant les positions de $A$ et $B$:
   $ A = vec(60, 10) "et" B = vec(80, 80). $
@@ -32,7 +32,7 @@ La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la c
   #figure(
     scaled-include(path("media/piste-deplacement.typ"), width: 90%),
     caption: [Distance parcourue _versus_ déplacement sur une piste d'athlétisme.],
-  )
+  )<fig:running-track-distance-vs-displacement>
 
   Il est alors possible de calculer, avec les valeurs numériques, le vecteur $arrow(A B)$, puis la norme de ce vecteur déplacement:
   $
@@ -78,13 +78,13 @@ La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne 
 ]
 
 #interesting-note[
-  Autre exemple, à partir de la performance d'Usain Bolt aux Championnats du monde d'athlétisme de 2009, on peut calculer la vitesse moyenne de la course, mais également la vitesse sur chaque tranche de 20 mètres, car on dispose des temps intermédiaires:
+  Autre exemple, à partir de la performance d'Usain Bolt aux Championnats du monde d'athlétisme de 2009, on peut calculer la vitesse moyenne de la course, mais également la vitesse sur chaque tranche de 20 mètres, car on dispose des temps intermédiaires (@tab:bolt-100m-split-times-table):
 
   #{
     show table.cell: it => {
       if it.x == 0 or it.x == 3 { strong(it) } else { it }
     }
-    figure(caption: [Course d'Usain Bolt (2009)], align(
+    [#figure(caption: [Course d'Usain Bolt (2009)], align(
       center,
     )[#block(fill: white, table(
         columns: 7,
@@ -106,16 +106,16 @@ La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne 
         [$7.92$], [$80$], [$80$ à #qty[100][m]], [$1.66$], [$12.05$], [$43.37$],
         [$9.58$], [$100$], [---], [---], [---], [---],
       ))
-    ])
+    ])<tab:bolt-100m-split-times-table>]
   }
 
-  À partir des données de temps et de distance, on produit le graphique ci-dessous.
+  À partir des données de temps et de distance, on produit le graphique de la @fig:bolt-100m-split-times.
   Juste en observant la courbe, et notamment les pentes, on remarque que la vitesse au départ est moins élevée (segment moins incliné, plus faible pente), alors que de $20$ à $100$ mètres les vitesses sont similaires (même pente).
 
   #figure(
     scaled-include(path("media/sprint-bolt.typ"), width: 80%),
     caption: [Performance de Bolt au 100 m avec temps intermédiaires tous les 20 mètres.],
-  )
+  )<fig:bolt-100m-split-times>
 
   Pour chaque intervalle, on calcule tout d'abord le temps écoulé, puis la vitesse moyenne: distance parcourue (#qty[20][m]) divisée par le temps écoulé.
   Pour le premier intervalle, cela donne:
@@ -136,12 +136,12 @@ La *vitesse instantanée* est la dérivée du vecteur position par rapport au te
 
 On utilise $dif t$ lorsque $Delta t$ devient très petit.
 Cette formulation est davantage utilisée pour des calculs théoriques.
-La vitesse instantanée fait appel à la notion de dérivée.
+La vitesse instantanée fait appel à la notion de dérivée (@fig:position-velocity-acceleration-derivation).
 
 #figure(
   scaled-include(path("media/derivation-integration.typ"), width: 100%),
   caption: [Relation entre position, vitesse et accélération.],
-)
+)<fig:position-velocity-acceleration-derivation>
 
 #figure(
   caption: [Fonctions, dérivées et primitives utiles en biomécanique],
@@ -163,13 +163,13 @@ La vitesse instantanée fait appel à la notion de dérivée.
 == Dérivées: méthode des pentes
 Il est possible de déterminer le profil de la vitesse à partir d'une courbe de la position au cours du temps.
 La vitesse est la dérivée de la position par rapport au temps.
-La méthode des pentes revient à tracer des tangentes (droites ayant un point de contact avec une courbe) en plusieurs points de la courbe de déplacement et à estimer leur pente.
+La méthode des pentes revient à tracer des tangentes (droites ayant un point de contact avec une courbe) en plusieurs points de la courbe de déplacement et à estimer leur pente (@fig:slope-method-velocity-profile).
 Plus les tangentes seront orientées vers le haut, plus la vitesse sera grande; une tangente horizontale sera synonyme de vitesse nulle et une tangente orientée vers le bas donnera une vitesse négative.
 
 #figure(
   scaled-include(path("media/methode-pentes.typ"), width: 85%),
   caption: [Méthode des pentes pour estimer le profil de la vitesse : sur chaque segment, la pente de la courbe de position donne la vitesse.],
-)
+)<fig:slope-method-velocity-profile>
 
 == Accélération linéaire
 <sec:acceleration-lineaire>
@@ -182,15 +182,15 @@ Par contre, en regardant un mouvement simple, il est difficile d'avoir une idée
   Par exemple, un doigt part de l'arrêt et se déplace en ligne droite de la gauche vers la droite puis s'arrête.
   J'essaie d'avoir une vitesse constante au milieu du geste.
 
-  D'après vous, quelle courbe décrit le mieux l'accélération de mon doigt? [rouge, verte ou bleue]
+  D'après vous, quelle courbe décrit le mieux l'accélération de mon doigt (@fig:finger-acceleration-curve-choice)? [rouge, verte ou bleue]
 
   #figure(
     scaled-include(path("media/acceleration-doigt-choix.typ"), width: 100%),
     caption: [Quelle courbe décrit l'accélération de mon doigt?],
-  )
+  )<fig:finger-acceleration-curve-choice>
 ]
 
-Si à présent on imagine que mon doigt est une voiture, alors la voiture accélère (accélération positive) pour atteindre une vitesse donnée depuis une position arrêtée, maintient cette vitesse (vitesse constante signifie aucune accélération), puis freine (accélération négative) pour revenir à l'arrêt.
+Si à présent on imagine que mon doigt est une voiture, alors la voiture accélère (accélération positive) pour atteindre une vitesse donnée depuis une position arrêtée, maintient cette vitesse (vitesse constante signifie aucune accélération), puis freine (accélération négative) pour revenir à l'arrêt (@fig:finger-movement-kinematics).
 
 À partir de la position au cours du temps, il est possible par la méthode des pentes de déterminer le profil des courbes de vitesse.
 Par contre, comme l'accélération est la dérivée seconde de la position, il est difficile d'en avoir intuitivement une représentation juste.
@@ -199,7 +199,7 @@ Par contre, comme l'accélération est la dérivée seconde de la position, il e
 #figure(
   scaled-include(path("media/cinematique-doigt.typ"), width: 75%),
   caption: [Cinématique du déplacement du doigt.],
-)
+)<fig:finger-movement-kinematics>
 
 En cinématique, l'*accélération* est une grandeur vectorielle qui indique, pour un mouvement, si sa vitesse est constante, croissante ou décroissante.
 L'accélération moyenne est la variation de vitesse ($Delta v$) divisée par le temps écoulé ($Delta t$) pour changer cette vitesse.

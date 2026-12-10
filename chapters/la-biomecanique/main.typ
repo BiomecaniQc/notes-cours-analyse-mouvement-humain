@@ -16,23 +16,23 @@
 ])
 
 == Définir la biomécanique
-La biomécanique est un vaste champ.
+La biomécanique est un vaste champ (@fig:biomechanics-diversity-diagram).
 Le chapitre 1 du #Livre vous donne un large aperçu.
 Ce cours se restreint aux applications sportives de la biomécanique et s'intéresse particulièrement à la technique (performance), aux équipements et aux causes des blessures.
 
 #figure(
   scaled-include(path("media/diversite-biomecanique.typ"), width: 85%),
   caption: [Diagramme résumant la diversité de la biomécanique],
-)
+)<fig:biomechanics-diversity-diagram>
 
 == Petit regard sur la mécanique
 La science en amont de la biomécanique est la mécanique des systèmes multicorps (science du mouvement des systèmes composés de plusieurs corps articulés).
-La mécanique se divise elle-même en plusieurs sous-disciplines que l'on peut étudier séparément par souci de simplicité:
+La mécanique se divise elle-même en plusieurs sous-disciplines que l'on peut étudier séparément par souci de simplicité (@fig:mechanics-subdisciplines):
 
 #figure(
   scaled-include(path("media/sous-disciplines-mecanique.typ"), width: 60%),
   caption: [Sous-disciplines de la mécanique],
-)
+)<fig:mechanics-subdisciplines>
 
 La *cinématique* (on retrouve _cinéma_) est l'étude du mouvement des corps en faisant abstraction des causes de ce mouvement.
 Elle fait appel à la mesure de ce que l'enseignant peut voir: la position, la vitesse de déplacement et l'#link("https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9ration")[accélération], pour des mouvements en translation (aussi dits linéaires) ou en rotation (angulaires).
@@ -130,7 +130,7 @@ Bien qu'ils soient utilisés à tort et à travers dans le langage courant, ces 
 La #link("https://fr.wikipedia.org/wiki/Masse")[*masse*] est une propriété fondamentale de la matière et s'exprime en kilogrammes (kg).
 Autrement dit, la masse ne change pas, quelle que soit notre position sur Terre ou sur la Lune.
 Le #link("https://www.techno-science.net/?onglet=glossaire&definition=1676")[*poids*] est l'action qui s'exerce sur un corps immobile au voisinage de la Terre.
-Cette *force* s'applique au centre de gravité du corps; sa direction est verticale et son sens est dirigé vers le bas.
+Cette *force* s'applique au centre de gravité du corps; sa direction est verticale et son sens est dirigé vers le bas (@fig:weight-vector-representation).
 Le poids s'exprime en newton $["N"]$: c'est une force.
 Le poids $arrow(P)$ d'un objet est proportionnel à sa masse $m$:
 $ arrow(P)= m arrow(g) $
@@ -143,7 +143,7 @@ On retrouve le produit d'une masse par une accélération, qui donne une force.
 #figure(
   scaled-include(path("media/vecteur-poids.typ"), width: 50%),
   caption: [Représentation du vecteur poids],
-)
+)<fig:weight-vector-representation>
 
 L'intensité de la gravité $norm(arrow(g))$ (notez les doubles barres verticales qui désignent la norme, la longueur ou intensité d'un vecteur) dépend de la constante universelle de la gravitation ($G = #qty[6.674e-11][m^3 / (kg s^2)]$), de la masse de la Terre ($M = #qty[5.97e24][kg]$) et de la distance entre l'objet et le centre de masse de la Terre ($R$).
 Voici le développement mathématique pour les plus curieux.
@@ -160,12 +160,12 @@ De même, la gravité ne sera pas la même sur une autre planète, puisque sa ma
   N'oubliez pas d'exprimer les distances dans l'unité internationale, le $[#unit[m]]$, sachant que #qty[1][km] représente #qty[1000][m].
 ]
 
-La figure suivante donne les valeurs réelles : elles sont un peu plus faibles que celles du calcul, car la rotation de la Terre diminue la gravité apparente, surtout à l'équateur.
+La @fig:gravity-vs-latitude donne les valeurs réelles : elles sont un peu plus faibles que celles du calcul, car la rotation de la Terre diminue la gravité apparente, surtout à l'équateur.
 
 #figure(
   scaled-include(path("media/gravite-latitude.typ"), width: 80%),
   caption: [Intensité de la gravité selon la latitude],
-)
+)<fig:gravity-vs-latitude>
 
 Dans la majorité des calculs, si l'intensité de la gravité n'est pas donnée, on prend #qty[9.8][m / s^2] ou #qty[9.81][m / s^2].
 Pour d'autres planètes du Système solaire, la NASA donne les valeurs suivantes (gravité à l'équateur, rotation comprise)#footnote([Valeurs tirées de : https://nssdc.gsfc.nasa.gov/planetary/factsheet/]):

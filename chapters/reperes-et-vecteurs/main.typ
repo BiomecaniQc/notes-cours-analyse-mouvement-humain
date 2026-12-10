@@ -16,7 +16,7 @@ Ces Français ont eu un contemporain outre-Atlantique, #link("https://fr.wikiped
 == Axes et plans de mouvement
 #see-handbook[Chapitre 2]
 
-Certains mouvements peuvent s'analyser dans un seul plan ou selon un axe, comme le golf dans le plan frontal, le baseball ou le disque dans le plan horizontal, et les saltos, le pagayage en canoë ou la course dans le plan sagittal.
+Certains mouvements peuvent s'analyser dans un seul plan ou selon un axe, comme le golf dans le plan frontal, le baseball ou le disque dans le plan horizontal, et les saltos, le pagayage en canoë ou la course dans le plan sagittal (@tab:planes-of-motion).
 
 
 #figure(caption: [Les plans pour analyser le mouvement], table(
@@ -26,12 +26,12 @@ Certains mouvements peuvent s'analyser dans un seul plan ou selon un axe, comme 
   [frontal], [vertical], [transversal], [face], [avant --- arrière],
   [horizontal], [transversal], [sagittal], [dessus], [haut --- bas],
   [sagittal], [sagittal], [vertical], [côté], [droite --- gauche],
-))
+))<tab:planes-of-motion>
 
 == Notion de vecteurs et de référentiels
 Dans le chapitre précédent, nous avons abordé l'importance de définir un référentiel; nous allons maintenant en illustrer l'intérêt et montrer comment le définir.
 
-Lorsque l'on dispose d'une carte, il est assez facile d'indiquer un trajet, un déplacement.
+Lorsque l'on dispose d'une carte, il est assez facile d'indiquer un trajet, un déplacement (@fig:route-on-map).
 La carte apporte des informations de distance (grâce à l'échelle), de sens et de direction.
 Une fois la carte enlevée, il est toujours possible d'indiquer approximativement une position en donnant la distance et en utilisant les points cardinaux.
 
@@ -39,7 +39,7 @@ Une fois la carte enlevée, il est toujours possible d'indiquer approximativemen
 #figure(
   scaled-include(path("media/trajet-carte.typ"), width: 85%),
   caption: [Représentation d'un trajet sur une carte],
-)
+)<fig:route-on-map>
 
 #interesting-note[
   Par exemple, Québec est à 250 km au nord-est de Montréal.
@@ -60,7 +60,7 @@ Un vecteur unitaire donne trois informations:
 
 Les trois vecteurs sont *orthogonaux* (perpendiculaires) les uns par rapport aux autres et organisés selon le sens direct, c'est-à-dire qu'une rotation d'un quart de tour dans le sens inverse des aiguilles d'une montre (vu depuis la pointe de l'axe de rotation) autour de l'axe $x$ amène $y$ vers $z$, la rotation autour de $y$ amène $z$ vers $x$ et la rotation autour de $z$ amène $x$ vers $y$.
 On tourne toujours dans le même sens $x arrow y arrow z arrow x$, appelé sens direct ou sens inverse des aiguilles d'une montre.
-On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pouce, $y$ l'index et $z$ le majeur.
+On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pouce, $y$ l'index et $z$ le majeur (@fig:right-hand-rule-reference-frame).
 
 
 #figure(
@@ -73,7 +73,7 @@ On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pou
 #figure(
   scaled-include(path("media/main-droite.typ"), width: 55%),
   caption: [Technique de la main droite],
-)
+)<fig:right-hand-rule-reference-frame>
 
 Les vecteurs unitaires définissent le sens positif; ce choix est arbitraire et ne correspond pas toujours au sens physique des évènements.
 Il faut uniquement se baser sur le schéma et non sur le "bon sens", qui n'est pas le plus adéquat pour faire des calculs.
@@ -85,7 +85,7 @@ Il faut uniquement se baser sur le schéma et non sur le "bon sens", qui n'est p
   Si la première réaction à avoir est d'exprimer les vitesses en #unit[m / s], la seconde consiste à définir un référentiel.
 
 
-  Comme le problème ne fait intervenir qu'une direction (l'axe Montréal-Québec), on peut utiliser un référentiel à une dimension où Montréal serait l'origine et $x$ le vecteur unitaire, positif dans le sens Montréal-Québec.
+  Comme le problème ne fait intervenir qu'une direction (l'axe Montréal-Québec), on peut utiliser un référentiel à une dimension où Montréal serait l'origine et $x$ le vecteur unitaire, positif dans le sens Montréal-Québec (@fig:one-dimension-montreal-quebec).
   Une fois que les voitures sont placées, il suffit de représenter les vecteurs vitesse selon leur sens de déplacement.
   Les valeurs dans le repère choisi seront alors:
 
@@ -102,7 +102,7 @@ Il faut uniquement se baser sur le schéma et non sur le "bon sens", qui n'est p
     scaled-include(path("media/repere-une-dimension.typ"), width: 85%),
     caption: [Repère à une dimension.
       Montréal correspond au point O et Québec au point Q.],
-  )
+  )<fig:one-dimension-montreal-quebec>
 ]
 
 === Propriétés des vecteurs
@@ -111,17 +111,17 @@ Il n'y a pas lieu de détailler toutes les #link("https://fr.wikipedia.org/wiki/
 #figure(
   scaled-include(path("media/point-repere-3d.typ"), width: 55%),
   caption: [Point $M$ dans un repère cartésien $O X Y Z$.],
-)
+)<fig:point-in-3d-frame>
 
-Pour situer le point $M$ dans un repère tridimensionnel, il faut connaitre ses coordonnées (valeurs selon les trois axes).
+Pour situer le point $M$ dans un repère tridimensionnel (@fig:point-in-3d-frame), il faut connaitre ses coordonnées (valeurs selon les trois axes).
 Il est alors possible d'écrire $M$ par rapport à l'origine $O$, soit le vecteur $arrow(O M)$, par l'équation suivante: $arrow(O M) = x arrow(X) + y arrow(Y) + z arrow(Z)$, où $x$ est la première composante, valeur de $M$ selon l'axe $arrow(O X)$, $y$ et $z$ les composantes selon $arrow(O Y)$ et $arrow(O Z)$.
 
-De la même façon, dans un repère en deux dimensions, on peut calculer un vecteur entre deux points.
+De la même façon, dans un repère en deux dimensions, on peut calculer un vecteur entre deux points (@fig:vector-ab-2d).
 
 #figure(
   scaled-include(path("media/vecteur-ab-2d.typ"), width: 70%),
   caption: [Le vecteur $arrow(A B)$ dans la base $(O, arrow(i), arrow(j))$.],
-)
+)<fig:vector-ab-2d>
 
 Ce vecteur $arrow(A B)$ est défini par:
 - sa direction: droite ($d$)
@@ -146,9 +146,9 @@ Dans le plan, un vecteur est l'hypoténuse d'un triangle rectangle où les compo
 #figure(
   scaled-include(path("media/triangle-rectangle.typ"), width: 55%),
   caption: [Triangle rectangle pour calculer la norme d'un vecteur à partir de ses composantes.],
-)
+)<fig:right-triangle-vector-norm>
 
-Selon la figure, on peut écrire la relation suivante: $A B^2 = A C^2 + B C^2$, et en déduire la longueur du vecteur (ou sa norme) par $A B = sqrt(A C^2 + B C^2)$.
+Selon la @fig:right-triangle-vector-norm, on peut écrire la relation suivante: $A B^2 = A C^2 + B C^2$, et en déduire la longueur du vecteur (ou sa norme) par $A B = sqrt(A C^2 + B C^2)$.
 Avec une formulation vectorielle, cela donne: $norm(arrow(A B)) = sqrt(norm(arrow(A C))^2 + norm(arrow(B C))^2)$.
 Enfin, pour revenir à l'exemple du vecteur _AB_ de composantes _x_ et _y_, la norme de AB s'écrit: $norm(arrow(A B)) = sqrt(x^2 + y^2)$.
 Comme une norme est une longueur, elle sera toujours positive.
@@ -183,12 +183,12 @@ La relation de Chasles est souvent utilisée pour additionner des vecteurs:
 $ arrow(A B) + arrow(B C) = arrow(A C) $
 
 
-Géométriquement, cela revient à positionner le second vecteur au bout du premier vecteur, puis à tracer le chemin allant du début du premier au bout du second.
+Géométriquement, cela revient à positionner le second vecteur au bout du premier vecteur, puis à tracer le chemin allant du début du premier au bout du second (@fig:chasles-vector-addition).
 
 #figure(
   scaled-include(path("media/relation-chasles.typ"), width: 55%),
   caption: [L'addition de deux vecteurs donne un vecteur résultant.],
-)
+)<fig:chasles-vector-addition>
 
 En reprenant la notion d'opposé d'un vecteur et celle d'addition, il est aussi possible de soustraire des vecteurs: $arrow(A B) - arrow(C B) = arrow(A B) + arrow(B C) = arrow(A C)$.
 Enfin, une dernière relation que nous utiliserons très souvent est le produit d'un vecteur avec un scalaire $k$.
@@ -199,14 +199,14 @@ L'intérêt du vecteur est de contenir en une même entité plusieurs dimensions
 On ne dissocie pas, par exemple, un déplacement de #qty[5][km] vers le nord et de #qty[3][km] vers l'ouest, car c'est un même mouvement vers le nord-ouest.
 Ce mouvement ne correspond pas à #qty[5][km] vers le nord plus #qty[3][km] vers l'ouest, mais à un mouvement global, qui est plus court!
 Quand on se déplace dans Montréal, on ne peut pas dire qu'on se trouve dans un espace bidimensionnel (vu sur la carte), car, quelles que soient les rues que l'on prend, on parcourt la même distance.
-C'est un espace à deux fois une dimension.
+C'est un espace à deux fois une dimension (@fig:two-dimensions-vs-two-one-dimensions).
 On ne peut pratiquement pas se déplacer en diagonale sauf quelques exceptions comme la rue Sherbrooke.
 
 
 #figure(
   scaled-include(path("media/espace-deux-dimensions.typ"), width: 80%),
   caption: [Différence entre un espace en deux dimensions et un espace en deux fois une dimension.],
-)
+)<fig:two-dimensions-vs-two-one-dimensions>
 
 === Référentiel galiléen
 Un *référentiel galiléen* est:

@@ -13,12 +13,12 @@
 La #link("https://fr.wikipedia.org/wiki/Chute_libre,_cin%C3%A9matique")[chute libre] est un cas simple de la mécanique qui est très utile à connaitre pour l'enseignement de l'éducation physique.
 En effet, la chute libre ne désigne pas uniquement les activités comportant de longues chutes, comme le saut en parachute ou le plongeon depuis une falaise, mais toutes les situations où un système (#eg, athlète, balle, ballon) n'est plus en contact avec l'environnement.
 De ce fait, la course est une succession de phases de contact et de phases de chute libre; un lancer en athlétisme ou dans un sport collectif constitue également une phase de chute libre pour le projectile, etc.
-Nous allons voir que, contrairement au sens commun, tous les objets se comportent de la même façon en chute libre et que seuls les paramètres au décollage déterminent la cinématique... du moins en l'absence de frottement avec l'air.
+Nous allons voir que, contrairement au sens commun, tous les objets se comportent de la même façon en chute libre et que seuls les paramètres au décollage déterminent la cinématique... du moins en l'absence de frottement avec l'air (@vid:free-fall-air-resistance-demo).
 
 #video-figure(
   caption: [Démonstration d'une chute et d'une chute libre (sans résistance de l'air).],
   url: "https://www.youtube.com/watch?v=E43-CfukEgs",
-)
+)<vid:free-fall-air-resistance-demo>
 
 #interesting-note[
   Par exemple, prenons tout d'abord deux pièces, l'une de #qty[2][\$] et l'autre de #qty[0.10][\$].
@@ -36,15 +36,15 @@ Nous allons voir que, contrairement au sens commun, tous les objets se comporten
 == Le système en chute libre
 Intéressons-nous à un boulet de masse $m$ en chute libre.
 Il a été lancé à $t_i = #qty[0][s]$ avec une vitesse $v_i$ et un angle d'éjection $theta$.
-On peut représenter tous ces paramètres dans le repère $x O y$ par le schéma suivant:
+On peut représenter tous ces paramètres dans le repère $x O y$ par le schéma de la @fig:shot-put-initial-conditions:
 
 #figure(
   scaled-include(path("media/boulet-conditions-initiales.typ"), width: 80%),
   caption: [Conditions initiales d'un boulet en chute libre : position $(x_i, y_i)$, vitesse $arrow(v)_i$ et ses composantes, et poids $arrow(W)$.],
-)
+)<fig:shot-put-initial-conditions>
 
 
-Lorsque seule la norme de la vitesse et l'angle d'éjection sont donnés, il faut calculer les composantes du vecteur vitesse, c'est-à-dire calculer la vitesse verticale et la vitesse horizontale en utilisant les formules trigonométriques du triangle rectangle.
+Lorsque seule la norme de la vitesse et l'angle d'éjection sont donnés, il faut calculer les composantes du vecteur vitesse, c'est-à-dire calculer la vitesse verticale et la vitesse horizontale en utilisant les formules trigonométriques du triangle rectangle (@fig:right-triangle-trigonometry).
 On peut utiliser le moyen mnémotechnique *CAH SOH TOA* pour "_casse-toi_": #strong[C]osinus = #strong[A]djacent sur #strong[H]ypoténuse; #strong[S]inus \= #strong[O]pposé sur #strong[H]ypoténuse; #strong[T]angente \= #strong[O]pposé sur #strong[A]djacent.
 Certaines personnes préfèrent *SOH CAH TOA*.
 
@@ -59,7 +59,7 @@ Certaines personnes préfèrent *SOH CAH TOA*.
       tan(theta) & = sin(θ)/cos(θ) = "opposé" / "adjacent" = (B C)/(A C)
     $,
   )
-]
+]<fig:right-triangle-trigonometry>
 
 
 Dans notre cas, nous obtenons les vitesses horizontale ($v_x$) et verticale ($v_y$) à partir de la norme du vecteur de vitesse ($arrow(v)$) par:
@@ -148,12 +148,12 @@ Dans certains sports, comme le saut en longueur et le lancer du poids, la perfor
 Il est assez facile d'améliorer la performance des élèves simplement en travaillant la position au moment de l'éjection, que ce soit par la prise de marque en saut en longueur ou par une extension maximale de tout le corps.
 L'angle d'éjection a également beaucoup d'importance.
 Si, en théorie, l'angle optimal se situe entre $40$ et $45$ degrés, les angles utilisés en saut en longueur varient entre $18$ et $24$ degrés.
-Au lancer du poids, l'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés.
+Au lancer du poids, l'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés (@vid:shot-put-optimal-angle).
 
 #video-figure(
   caption: [Angle optimal au lancer du poids.],
   url: "https://www.youtube.com/shorts/f5T1OJ3IdeA",
-)
+)<vid:shot-put-optimal-angle>
 
 En saut en hauteur et en saut à la perche, les athlètes cherchent à atteindre la plus grande *hauteur*.
 Les facteurs les plus importants sont la vitesse verticale d'éjection et la hauteur initiale.
@@ -166,19 +166,19 @@ Voici un exemple illustré de l'effet des paramètres d'éjection sur la perform
 === Position initiale
 La position verticale peut être améliorée en lâchant le poids en fin d'extension des membres inférieurs (en étant sur la pointe des pieds) et supérieurs.
 La position horizontale peut être modifiée en plaçant le pied contre le butoir.
-Ces deux paramètres améliorent directement la performance.
+Ces deux paramètres améliorent directement la performance (@fig:shot-put-initial-position-effect).
 Chaque centimètre gagné horizontalement s'ajoute tel quel à la portée; un gain de hauteur l'améliore un peu moins que proportionnellement (lâcher #qty[0.2][m] plus haut ajoute environ #qty[0.18][m] à la portée).
 
 #figure(
   scaled-include(path("media/lancer-position-initiale.typ"), width: 100%),
   caption: [Effet de la position initiale sur la performance au lancer du poids (lancer de référence : #qty[12][m / s], 40°, lâché à #qty[2.2][m] de haut au niveau du butoir).],
-)
+)<fig:shot-put-initial-position-effect>
 
 === Vitesse et angle d'éjection
-La vitesse est le paramètre qui améliore le plus la performance; toutefois, il faut à la fois de la coordination et de la force pour pouvoir accélérer le poids à partir de l'arrêt.
+La vitesse est le paramètre qui améliore le plus la performance (@fig:shot-put-speed-angle-effect); toutefois, il faut à la fois de la coordination et de la force pour pouvoir accélérer le poids à partir de l'arrêt.
 Comme le poids a la vitesse de la main, qui est la somme de la vitesse du tronc et de la vitesse de la main par rapport au tronc, il ne faut pas négliger la technique pour donner au corps une grande vitesse.
 L'angle d'éjection est également important.
-L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés.
+L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés (@vid:shot-put-release-angle-animation).
 
 #figure(
   scaled-include(path("media/lancer-vitesse-angle.typ"), width: 100%),
@@ -186,9 +186,9 @@ L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâc
     Effet de la vitesse et de l'angle de lâcher sur la performance au lancer du poids (même lancer de référence).
     Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de 10 à 30 cm.
   ],
-)
+)<fig:shot-put-speed-angle-effect>
 
 #video-figure(
   caption: [Animation sur l'effet de l'angle.],
   url: "https://www.youtube.com/shorts/IhDTvF1GU_Y",
-)
+)<vid:shot-put-release-angle-animation>

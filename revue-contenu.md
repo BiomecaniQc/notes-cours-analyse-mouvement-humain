@@ -44,6 +44,20 @@ Les points marqués **✔ confirmé** ont été recoupés (deux réviseurs indé
 - *Mise en forme* : une phrase par ligne dans les sources Typst (texte, légendes, corps des `#todo`, lignes de suite indentées).
 - *Revue de fond* : proposer, ne pas trancher seul; les réponses d'exercices et la physique discutable [S] demandent le jugement de l'auteur. Ne corriger qu'après accord.
 
+## Renvois aux figures (2026-12-10)
+
+`#todo` de `main.typ` « S'assurer que toutes les figures sont référencées dans le texte » : **fait**.
+Les 147 figures du document (images, tableaux et vidéos) ont maintenant une étiquette (`fig:`, `tab:`, `vid:`, noms anglais en kebab-case) et au moins un renvoi dans le texte (pas dans leur propre légende).
+Méthode : surtout des transformations de phrases d'introduction (« la figure ci-dessous » → « la @fig:… ») ou des renvois « (@fig:…) » en fin de phrase.
+Les figures écrites en mode code (`figure(` dans `#{…}`) sont enveloppées en `[#figure(...)<tab:…>]` pour accepter une étiquette.
+Vérification : `typst query main.typ figure` comparé à `typst query main.typ ref` (aucune figure sans renvoi), compilation sans erreur ni avertissement pour default, EPS230 et KIN2101.
+
+Phrases ajoutées (relues et confirmées par l'auteur le 2026-12-10) :
+- [x] cinetique-translation, sous « Résumé des paramètres cinétiques » : « Le @tab:kinetic-parameters-summary résume les paramètres cinématiques, inertiels et cinétiques en translation et en rotation. »
+- [x] geometrie-des-masses : « La @fig:trampolinist-blank-template fournit une image vierge de la trampoliniste pour refaire ce calcul. »
+- [x] newton-introduction : « La @vid:motion-conservation-microgravity illustre la conservation du mouvement en microgravité. »
+- [x] situations-pedagogiques : « Des éducatifs comme le saut de main, une rotation avant qui prépare au salto avant, permettent de travailler cette rotation (@vid:handspring-progressions). »
+
 ## Points en suspens d'une revue précédente (2026-12-03, à confirmer s'ils sont réglés)
 
 - [x] Palette « daltonisme » (`common/palette.typ`) pas encore confirmée par l'auteur; paires encore faibles en deutéranopie : or/orange, rouge/magenta. — **fait** (2026-12-10) : magenta #e052b1 et orange brûlé #bd380f choisis par simulation (Machado 2009); écart minimal ΔE ≈ 24 entre toutes les teintes en vision normale, protanopie, deutéranopie et tritanopie (avant ≈ 10). Rendu à valider à l'œil par l'auteur.
