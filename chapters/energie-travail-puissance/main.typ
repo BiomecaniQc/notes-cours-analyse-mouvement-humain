@@ -3,7 +3,7 @@
 = Approche énergétique du mouvement humain
 #learning-objectives((
   "Connaitre les différentes formes d'énergie",
-  "Comprendre les principes de conservation et dissipation d'énergie",
+  "Comprendre les principes de conservation et de dissipation d'énergie",
   "Être capable de calculer le travail des actionneurs",
   "Comprendre les différences entre puissance métabolique, puissance des actionneurs et puissance des efforts externes",
 ))
@@ -14,8 +14,8 @@ Cette science fait appel à la notion d'énergie, terme que nous utilisons tous 
 L'énergie est la capacité d'un système à produire un travail entrainant un mouvement, de la lumière ou de la chaleur; l'énergie s'exprime en joules (#unit[J]).
 
 - La *première loi* de la thermodynamique stipule que l'énergie est toujours conservée; les évènements sont des transformations de certaines formes d'énergie en d'autres formes.
-- La *seconde loi* dit qu'une transformation n'est pas réversible car il y a toujours une part d'énergie gaspillée sous forme de chaleur.
-  Ce phénomène est appelé #link("https://fr.wikipedia.org/wiki/Entropie")[entropie].
+- La *seconde loi* dit qu'une transformation n'est pas réversible, car il y a toujours une part d'énergie gaspillée sous forme de chaleur.
+  Ce phénomène est lié à l'augmentation de l'#link("https://fr.wikipedia.org/wiki/Entropie")[entropie] (@fig:entropy-energy-conversions).
   De ce fait, l'énergie contenue dans le pétrole ne peut pas être entièrement transformée en énergie mécanique pour faire avancer l'automobile, et l'énergie contenue dans les aliments ne peut pas être entièrement utilisée pour produire un effort musculaire.
   La chaleur libérée lors de la transformation permet de réchauffer l'habitacle l'hiver, doit être diffusée par le radiateur l'été ou permet de maintenir le corps à une température autour de $#to-degree(37)#unit[C]$.
 
@@ -26,19 +26,19 @@ L'énergie est la capacité d'un système à produire un travail entrainant un m
     Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur.
     Même en reconvertissant l'énergie dans sa forme initiale (retour à la forme _Énergie 1_), on ne retrouve pas la quantité de départ.
   ],
-)
+)<fig:entropy-energy-conversions>
 
 L'unité la plus commune dans la vie de tous les jours pour parler d'énergie est la #link("https://fr.wikipedia.org/wiki/Calorie")[calorie].
 En regardant dans un ouvrage de diététique ou directement sur les emballages des aliments, il est facile de savoir s'il est préférable de manger une pomme ou une poutine comme collation.
 Une calorie correspond à l'énergie nécessaire pour élever la température de $1$ gramme d'eau de $14.5$ à $#to-degree(15.5)#unit[C]$, ce qui équivaut à #qty[4.186][J].
-Le plus souvent, les informations diététiques sont données en #unit[Cal] (avec un #unit[C] majuscule) qui équivaut en fait à #qty[1000][cal], #qty[1][kcal] ou encore #qty[4186][J].
+Le plus souvent, les informations diététiques sont données en #unit[Cal] (avec un #unit[C] majuscule), qui équivaut en fait à #qty[1000][cal], #qty[1][kcal] ou encore #qty[4186][J].
 
-La chaine est longue entre l'énergie chimique contenue dans les aliments et le travail mécanique externe qui est donné à titre indicatif sur les ergomètres (vélo stationnaire, rameur, etc.) des salles d'entrainement.
+La chaine est longue entre l'énergie chimique contenue dans les aliments et le travail mécanique externe qui est donné à titre indicatif sur les ergomètres (vélo stationnaire, rameur, etc.) des salles d'entrainement (@fig:metabolic-power-to-performance-chain).
 Une fois les aliments digérés et métabolisés pour régénérer l'ATP, l'arrachement d'un phosphate de cette molécule libère de l'énergie utilisable par les cellules musculaires.
 Une partie de cette énergie libérée sert au maintien de la température corporelle; la contraction musculaire peut elle-même créer un excédent de chaleur qui sera évacué par un processus de sudation.
 Une autre partie de l'énergie sert simplement à résister à la gravité, c'est-à-dire à ne pas tomber.
 Ensuite, le mouvement est créé par des contractions musculaires; toutefois, il existe des cocontractions pour préserver l'intégrité des articulations.
-C'est-à-dire que, lors d'un mouvement de flexion, les muscles fléchisseurs seront fortement activés, mais les extenseurs auront aussi une activité, notamment à l'approche des butées articulaires, qui demande de l'énergie.
+Ainsi, lors d'un mouvement de flexion, les muscles fléchisseurs seront fortement activés, mais les extenseurs auront aussi une activité, notamment à l'approche des butées articulaires, et cette activité demande de l'énergie.
 La fluidité du mouvement humain repose en partie sur ces cocontractions, qui nuisent pourtant au rendement.
 L'énergie du mouvement proprement dit, ou énergie cinétique, peut alors être estimée par une analyse biomécanique, et le travail mécanique est la dernière forme d'énergie qui témoigne de l'énergie mécanique échangée avec l'environnement.
 Au bout du compte, environ les trois quarts de l'énergie sont dissipés sous forme de chaleur.
@@ -47,7 +47,7 @@ Au bout du compte, environ les trois quarts de l'énergie sont dissipés sous fo
 #figure(
   scaled-include(path("media/puissance-chaine.typ"), width: 100%),
   caption: [De la puissance métabolique à la performance.],
-)
+)<fig:metabolic-power-to-performance-chain>
 
 
 == Énergie mécanique
@@ -58,7 +58,7 @@ Il est important de comprendre que l'énergie est une entité à "échanger, tra
 De ce fait, quand on calcule l'énergie potentielle, il faut exprimer la hauteur par rapport à une référence (d'où le $Delta$) qui correspond à une position où il n'y aurait plus de possibilité d'échange.
 Par exemple, si on analyse la chute d'un enfant sur un tapis en escalade, on prendra comme référence le dessus du tapis et non le sol.
 
-Il en est de même pour #link("https://fr.wikipedia.org/wiki/%C3%89nergie_potentielle_%C3%A9lastique")[l'énergie potentielle élastique] qui se calcule par $E_"PE" = 1 / 2 k Delta x^2$, où k est la raideur du ressort exprimée en #unit[N / m] et $Delta x$ est la variation de la longueur par rapport à l'état de repos.
+Il en est de même pour #link("https://fr.wikipedia.org/wiki/%C3%89nergie_potentielle_%C3%A9lastique")[l'énergie potentielle élastique], qui se calcule par $E_"PE" = 1 / 2 k Delta x^2$, où $k$ est la raideur du ressort exprimée en #unit[N / m] et $Delta x$ est la variation de la longueur par rapport à l'état de repos.
 
 L'énergie qui correspond au mouvement est appelée énergie cinétique ($E_"C"$) et se décompose en énergie cinétique de translation ($E_"CT"$) et de rotation ($E_"CR"$):
 $
@@ -73,12 +73,12 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
 #interesting-note[
   Exercices
 
-  + Calculer l'énergie potentielle de pesanteur ($E_"PP"$) d'un mètre cube d'eau retenue par le barrage Manic-2, sachant que l'eau chute de #qty[70][m] avant d'atteindre les turbines.
+  + Calculer l'énergie potentielle de pesanteur ($E_"PP"$) d'un mètre cube d'eau retenue par le barrage Manic-2, sachant que l'eau chute de #qty[70][m] avant d'atteindre les turbines (@fig:manic2-dam-cross-section).
 
     #figure(
       scaled-include(path("media/barrage-manic2.typ"), width: 100%),
       caption: [Barrage hydroélectrique en coupe : l'eau du réservoir chute de #qty[70][m] avant d'atteindre la turbine.],
-    )
+    )<fig:manic2-dam-cross-section>
 
     $
       E_"PP" = m g h \
@@ -87,12 +87,12 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
       E_"PP" = 686" "700 #unit[J] "ou" #qty[686.7][kJ]
     $
 
-  + Calculer l'énergie potentielle de pesanteur d'un plongeur de la tour du #qty[10][m], en supposant que le plongeur a une masse de #qty[60][kg].
+  + Calculer l'énergie potentielle de pesanteur d'un plongeur de la tour du #qty[10][m], en supposant que le plongeur a une masse de #qty[60][kg] (@fig:ten-meter-platform-diver).
 
     #figure(
       scaled-include(path("media/plongeon-10m.typ"), width: 45%),
       caption: [Plongeur en haut de la tour de #qty[10][m]; la hauteur est mesurée à partir de la surface de l'eau.],
-    )
+    )<fig:ten-meter-platform-diver>
     $
       E_"PP" = m g h \
       E_"PP" = 60 times 9.81 times 10 \
@@ -121,7 +121,7 @@ Si la masse influe sur l'énergie, la vitesse est le paramètre le plus importan
     $
 
     Bien que l'autobus roule presque deux fois moins vite que l'automobile, son énergie cinétique est plus élevée, car sa masse est très importante.
-    La mouche quant à elle, très légère et lente, a conséquemment une énergie cinétique de translation très faible.
+    La mouche, quant à elle, très légère et lente, a conséquemment une énergie cinétique de translation très faible.
 ]
 
 === Énergie mécanique externe totale
@@ -142,17 +142,17 @@ $
   Le boulet du pendule est lâché sans vitesse dans une position donnée.
   À cet instant, le boulet possède uniquement de l'énergie potentielle de pesanteur et aucune énergie cinétique.
   #video-figure(
-    caption: [Exemple de conservation de l'énergie, le pendule.],
+    caption: [Exemple de conservation de l'énergie: le pendule.],
     url: "https://www.youtube.com/watch?v=77ZF50ve6rs",
   )<vid:dropping-ball>
   Une fois le boulet lâché, son énergie potentielle se transforme progressivement en énergie cinétique, puis redevient de l'énergie potentielle.
-  En l'absence de frottement avec l'air, le boulet effectuerait ce mouvement de pendule indéfiniment, passant alternativement de l'énergie potentielle à l'énergie cinétique.
-  Ainsi, on note qu'une force de frottement produit un travail négatif qui réduit l'énergie du système jusqu'à l'arrêt de celui-ci.
+  En l'absence de frottement avec l'air, le boulet effectuerait ce mouvement de pendule indéfiniment, passant alternativement de l'énergie potentielle à l'énergie cinétique (@fig:pendulum-energy-exchange).
+  On note toutefois qu'une force de frottement produit un travail négatif qui réduit l'énergie du système jusqu'à l'arrêt de celui-ci.
 
   #figure(
     scaled-include(path("media/pendule-energie.typ"), width: 90%),
     caption: [Dans un système conservatif comme le pendule, l'énergie potentielle devient de l'énergie cinétique puis revient à l'état d'énergie potentielle; l'énergie totale reste constante.],
-  )
+  )<fig:pendulum-energy-exchange>
 ]
 
 == Travail d'une force
@@ -167,18 +167,18 @@ Selon le théorème de l'énergie cinétique, la variation de l'énergie cinéti
 $
   Delta E_"C" = W_F_"int" + W_F_"ext".
 $
-Le travail des forces externes correspond par exemple au travail du poids ou des forces de frottement, c'est-à-dire au travail de toutes les forces qui sont appliquées sur le système.
+Le travail des forces externes correspond par exemple au travail du poids ou des forces de frottement, c'est-à-dire au travail de toutes les forces qui sont appliquées par l'environnement sur le système.
 Le travail des forces internes correspond au travail des actionneurs du mouvement, c'est-à-dire au travail des forces musculaires.
 
 Le travail d'une force dépend de celle-ci (la force) et du déplacement de son point d'application.
 *Une force dont le point d'application ne bouge pas ne produit pas de travail.*
-Dans la figure ci-dessous, la force $arrow(F)$ produit un travail car elle se déplace de $A$ vers $B$.
+Dans la @fig:work-force-displacement-a-b, la force $arrow(F)$ produit un travail, car elle se déplace de $A$ vers $B$.
 Le déplacement est le vecteur $arrow(d)$.
 
 #figure(
   scaled-include(path("media/travail-force.typ"), width: 70%),
-  caption: [La force $arrow(F)$ produit un travail car son point d'application se déplace de $A$ vers $B$.],
-)
+  caption: [La force $arrow(F)$ produit un travail, car son point d'application se déplace de $A$ vers $B$.],
+)<fig:work-force-displacement-a-b>
 
 Le travail de cette force se calcule à l'aide du #link("https://fr.wikipedia.org/wiki/Produit_scalaire")[produit scalaire] du vecteur force par le vecteur déplacement#footnote([
   Voir un peu plus bas dans le document pour une définition du produit scalaire.
@@ -189,14 +189,14 @@ $
 $
 Comme le montre l'équation, le produit scalaire peut s'exprimer comme le produit de trois entités: l'intensité du déplacement ($norm(arrow(d))$), l'intensité de la force ($norm(arrow(F))$), et le cosinus de l'angle entre la force et le déplacement ($cos(theta)$), ou en d'autres mots la portion de $arrow(F)$ alignée avec $arrow(d)$.
 Le cosinus de l'angle détermine le signe du travail (positif ou négatif), car les intensités de la force et du déplacement sont positives (ce sont des normes).
-En reprenant le #link("https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique")[cercle trigonométrique], on remarque que le cosinus varie de 1 à (-1).
+En reprenant le #link("https://fr.wikipedia.org/wiki/Cercle_trigonom%C3%A9trique")[cercle trigonométrique] (@fig:work-sign-cosine-angle), on remarque que le cosinus varie de 1 à (-1).
 
 #figure(
   scaled-include(path("media/travail-cosinus.typ"), width: 70%),
   caption: [Le signe du travail dépend du cosinus de l'angle $theta$ entre la force et le déplacement : positif (moteur) de #to-degree(0) à #to-degree(90), nul à #to-degree(90) et négatif (résistant) au-delà.],
-)
+)<fig:work-sign-cosine-angle>
 
-Lorsque la force et le déplacement ont strictement la même direction et le même sens, le cosinus vaut~$1$; lorsque la force ont la même direction, mais de sens opposés, le cosinus vaut~$-1$; lorsque la force est perpendiculaire au déplacement, le cosinus est nul et, de ce fait, tout le produit est nul.
+Lorsque la force et le déplacement ont strictement la même direction et le même sens, le cosinus vaut~$1$; lorsque la force et le déplacement ont la même direction, mais de sens opposés, le cosinus vaut~$-1$; lorsque la force est perpendiculaire au déplacement, le cosinus est nul et, de ce fait, tout le produit est nul.
 *Une force appliquée perpendiculairement au déplacement ne travaille pas.*
 Ces trois cas sont illustrés à la @fig:work-of-forces par les forces $arrow(F)_1$, $arrow(F)_2$ et $arrow(F)_3$ avec le déplacement $arrow(d)$ de $A$ vers $B$.
 Ce qui donne les expressions suivantes:
@@ -206,8 +206,9 @@ $
   W_3 = arrow(F)_3 dot arrow(d) = norm(arrow(F)_3) cos(theta_(d,3)) times norm(arrow(d)) = norm(arrow(F)_3) &times & 0 &times norm(arrow(d))
 $
 
-#figure(caption: [La force F1 produit un travail positif (moteur),
-  la force F2 un travail négatif (résistant) et la force F3 un travail nul.])[
+#figure(
+  caption: [La force $arrow(F)_1$ produit un travail positif (moteur), la force $arrow(F)_2$ un travail négatif (résistant) et la force $arrow(F)_3$ un travail nul.],
+)[
   #scaled-include(path("media/travail-trois-forces.typ"), width: 75%)
 ]<fig:work-of-forces>
 
@@ -215,7 +216,7 @@ $
 Nous avons dit plus haut que le travail peut se calculer comme le produit scalaire entre le vecteur force et le vecteur déplacement.
 Le produit scalaire est une opération spécifique entre deux vecteurs.
 Il se note à l'aide d'un point centré : $arrow(a) dot arrow(b)$; c'est pourquoi il est appelé _dot product_ en anglais.
-Le nom français renseigne sur la nature du résultat; c'est un scalaire.
+Le nom français renseigne sur la nature du résultat: c'est un scalaire.
 En d'autres termes, le produit scalaire entre deux vecteurs donne un nombre.
 Il se calcule de la manière suivante:
 $
@@ -254,11 +255,11 @@ Les deux représentations peuvent être utiles selon l'outil de mesure utilisé.
 
 ]
 
-Si l'on applique à présent le produit scalaire pour calculer le travail du poids#footnote([Attention de ne pas confondre l'abréviation de "travail" $W$ avec celle du "poids" $arrow(W)$.]) ($W_arrow(W)$) lors d'un déplacement donné ($arrow(d)$), nous obtenons l'expression suivante:
+Si l'on applique à présent le produit scalaire pour calculer le travail du poids#footnote([Attention à ne pas confondre le symbole du "travail" $W$ avec celui du "poids" $arrow(W)$.]) ($W_arrow(W)$) lors d'un déplacement donné ($arrow(d)$), nous obtenons l'expression suivante:
 $
   W_arrow(W) = arrow(W) dot arrow(d) = vec(0, 0, -m g) dot vec(d_x, d_y, d_z) = 0 d_x + 0 d_y - m g d_z = -m g d_z.
 $
-Comme le poids n'a qu'une composante selon l'axe vertical, le poids ne fait un travail que dans la direction verticale.
+Comme le poids n'a qu'une composante selon l'axe vertical, le poids ne fait un travail que dans la direction verticale (@fig:weight-work-path-independence).
 Le corollaire est que le poids ne travaille pas lors des déplacements dans le plan horizontal, car ces déplacements sont perpendiculaires à la force.
 En supposant que $d$ est un déplacement qui a débuté au point $A$ et s'est terminé au point $B$, on peut décomposer le déplacement vertical de la façon suivante: $d_z = h_B - h_A$, où $h_A$ et $h_B$ sont les hauteurs initiale et finale.
 Après développement et réarrangement de l'expression du travail du poids, on obtient:
@@ -272,7 +273,7 @@ Le travail du poids est donc l'opposé de la variation d'énergie potentielle en
 #figure(
   scaled-include(path("media/travail-poids.typ"), width: 65%),
   caption: [Travail du poids de $A$ vers $B$ : le poids étant vertical et constant, seul le déplacement vertical compte, quel que soit le chemin suivi.],
-)
+)<fig:weight-work-path-independence>
 
 Dans le mouvement humain, en raison de sa nature temporelle, la force et le déplacement ne peuvent pas être représentés par seulement deux vecteurs.
 Comme pour les analyses précédentes, on s'intéresse à de petits intervalles de temps, où il est possible de mesurer à la fois le déplacement et la force; une fois regroupés, ces intervalles donnent une image complète du phénomène étudié.
@@ -281,7 +282,7 @@ Le travail total est la somme des travaux élémentaires, ou l'intégrale si $De
 $
   W = sum_(t=t_i)^(t_(f-1)) arrow(F)_t dot Delta arrow(d)_t "ou" W = integral_(t_i)^t_f arrow(F)(t) dot dif arrow(d).
 $
-Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps.
+Le travail élémentaire peut être positif, négatif ou nul selon les intervalles de temps (@fig:elementary-work-segmented-path).
 
 #figure(
   scaled-include(path("media/travaux-elementaires.typ"), width: 85%),
@@ -290,7 +291,7 @@ Le travail élémentaire peut être positif, négatif ou nul selon les intervall
     Le chemin est ici découpé en quatre déplacements, mais ce découpage est arbitraire : plus les déplacements sont petits, plus le calcul est précis.
     Sur chacun, le travail élémentaire peut être positif ou négatif.
   ],
-)
+)<fig:elementary-work-segmented-path>
 
 
 == Puissance
@@ -320,23 +321,23 @@ $
   P_"Translation" = arrow(F) dot arrow(v) \
   P_"Rotation" = arrow(M) dot arrow(omega).
 $
-Lorsque l'on parle de la puissance articulaire, seul le produit du moment articulaire (ou couple articulaire) par la vitesse angulaire de l'articulation nous intéresse car les forces de réaction articulaires, égales et opposées sur les deux segments, ont un travail net nul.
-En effet, on modélise les articulations comme des pivots ou des sphéroïdes, c'est-à-dire que les segments ne font que tourner les uns par rapport aux autres, il n'y a pas de translation.
+Lorsque l'on parle de la puissance articulaire, seul le produit du moment articulaire (ou couple articulaire) par la vitesse angulaire de l'articulation nous intéresse, car les forces de réaction articulaires, égales et opposées sur les deux segments, ont un travail net nul.
+En effet, on modélise les articulations comme des pivots ou des sphéroïdes, c'est-à-dire que les segments ne font que tourner les uns par rapport aux autres; il n'y a pas de translation.
 
 L'unité de la puissance est le watt $[#unit[W]]$ tel que $#qty[1][W] = #qty[1][J / s]$.
 La puissance des moteurs thermiques (#eg, dans les voitures) est souvent exprimée en #link("https://fr.wikipedia.org/wiki/Cheval-vapeur")[chevaux-vapeur], pour son aspect concret et pour éviter de donner des puissances en watts comportant beaucoup de chiffres.
 Un cheval-vapeur $[#unit[ch]]$ correspond à $#qty[1][ch] approx #qty[735.5][W]$ dans le système métrique et $#qty[1][hp] approx #qty[745.7][W]$ dans le système impérial (_horsepower_).
 Comme on peut également parler de cheval-vapeur électrique européen ou britannique et d'âne-vapeur, on s'en tiendra aux watts!
 
-Pour une articulation, la puissance est le produit scalaire entre le moment articulaire ($arrow(M)$) (l'effort à l'articulation généré par toutes les forces musculaires qui croisent l'articulation) et la vitesse angulaire ($omega$).
+Pour une articulation, la puissance est le produit scalaire entre le moment articulaire ($arrow(M)$, l'effort à l'articulation généré par toutes les forces musculaires qui croisent l'articulation) et la vitesse angulaire ($omega$).
 C'est donc une seule valeur qui rend compte de la puissance de l'articulation selon tous les degrés de liberté.
 
 Prenons l'exemple du mouvement de flexion (positive) --- extension (négative) à l'épaule.
-On peut avoir quatre cas s'il y a du mouvement (sinon la puissance est nulle):
+On peut avoir quatre cas (@tab:joint-power-concentric-eccentric) s'il y a du mouvement (sinon la puissance est nulle):
 
 
 #figure(
-  caption: [Puissances articulaires: effort concentrique versus excentrique],
+  caption: [Puissances articulaires: effort concentrique et effort excentrique.],
   align(center)[#table(
       columns: 3,
       [],
@@ -352,7 +353,7 @@ On peut avoir quatre cas s'il y a du mouvement (sinon la puissance est nulle):
       [Effort concentrique d'extension \ _puissance positive_],
     )
   ],
-)
+)<tab:joint-power-concentric-eccentric>
 
 Lorsque la vitesse du mouvement et l'effort ont le même sens (même signe), c'est un effort concentrique et, s'ils sont de sens opposés, c'est un effort excentrique.
 Une contraction est dite concentrique lorsque les fibres musculaires produisent de la force alors qu'elles se raccourcissent.
@@ -375,27 +376,27 @@ Dans le cas d'une articulation où plusieurs muscles agissent simultanément ave
   $
     P_"Épaule" = arrow(M)_"Épaule" dot arrow(omega)_"Épaule" = 3.4 times 67 = #qty[227.8][W]
   $
-  C'est un effort de flexion concentrique, c'est-à-dire que les fléchisseurs du bras (#eg, grand pectoral, faisceau antérieur du deltoïde) produisent de la force musculaire pour générer un effort de flexion qui entraine le déplacement du bras dans cette même direction.
+  C'est un effort de flexion concentrique, c'est-à-dire que les fléchisseurs de l'épaule (#eg, grand pectoral, faisceau antérieur du deltoïde) produisent de la force musculaire pour générer un effort de flexion qui entraine le déplacement du bras dans cette même direction.
 
   Au coude, la puissance est de
   $
     P_"Coude" = arrow(M)_"Coude" dot arrow(omega)_"Coude" = -4.5 times 34 = #qty[-153][W]
   $
   C'est un effort de flexion excentrique.
-  Le biceps brachial et le brachial antérieur produisent un effort de flexion sur le coude; toutefois, cette force n'est pas suffisante pour déplacer l'avant-bras en flexion, car la vitesse de l'avant-bras est négative, ce qui implique que le coude s'étend.
+  Le biceps brachial et le brachial antérieur produisent un effort de flexion sur le coude; toutefois, cette force n'est pas suffisante pour déplacer l'avant-bras en flexion: la vitesse de l'avant-bras est négative, ce qui indique que le coude s'étend.
 ]
 
 
 
 == Dépense énergétique
-Le calcul de la dépense énergétique fait appel soit au théorème de l'énergie cinétique soit aux puissances articulaires.
+Le calcul de la dépense énergétique fait appel soit au théorème de l'énergie cinétique, soit aux puissances articulaires.
 Rappelons le théorème de l'énergie cinétique:
 #quote[
   La variation de l'énergie cinétique totale d'un système en mouvement est égale à la somme des travaux pour les déplacements élémentaires réels, de toutes les forces intérieures et extérieures appliquées aux points d'un système: $Delta E_"C" = W_F_"int" + W_F_"ext"$.
 ]
 
 Considérons deux forces extérieures: le poids ($arrow(W)$) et une force de contact ($arrow(F)_"c"$).
-Pour que la force de contact travaille, il faut que son point d'application ($arrow(r)_"c"$) se déplace (si le déplacement est nul, #ie $Delta arrow(r)_"c" = 0$, alors le travail est nul) c'est-à-dire qu'il doit y avoir glissement, ou que la surface de contact elle-même se déplace ou se déforme (par exemple, un trampoline).
+Pour que la force de contact travaille, il faut que son point d'application ($arrow(r)_"c"$) se déplace (si le déplacement est nul, #ie $Delta arrow(r)_"c" = 0$, alors le travail est nul), c'est-à-dire qu'il doit y avoir glissement, ou que la surface de contact elle-même se déplace ou se déforme (par exemple, un trampoline).
 Le travail des forces externes peut donc être défini par la somme du travail du poids et de celui de la force de contact:
 $
   W_arrow(F)_"ext" = W_arrow(W) + W_arrow(F)_"c"
@@ -435,7 +436,7 @@ $
 La différence tient à la position de la valeur absolue $abs("")$.
 La première formulation ($W_(2a)$) se lit comme l'intégrale, au cours du temps et du début à la fin du mouvement, de la valeur absolue de la somme des puissances articulaires.
 La seconde formulation ($W_(2b)$) prend la valeur absolue des puissances articulaires plutôt que la valeur absolue de la somme des puissances.
-Leur version discrétisée au cours du temps, donne :
+Leur version discrétisée au cours du temps donne :
 $
   W_(2a) approx sum_(t=t_i)^(t_(f-1)) abs(sum_k overline(P)_(k,t)) Delta t quad quad "et" quad quad
   W_(2b) approx sum_(t=t_i)^(t_(f-1)) sum_k abs(overline(P)_(k,t)) Delta t,
@@ -452,7 +453,7 @@ Nous allons tout d'abord présenter un exemple graphique pour bien comprendre le
   ],
 )<fig:power-work>
 
-Premièrement, en utilisant la première formulation ($W_(2a)$), la puissance au cours du temps de deux articulations a été calculée à partir de la vitesse angulaire et du couple articulaire (@fig:power-work A).
+Premièrement, en utilisant la première formulation ($W_(2a)$), on a calculé la puissance au cours du temps de deux articulations à partir de la vitesse angulaire et du couple articulaire (@fig:power-work A).
 L'étape suivante est de calculer la somme des puissances $sum_k P_k (t)$, soit additionner les deux courbes (@fig:power-work B, méthode 2a).
 Ensuite, on prend la valeur absolue de la somme des puissances à chaque instant $abs(sum_k P_k (t))$, c'est-à-dire que les sommes négatives deviennent positives (@fig:power-work C, méthode 2a).
 Il est enfin possible de calculer l'intégrale de cette somme (aire sous la courbe) en utilisant la méthode des trapèzes ou des rectangles par exemple (@fig:power-work D, méthode 2a).
@@ -460,9 +461,9 @@ Il est enfin possible de calculer l'intégrale de cette somme (aire sous la cour
 Dans cette formulation, l'aire positive d'une articulation et l'aire négative d'une autre peuvent se compenser.
 Cette compensation implique que l'énergie absorbée par le système lors d'un travail excentrique d'une articulation pourrait être réutilisée pour un travail positif d'une autre articulation.
 
-Ensuite, en utilisant la seconde formulation ($W_(2b)$), la même puissance au cours du temps de deux articulations a été calculée à partir de la vitesse angulaire et du couple articulaire (@fig:power-work A).
+Ensuite, en utilisant la seconde formulation ($W_(2b)$), on a calculé la même puissance au cours du temps de deux articulations à partir de la vitesse angulaire et du couple articulaire (@fig:power-work A).
 Lorsque les puissances articulaires (@fig:power-work A) sont obtenues par le produit de la vitesse angulaire d'une articulation par le couple développé, il faut prendre la valeur absolue des puissances ($abs(P_k (t))$) (@fig:power-work B, méthode 2b).
-Ainsi quel que soit le type de contraction (concentrique ou excentrique) on considère la puissance comme positive.
+Ainsi, quel que soit le type de contraction (concentrique ou excentrique), on considère la puissance comme positive.
 Lorsque l'on additionne les puissances absolues des différentes articulations, il n'y a pas de compensation entre les articulations comme dans la première formulation (@fig:power-work C, méthode 2b).
 Il est enfin possible de calculer l'intégrale de cette somme (aire sous la courbe) en utilisant la méthode des trapèzes ou des rectangles par exemple (@fig:power-work D, méthode 2b).
 
@@ -476,7 +477,7 @@ Cet encadrement reste approximatif : les cocontractions, invisibles dans le mome
 De plus, la dépense métabolique réelle est environ quatre fois plus grande que ce travail mécanique, puisque les trois quarts de l'énergie sont dissipés sous forme de chaleur.
 
 #interesting-note[
-  Afin de bien comprendre la différence entre les deux calculs de la dépense énergétique mécanique à partir des puissances articulaires, vous pouvez compléter le tableau ci-dessous.
+  Afin de bien comprendre la différence entre les deux calculs de la dépense énergétique mécanique à partir des puissances articulaires, vous pouvez compléter le @tab:energy-expenditure-joint-powers-exercise.
   On s'intéresse à un mouvement quelconque de l'épaule et du coude.
   Les aires élémentaires se calculent par la méthode des trapèzes (avec $Delta t = #qty[0.1][s]$), par exemple pour la méthode 2a :
   $
@@ -487,7 +488,7 @@ De plus, la dépense métabolique réelle est environ quatre fois plus grande qu
   #figure(
     include "media/tableau-puissances.typ",
     caption: [Calcul de la dépense énergétique à partir des puissances articulaires.],
-  )
+  )<tab:energy-expenditure-joint-powers-exercise>
 
 ]
 

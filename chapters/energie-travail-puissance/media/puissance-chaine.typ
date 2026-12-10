@@ -89,7 +89,7 @@
   content((x-chain + w + 0.6, y-mid), anchor: "west", box(width: (w - 0.25) * 1cm, align(left, text(
     size: 10pt,
     fill: ink,
-  )[Thermorégulation, co‑contractions…])))
+  )[Thermorégulation, cocontractions…])))
 
   // Chaîne de la puissance mécanique
   let n = stages.len()

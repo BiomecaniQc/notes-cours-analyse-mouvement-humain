@@ -15,7 +15,7 @@
 #see-handbook[Chapitre 4]
 
 Le corps humain peut être considéré comme un système de segments articulés; ce n'est pas un corps rigide ni un point.
-Son analyse en devient d'emblée plus complexe, car il faut connaitre la cinématique de chacun des segments ainsi que leur inertie pour pouvoir estimer leur contribution dans le geste.
+Son analyse en devient d'emblée plus complexe, car il faut connaitre la cinématique de chacun des segments ainsi que leur inertie pour pouvoir estimer leur contribution au geste.
 
 == Anthropométrie
 L'anthropométrie désigne toute technique de mesure des particularités dimensionnelles de l'être humain.
@@ -25,24 +25,24 @@ L'anthropométrie, aussi simple soit-elle, a son utilité dans de nombreux domai
 - suivi de la croissance des enfants en ayant des valeurs normalisées (moyennes et écarts-types obtenus sur une large population) de la taille et de la masse en fonction de l'âge;
 - ergonomie et design industriel pour mettre en place des postes de travail qui correspondent aux dimensions des personnes et ainsi diminuer la fatigue, augmenter la productivité et éviter les troubles musculosquelettiques;
 - plus largement, conception d'équipements, qu'ils soient sportifs ou de toute autre nature;
-- en orthopédie, des mesures sont prises sur des pièces osseuses lors de l'implantation de prothèses osseuses ou segmentaires;
-- en biomécanique, l'anthropométrie est indispensable aux calculs de la dynamique du mouvement.
+- en orthopédie, prise de mesures sur des pièces osseuses lors de l'implantation de prothèses osseuses ou segmentaires;
+- en biomécanique, calculs de la dynamique du mouvement, pour lesquels l'anthropométrie est indispensable.
 
 En biomécanique, l'anthropométrie a pour objectif de déterminer la #link("https://fr.wikipedia.org/wiki/Masse")[masse], la position des #link("https://fr.wikipedia.org/wiki/Barycentre_%28physique%29")[centres de masse] et les #link("https://fr.wikipedia.org/wiki/Moment_d%27inertie")[moments d'inertie] de chacun des segments, grandeurs que l'on appelle paramètres inertiels segmentaires.
 
 == Centre de masse
 En physique et en mécanique, le centre de masse (ou #link("https://fr.wikipedia.org/wiki/Barycentre_(physique)")[barycentre]) d'un solide est le centre des masses.
-C'est en quelque sorte le point d'équilibre d'un solide, le point que l'on trouve sans en connaitre le nom lorsqu'on s'amuse à mettre en équilibre sur son doigt un objet quelconque.
+C'est en quelque sorte le point d'équilibre d'un solide, le point que l'on trouve sans en connaitre le nom lorsqu'on s'amuse à mettre en équilibre sur son doigt un objet quelconque (@fig:balance-point-center-of-mass).
 Il est important de connaitre sa position, car c'est le point d'application du poids.
 Ce point est appelé également centre d'inertie et, dans notre cas (en biomécanique), il coïncide avec le centre de gravité.
-Nous emploierons donc indifféremment l'un ou l'autre de ces trois termes pour désigner la même entité.
+Nous emploierons donc indifféremment n'importe lequel de ces trois termes pour désigner la même entité.
 
 #figure(
   scaled-include(path("media/equilibre-barre.typ"), width: 70%),
   caption: [Le centre de masse est trouvé lorsque l'objet est en équilibre.],
-)
+)<fig:balance-point-center-of-mass>
 
-Si l'on a deux corps $1$ et $2$ de masses $m_1$ et $m_2$ et de positions $G_1$ et $G_2$ par rapport au point d'appui $O$, l'équilibre s'obtient quand: $m_1 arrow(O G_1) = - m_2 arrow(O G_2)$.
+Si l'on a deux corps $1$ et $2$ de masses $m_1$ et $m_2$ et de positions $G_1$ et $G_2$ par rapport au point d'appui $O$, l'équilibre s'obtient quand: $m_1 arrow(O G_1) = - m_2 arrow(O G_2)$ (@fig:barycenter-closer-to-heavy-side).
 La position du centre de masse $G$ du système se calcule alors comme une moyenne pondérée:
 $
   m arrow(O G) = m_1 arrow(O G_1) + m_2 arrow(O G_2),\ " avec" m = m_1 + m_2. \
@@ -50,12 +50,12 @@ $
 $
 
 où $frac(style: "horizontal", m_1, m)$ est appelé la masse relative du segment $1$, c'est-à-dire sa contribution à la masse totale ($m$).
-Par exemple, la cuisse représente environ 10% de la masse d'une personne.
+Par exemple, la cuisse représente environ $10%$ de la masse d'une personne.
 
 #figure(
   scaled-include(path("media/barycentre-levier.typ"), width: 70%),
   caption: [Le barycentre ou centre de masse est toujours plus proche de la partie lourde.],
-)
+)<fig:barycenter-closer-to-heavy-side>
 
 Le corps humain compte bien entendu plus de deux segments; on peut donc généraliser l'expression à $n$ segments:
 $
@@ -81,26 +81,26 @@ Cette expression se lit:
 ]
 
 Comme les segments ont davantage de masse musculaire proche de l'extrémité proximale, le centre de masse d'un segment est le plus souvent plus proche de l'extrémité proximale que de l'extrémité distale.
-On peut situer approximativement le centre de masse d'un segment sur l'axe longitudinal du segment un peu avant la moitié de sa longueur.
+On peut situer approximativement le centre de masse d'un segment sur l'axe longitudinal du segment un peu avant la moitié de sa longueur (@fig:segmental-centers-of-mass).
 
 #figure(
   scaled-include(path("media/centres-masse-segmentaires.typ"), width: 50%),
   caption: [Les centres de masse segmentaires sont à l'intérieur des segments et sont les points d'application du poids.],
-)
+)<fig:segmental-centers-of-mass>
 
 Ce qu'il faut retenir, c'est que la position du centre de masse du corps humain dépend de la position de chacun des segments, pondérée par sa masse.
 On comprend dès lors que le centre de masse se déplace en même temps que les segments.
 Si les centres de masse segmentaires se trouvent à l'intérieur des segments, le centre de masse du corps humain, lui, peut se situer hors du corps; c'est un point immatériel!
 En position anatomique de référence, le centre de masse se situe à l'intérieur de l'abdomen, légèrement sous le nombril (en avant de la deuxième vertèbre sacrée, S2).
-Il existe toutefois une différence entre les hommes et les femmes.
-Chez les hommes, qui ont plus de masse musculaire au niveau du thorax, le centre de masse se situe en moyenne à une hauteur correspondant à 57% de la taille.
-Chez les femmes, la valeur est plus proche de 55%, en raison d'une morphologie différente, avec des masses plus importantes au niveau du bassin et des cuisses.
+Il existe toutefois une différence entre les hommes et les femmes (@fig:center-of-mass-male-female).
+Chez les hommes, qui ont plus de masse musculaire au niveau du thorax, le centre de masse se situe en moyenne à une hauteur correspondant à $57%$ de la taille.
+Chez les femmes, la valeur est plus proche de $55%$, en raison d'une morphologie différente, avec des masses plus importantes au niveau du bassin et des cuisses.
 Ces positions sont bien entendu variables selon les sujets.
 
 #figure(
   scaled-include(path("media/centre-masse-homme-femme.typ"), width: 95%),
   caption: [Position moyenne du centre de masse en position anatomique de référence.],
-)
+)<fig:center-of-mass-male-female>
 
 == Modèles anthropométriques
 <sec:modeles-anthrometriques>
@@ -137,7 +137,7 @@ Les formes irrégulières des segments sont modélisées par des formes géomét
 Ils nécessitent de nombreuses mesures anthropométriques (242 pour le modèle de Hatze), dont des longueurs, des profondeurs, des largeurs et des périmètres.
 
 
-Il est important de noter dans la table de Winter que le segment tête-cou-tronc représente presque 60% de la masse totale.
+Il est important de noter dans la table de Winter que le segment tête-cou-tronc représente presque $60%$ de la masse totale.
 Ainsi, tous les mouvements qui mettent en jeu le tronc avec de grandes accélérations vont nécessiter de grandes forces.
 Par exemple, pelleter de la neige fraiche peut entrainer des maux de dos: pensant que la neige est légère, on adopte parfois un rythme trop soutenu, sans penser qu'à chaque mouvement on accélère toute la masse de son tronc, bien plus lourd que la neige.
 
@@ -177,11 +177,11 @@ En utilisant la table de Winter et un modèle à trois segments (membres supéri
 Il faut tout d'abord placer les centres articulaires: la hanche et l'épaule pour le segment tête-cou-tronc, l'épaule et le poignet pour les membres supérieurs et la hanche et la cheville pour les membres inférieurs.
 Pour éviter des confusions entre les extrémités proximales et distales, il est préférable de dessiner les vecteurs segments orientés (flèche) vers l'extrémité distale.
 Une fois les centres de masse segmentaires placés comme dans l'exemple précédent, on mesure leurs coordonnées.
-On va utiliser le tableau suivant pour estimer la position du centre de masse du corps de la trampoliniste.
+On va utiliser le @tab:trampolinist-center-of-mass-calculation pour estimer la position du centre de masse du corps de la trampoliniste.
 
 #{
-  figure(
-    caption: [Exemple de calcul de la position du centre de masse du corps],
+  [#figure(
+    caption: [Exemple de calcul de la position du centre de masse du corps.],
     align(center)[#table(
         columns: 9,
         fill: (x, y) => {
@@ -192,16 +192,15 @@ On va utiliser le tableau suivant pour estimer la position du centre de masse du
         align: horizon,
         inset: 6pt,
         table.cell(rowspan: 2)[Segment],
-        [Longueur \ $(#unit[mm])$],
-        [Position \ relative du CM],
-        [Distance $(#unit[mm])$],
-        table.cell(colspan: 2, [Position du centre \ de masse
-          \ $(#unit[mm])$]),
-        [Masse relative],
-        // [$m_k / m arrow(O G_k)$],
-        // [],
-        table.cell(colspan: 2, [Contribution au centre de masse
-          \ $(#unit[mm])$]),
+        [Longueur\ $(#unit[mm])$],
+        [Position\ relative\ du CM],
+        [Distance\ $(#unit[mm])$],
+        table.cell(colspan: 2, [Position du\ centre de\ masse\ $(#unit[mm])$]),
+        [Masse\ relative],
+        table.cell(
+          colspan: 2,
+          [Contribution\ au centre de masse\ $(#unit[mm])$],
+        ),
 
         table.cell(fill: table-header-color)[$l$],
         table.cell(fill: table-header-color)[$r$],
@@ -215,33 +214,43 @@ On va utiliser le tableau suivant pour estimer la position du centre de masse du
         table.cell(fill: table-header-color)[$m_k / m O G_y$],
 
         [MI],
-        [57],
-        [0.447],
-        [25.5],
-        [48],
-        [29],
+        [$57$],
+        [$0.447$],
+        [$25.5$],
+        [$48$],
+        [$29$],
         [$2 times 0.161$],
-        [15.5],
-        [9.3],
-        [TT], [39], [0.66], [25.7], [95], [19], [0.578], [54.9], [11.0],
-        [MS],
-        [36.5],
-        [0.53],
-        [19.3],
-        [123],
-        [34.5],
-        [$2 times 0.05$],
-        [12.3],
-        [3.5],
+        [$15.5$],
+        [$9.3$],
 
-        table.cell(colspan: 5, stroke: none, []),
-        table.cell(colspan: 2, stroke: none)[
+        [TT],
+        [$39$],
+        [$0.66$],
+        [$25.7$],
+        [$95$],
+        [$19$],
+        [$0.578$],
+        [$54.9$],
+        [$11.0$],
+
+        [MS],
+        [$36.5$],
+        [$0.53$],
+        [$19.3$],
+        [$123$],
+        [$34.5$],
+        [$2 times 0.05$],
+        [$12.3$],
+        [$3.5$],
+
+        table.cell(colspan: 4, stroke: none, []),
+        table.cell(colspan: 3, stroke: none)[
           $ arrow(O G) = sum_(k=1)^n m_k / m arrow(O G_k) $],
-        [*82.7*],
-        [*23.8*],
+        [$bold(82.7)$],
+        [$bold(23.8)$],
       )
     ],
-  )
+  )<tab:trampolinist-center-of-mass-calculation>]
 }
 
 Chaque segment contribue à la position globale du centre de masse en fonction de sa position et de sa masse.
@@ -249,11 +258,12 @@ On multiplie la masse relative de chaque segment par la position de son centre d
 La somme des contributions de chaque segment donne la position du centre de masse.
 Dans cet exemple, on remarque qu'en prenant les extrémités du tronc, le segment dessiné ne suit pas le tronc à cause de la lordose lombaire de la trampoliniste dans cette posture d'extension.
 Il serait plus précis d'utiliser un modèle qui segmente le tronc en plusieurs parties (#ie, pelvis, abdomen, thorax).
+La @fig:trampolinist-blank-template fournit une image vierge de la trampoliniste pour refaire ce calcul.
 
 #figure(
   trampoliniste-vierge(),
   caption: [Image vierge pour le calcul de la position du centre de masse de la trampoliniste (#qty[1.61][m], #qty[55][kg]).],
-)
+)<fig:trampolinist-blank-template>
 
 == Application à des performances sportives
 L'exercice précédent montre la méthode pour positionner le centre de masse global d'un sportif.
@@ -265,12 +275,12 @@ Lever les bras et le genou de la jambe libre élève le centre de masse, ce qui 
 
 === Saut en hauteur
 L'objectif en saut en hauteur est de franchir une barre horizontale la plus haute possible à partir d'une course d'élan et d'une impulsion sur un pied.
-Parmi les techniques apparues au cours des années (#eg, ciseaux, rouleau ventral, rouleau costal et _fosbury flop_), seul le _fosbury flop_ est encore utilisé en compétition.
+Parmi les techniques apparues au cours des années (#eg, ciseaux, rouleau ventral, rouleau costal et fosbury), seul le fosbury est encore utilisé en compétition.
 Les autres techniques, comme les ciseaux, bien que moins performantes, présentent des avantages pédagogiques, car elles sont plus simples à acquérir et certainement moins dangereuses.
 Cette différence de performance s'explique par la distance entre le centre de masse de l'athlète et la barre lors du franchissement.
 
 Le record du monde actuel de la discipline est détenu par le Cubain Javier Sotomayor avec un saut à #qty[2.45][m] en 1993.
-Le record féminin est détenu par l'Ukrainienne Yaroslava Mahuchikh avec un saut à #qty[2.10][m] en 2024 en France lors du Meeing de Paris.
+Le record féminin est détenu par l'Ukrainienne Yaroslava Mahuchikh avec un saut à #qty[2.10][m] en 2024 en France lors du Meeting de Paris (@vid:womens-high-jump-world-record).
 
 Le saut en hauteur est un cas de chute libre avec obstacle où il faut maximiser la hauteur.
 La performance dépend de trois paramètres:
@@ -281,30 +291,30 @@ La performance dépend de trois paramètres:
 #video-figure(
   caption: [Record du monde féminin de saut en hauteur.],
   url: "https://www.youtube.com/watch?v=P4Gph2C2I94",
-)
+)<vid:womens-high-jump-world-record>
 
 Il faut également que l'apex de la trajectoire (#ie, son point le plus haut) se situe au niveau de la barre (dans le plan horizontal).
-Cette brève analyse du mouvement permet de montrer que la position du corps lors du franchissement est un facteur important de la performance pour minimiser la distance entre la barre et le centre de masse.
-Avec la technique des ciseaux, le centre de masse est loin de la barre; cette technique exige une vitesse de décollage plus grande que le rouleau ventral ou le _fosbury flop_.
+Cette brève analyse du mouvement permet de montrer que la position du corps lors du franchissement est un facteur important de la performance pour minimiser la distance entre la barre et le centre de masse (@fig:high-jump-techniques-center-of-mass).
+Avec la technique des ciseaux, le centre de masse est loin de la barre; cette technique exige une vitesse de décollage plus grande que le rouleau ventral ou le fosbury.
 Elle avait toutefois l'avantage de permettre une réception sur les pieds, dans le sable, à l'époque où les tapis de réception n'existaient pas.
-En _fosbury flop_, le centre de masse passe très près de la barre.
+En fosbury, le centre de masse passe très près de la barre.
 Ainsi, pour une même impulsion (#ie, les mêmes qualités physiques), la performance sera meilleure de plusieurs centimètres.
 
 #figure(
   scaled-include(path("media/techniques-saut-hauteur.typ"), width: 90%),
   caption: [Position du centre de masse selon plusieurs techniques de saut.],
-)
+)<fig:high-jump-techniques-center-of-mass>
 
 === Basketball --- soccer
-Le second exemple est l'entre-deux en basket ou la tête en soccer.
-Plus généralement, on se pose la question suivante: "comment toucher le plus haut possible avec sa main ou sa tête?"
+Le second exemple est l'entre-deux au basketball ou la tête en soccer.
+Plus généralement, on se pose la question suivante: "Comment toucher le plus haut possible avec sa main ou sa tête?"
 Le fait de lever les bras déplace la position du centre de masse vers le haut.
 Pour un sujet de #qty[1.70][m], un bras en flexion complète (#ie, dans le prolongement du corps) entraine une élévation du centre de masse d'environ #qty[3][cm], et deux bras, d'environ #qty[6][cm].
 La trajectoire du centre de masse en phase aérienne est déterminée au décollage.
 Quelles sont les conséquences de la posture?
-On voit qu'au sol (figure ci-dessous, A), selon la position des bras, le centre de masse est plus ou moins haut.
+On voit qu'au sol (@fig:raised-arms-reach-height A), selon la position des bras, le centre de masse est plus ou moins haut.
 Imaginons que les trois personnages sautent de la même façon, avec la même élévation du centre de masse, mais qu'ils n'adoptent pas la même posture au plus haut de leur trajectoire.
-En regardant la figure (B) ci-dessous, on remarque qu'en alignant les trois personnages par leur centre de masse, ils n'atteignent pas la même hauteur avec leur tête et leur main.
+En regardant la @fig:raised-arms-reach-height (B), on remarque qu'en alignant les trois personnages par leur centre de masse, ils n'atteignent pas la même hauteur avec leur tête et leur main.
 Garder les bras le long du corps permet d'atteindre plus haut avec la tête; abaisser un bras permet de toucher plus haut avec la main qu'avec les deux bras en l'air et, ainsi, de gagner un entre-deux.
 
 #figure(
@@ -314,7 +324,7 @@ Garder les bras le long du corps permet d'atteindre plus haut avec la tête; aba
     A) Au sol, lever les bras élève le centre de masse.
     B) Centres de masse alignés : hauteur atteinte par la tête et par la main.
   ],
-)
+)<fig:raised-arms-reach-height>
 
 == Moment d'inertie
 === Notion
@@ -322,18 +332,18 @@ Le moment d'inertie quantifie la résistance d'un corps soumis à une mise en ro
 C'est l'analogue de la masse inertielle qui, elle, mesure la résistance d'un corps soumis à une accélération linéaire.
 Son expression est $I_O = m d^2$.
 Le moment d'inertie calculé au point $O$ est égal à la masse ($m$) multipliée par la distance ($d$) au *carré*.
-La notion du centre de rotation est importante.
+La notion de centre de rotation est importante.
 Dès qu'on calcule des paramètres en rotation, il faut donner le centre de rotation.
 Pour connaitre le moment d'inertie d'un objet, il faudrait être capable de calculer celui de chacun de ses points matériels, puis d'en faire la somme.
 
 #interesting-note[
   Le moment d'inertie d'un marteau est-il différent si on le calcule par rapport au bout du manche ou au niveau de la tête?
-  En d'autres termes, est-il plus facile de mettre en rotation un marteau en le tenant par le manche ou par la tête?
+  En d'autres termes, est-il plus facile de mettre en rotation un marteau en le tenant par le manche ou par la tête (@fig:hammer-moment-of-inertia)?
 
   #figure(
     scaled-include(path("media/marteau-inertie.typ"), width: 70%),
     caption: [Le moment d'inertie du marteau n'est pas le même selon qu'on le prend par le manche ($O_1$) ou par la tête ($O_2$).],
-  )
+  )<fig:hammer-moment-of-inertia>
 
   $
     "Inertie en" O_j = I_O_j = m_1 d_1^2 + m_2 d_2^2 + ... + m_15 d_15^2
@@ -364,7 +374,7 @@ L'Homme est en général plus large qu'épais!
   scaled-include(path("media/moments-inertie-postures.typ"), width: 75%),
   caption: [
     Moments d'inertie calculés par rapport au centre de masse pour diverses postures.
-    En haut : axe transversal (droit, carpé, groupé).
+    En haut : axe transversal (droit, droit avec les bras levés dans le prolongement du corps, carpé, groupé).
     En bas : axe longitudinal (bras le long du corps, bras écartés) et axe antéropostérieur.
   ],
 )<fig:inertia-moment-of-human>

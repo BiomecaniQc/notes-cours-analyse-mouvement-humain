@@ -15,10 +15,6 @@
   chapter-on-same-page: config.chapter-on-same-page,
 )
 
-#todo[
-  - Corriger le français de façon générale
-]
-
 #outlines()
 
 #for chapter in config.at("chapters-to-include", default: ()) {

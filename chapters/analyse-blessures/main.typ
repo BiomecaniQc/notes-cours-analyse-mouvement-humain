@@ -28,7 +28,7 @@ Par exemple, les personnes qui manquent de souplesse au niveau des ischiojambier
 Après toute blessure, il faut s'assurer que la zone blessée a récupéré en grande partie ses capacités fonctionnelles; sinon, des mécanismes de protection et de compensation vont se mettre en place et, après quelque temps, causer d'autres blessures.
 Le professeur d'éducation physique doit s'assurer que l'élève a bien récupéré ses qualités physiques ou doit lui proposer des exercices spécifiques.
 
-=== Début de séances et nouvelles activités
+=== Débuts de séance et nouvelles activités
 Le troisième facteur de risque cité est le début de la séance.
 L'échauffement ne doit pas être négligé, car il permet de se mettre en condition, physiologiquement et psychologiquement, pour l'activité.
 En plus d'amener les muscles à une bonne température pour un travail mécanique efficace et sécuritaire, il rend l'élève attentif à ce qu'il fait.
@@ -62,10 +62,10 @@ Toutefois, il ne faut pas que la prise de force augmente exagérément la masse 
 
 == Blessures ostéoarticulaires
 Les connaissances en anatomie fonctionnelle permettent de comprendre les causes de certaines blessures ostéoarticulaires.
-Chaque articulation assure une fonction motrice par rapport à un ensemble de muscles, ligaments et autres structures anatomiques.
+Chaque articulation assure une fonction motrice grâce à un ensemble de muscles, ligaments et autres structures anatomiques.
 Toutes présentent des faiblesses selon certaines amplitudes ou degrés de liberté.
 Ce type de blessures est souvent causé par une amplitude de mouvement excessive avec des efforts importants.
-Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer une déchirure musculaire, une entorse ou une fracture.
+Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer une déchirure musculaire, une entorse ou une fracture (@tab:joint-injury-structures).
 
 #figure(
   caption: [Exemples de structures blessées selon les degrés de liberté articulaires.],
@@ -83,7 +83,7 @@ Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer 
       [coude en hyperextension], [olécrane],
     )
   ],
-)
+)<tab:joint-injury-structures>
 
 Les ligaments ont une certaine élasticité avec un comportement quasi linéaire.
 Toutefois, une déformation trop importante va causer des microdéchirures, jusqu'à la rupture.
@@ -102,13 +102,13 @@ Un premier aspect sur lequel l'enseignant d'éducation physique et de santé peu
 Dès que le haut du dos s'arrondit vers l'avant (en position debout ou assise), la force de compression augmente entre les vertèbres lombaires à cause du moment du poids du thorax.
 Par contre, une position assise, dos arrondi et penché vers l'arrière, réduit cette force de compression.
 
-Selon un autre aspect, l'action de soulever une charge#footnote[N'hésitez pas à visiter ce site de l'IRSST #link("https://www.irsst.qc.ca/manutention/fr/accueil.html")] (#eg, un sac d'école, une boite de papier) peut entrainer des contraintes plus ou moins importantes sur le rachis lombaire en fonction de la technique utilisée.
-Dans la technique dite « stoop » (@fig:stoop-technique), les genoux restent tendus et le dos s'arrondit; deux phénomènes s'additionnent alors.
+Par ailleurs, l'action de soulever une charge#footnote[N'hésitez pas à visiter ce site de l'IRSST #link("https://www.irsst.qc.ca/manutention/fr/accueil.html")] (#eg, un sac d'école, une boite de papier) peut entrainer des contraintes plus ou moins importantes sur le rachis lombaire en fonction de la technique utilisée.
+Dans la technique dite "stoop" (@fig:stoop-technique), les genoux restent tendus et le dos s'arrondit; deux phénomènes s'additionnent alors.
 D'une part, la charge est loin du rachis (grand bras de levier $d$) : pour équilibrer son moment, les muscles érecteurs du rachis, dont le bras de levier est très court (environ #qty[5][cm]), doivent produire une force très importante, qui comprime fortement les disques intervertébraux.
 D'autre part, la flexion des vertèbres lombaires pince l'avant des disques : leur noyau, de consistance gélatineuse, est poussé vers l'arrière et étire la partie postérieure du disque.
 Répétée sous une forte compression, cette situation peut fissurer le disque jusqu'à la hernie discale.
 
-Ces contraintes sont réduites avec la technique « squat » : la personne fléchit les genoux, garde le dos droit et la charge le plus près possible de son corps.
+Ces contraintes sont réduites avec la technique "squat" : la personne fléchit les genoux, garde le dos droit et la charge le plus près possible de son corps.
 Le bras de levier $d$ diminue, et avec lui la force des érecteurs du rachis et la compression des disques; les vertèbres restent parallèles et le noyau reste centré.
 Les extenseurs des genoux sont alors davantage mis à contribution.
 
@@ -118,8 +118,8 @@ Les extenseurs des genoux sont alors davantage mis à contribution.
   scaled-include(path("media/levage-stoop-squat.typ"), width: 100%),
   caption: [
     Soulever une charge : bras de levier $d$ de la charge par rapport au rachis lombaire et, dans la loupe, forces sur le disque entre deux vertèbres lombaires.
-    En « stoop », le grand bras de levier impose une grande force aux érecteurs du rachis ($arrow(F)_m$, échelle réduite), donc une forte compression du disque; la flexion pince l'avant du disque et pousse son noyau vers l'arrière.
-    En « squat », la compression est plus faible et le disque reste parallèle.
+    En "stoop", le grand bras de levier impose une grande force aux érecteurs du rachis ($arrow(F)_m$, échelle réduite), donc une forte compression du disque; la flexion pince l'avant du disque et pousse son noyau vers l'arrière.
+    En "squat", la compression est plus faible et le disque reste parallèle.
   ],
 )<fig:stoop-technique>
 
@@ -129,36 +129,36 @@ Prenons l'exemple d'un poste de travail de bureautique (travail devant un ordina
 De nombreuses indications existent pour améliorer le confort et réduire le stress qui s'accumule au fil des heures, des jours et des années de travail:
 - les pieds doivent être en appui sur le sol pour éviter des contraintes sur le creux poplité et le genou;
 - la hauteur du clavier doit permettre de garder les coudes contre le corps et fléchis à un angle de #to-degree(90) afin de réduire les tensions dans les épaules et le haut du dos;
-- l'écran doit être placé à $50-75 #unit[cm]$ des yeux pour le confort visuel et le haut de l'écran doit correspondre approximativement à la hauteur des yeux;
+- l'écran doit être placé entre $50$ et $75$ #unit[cm] des yeux pour le confort visuel et le haut de l'écran doit correspondre approximativement à la hauteur des yeux;
 - l'écran doit être vertical ou légèrement incliné vers l'arrière pour limiter les tensions dans le cou.
 
 Le sac à dos pour écoliers est aussi une cause de maux de dos et de problèmes posturaux.
 Malgré l'avancée des technologies et l'apparition des livres électroniques, le sac des écoliers est toujours aussi lourd.
-Un tiers des enfants de 9 ans et la moitié des 13-16 ans se plaignent de maux de dos une fois par mois.
-Pour la moitié des écoliers, le sac est trop lourd; il peut représenter $20%$ de leur masse corporelle (environ #qty[9][kg]).
+Selon l'Ordre professionnel de la physiothérapie du Québec (OPPQ), près d'un adolescent sur trois aurait mal au dos, et le port inapproprié du sac serait l'une des causes.
+Un sac trop lourd peut représenter jusqu'à $20%$ de la masse corporelle d'un écolier (environ #qty[9][kg]).
 Afin de conserver une certaine stabilité, la posture est modifiée avec notamment une flexion du tronc pour ne pas être déséquilibré vers l'arrière et l'élévation d'une scapula pour maintenir le sac sur une seule épaule.
 
-L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de conseils destinés aux enfants et aux parents pour le port du sac#footnote[#link("https://oppq.qc.ca/blogue/maux-de-dos-sac-a-dos/")]#todo(compact: true)[Lien remplacé (l'ancien PDF n'existe plus) : vérifier que les conseils ci-dessous correspondent au nouvel article.]:
-- masse (sac + contenu) inférieure à 10% de la masse corporelle;
-- dos rembourré;
-- des courroies rembourrées aux épaules, larges sur le dessus et plus étroites sous les bras;
-- largeur du dos;
-- multiples pochettes pour répartir le poids des objets;
-- une courroie à la taille, à la poitrine;
-- des courroies latérales pour stabiliser les objets.
+L'OPPQ propose des conseils destinés aux enfants et aux parents pour le choix et le port du sac#footnote[OPPQ, #link("https://oppq.qc.ca/blogue/maux-de-dos-sac-a-dos/")["Un sac à dos bien ajusté pour un dos en santé"].]:
+- une masse (sac et contenu) qui ne dépasse pas $10%$ à $15%$ de la masse corporelle, un repère plutôt qu'une limite stricte;
+- un dos rembourré, de la même largeur que le dos de l'enfant;
+- des bretelles larges sur les épaules et plus fines sous les bras, ajustées pour que le sac ne descende pas sur les fesses;
+- plusieurs compartiments pour bien répartir la charge;
+- la ceinture ventrale attachée, pour que la charge repose sur les hanches plutôt que sur les épaules;
+- un sac porté sur les deux épaules, jamais sur une seule ni en bandoulière;
+- un sac porté le moins longtemps possible et vidé régulièrement des objets inutiles.
 
-De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin.
+De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin (@fig:backpack-load-placement).
 Les objets pointus doivent être dirigés vers l'extérieur pour éviter les points de pression.
 
 #figure(
   scaled-include(path("media/sac-a-dos.typ"), width: 75%),
   caption: [Rangement du sac à dos : un objet lourd placé en haut et loin du dos a un grand bras de levier $d$ par rapport au rachis lombaire ; placé en bas et près du dos, son bras de levier est faible et le sac repose sur le bassin.],
-)
+)<fig:backpack-load-placement>
 
 Pour soulever un sac, il est préférable de se placer devant celui-ci et de le soulever par un mouvement de flexion-extension des genoux en gardant le dos droit.
 Une fois en position droite, on peut le placer sur les deux épaules.
 Il est vivement déconseillé de mettre son sac par un mouvement combiné d'extension-torsion avec des accélérations.
-Ensuite, on ajuste les courroies sur chaque épaule de telle sorte que le bas du sac se situe à $5-10 #unit[cm]$ sous la taille, pour reposer sur le bassin sans descendre sous les fesses, afin de ne pas gêner la locomotion.
+Ensuite, on ajuste les courroies sur chaque épaule de telle sorte que le bas du sac se situe de $5$ à $10$ #unit[cm] sous la taille, pour reposer sur le bassin sans descendre sous les fesses, afin de ne pas gêner la locomotion.
 Le sac ne doit pas ballotter et doit s'appuyer le long du dos pour répartir les pressions.
 
 === Alignement du pied
@@ -177,6 +177,6 @@ Lors d'un alignement normal du pied, la chaussure a tendance à être usée au n
 Un pied en pronation aura tendance à user davantage le bord interne de la chaussure tandis qu'un pied en supination usera le bord externe.
 Souvent, l'usure des chaussures accentue les problèmes.
 
-Les conséquences classiques d'un pied en pronation sont la rotation médiale de la jambe et de la cuisse, qui entraine une posture en #link("https://fr.wikipedia.org/wiki/Genou_valgum")[genoux valgus].
+Les conséquences classiques d'un pied en pronation sont la rotation médiale de la jambe et de la cuisse, qui entraine une posture en #link("https://fr.wikipedia.org/wiki/Genou_valgum")[genu valgum].
 Par conséquent, le bassin va avoir tendance à pivoter vers l'avant (antéversion), ce qui augmente la lordose lombaire et les forces de compression au niveau de ces vertèbres.
-Au contraire, les pieds en supination vont entrainer successivement la rotation latérale de la jambe et de la cuisse, une posture en #link("https://fr.wikipedia.org/wiki/Genu_varum")[genoux varus] et un bassin en rétroversion avec l'aplatissement de la lordose lombaire.
+Au contraire, les pieds en supination vont entrainer successivement la rotation latérale de la jambe et de la cuisse, une posture en #link("https://fr.wikipedia.org/wiki/Genu_varum")[genu varum] et un bassin en rétroversion avec l'aplatissement de la lordose lombaire.

@@ -80,8 +80,7 @@
     MultipleChoiceAnswer([#qty[11][m/s]]),
     MultipleChoiceAnswer([#qty[1][m/s]], is-right: true),
   ),
-  extra-content-to-answer: [Le ballon avance et il y aura une faute.#todo[Vérifier la faute : selon la loi 11.7 de World Rugby, c'est la direction du ballon à la sortie des mains qui compte (passe vers l'arrière par rapport au joueur).
-      Le ballon peut donc avancer par rapport au sol sans qu'il y ait faute.]],
+  extra-content-to-answer: [Le ballon avance (par rapport au sol) même s'il est lancé vers l'arrière (par rapport au joueur).],
   answer-in-bold: show-answers,
 )
 
@@ -110,13 +109,13 @@
     MultipleChoiceAnswer([vert]),
     MultipleChoiceAnswer([jaune]),
   ),
-  extra-content-to-answer: [Le poids est une force verticale dirigée vers le bas],
+  extra-content-to-answer: [Le poids est une force verticale dirigée vers le bas.],
   answer-in-bold: show-answers,
 )
 
 #multiple-choice(
   [
-    Quelle est la _norme_ du vecteur résultant (jaune), sachant que la vitesse horizontale est de #qty[4][m/s] et la vitesse verticale, de #qty[3][m/s]
+    Quelle est la _norme_ du vecteur résultant (jaune), sachant que la vitesse horizontale est de #qty[4][m/s] et la vitesse verticale, de #qty[3][m/s]?
   ],
   (
     MultipleChoiceAnswer(qty[7][m/s]),
@@ -152,7 +151,7 @@
 
 #multiple-choice(
   [
-    Un athlète lance un poids à une vitesse d'éjection de #qty[12][m/s] et un angle de #to-degree(45).
+    Un athlète lance un poids à une vitesse d'éjection de #qty[12][m/s] et sous un angle de #to-degree(45).
     La vitesse horizontale du centre de masse du poids est
   ],
   (
@@ -160,7 +159,7 @@
     MultipleChoiceAnswer([croissante au cours du vol]),
     MultipleChoiceAnswer([égale à $cos(45) times 12$], is-right: true),
     MultipleChoiceAnswer([nulle]),
-    MultipleChoiceAnswer([égale à $sin(45) times 12$.]),
+    MultipleChoiceAnswer([égale à $sin(45) times 12$]),
   ),
   extra-content-to-answer: [
     - (a) puisque l’accélération horizontale est nulle, la vitesse est constante;
@@ -175,7 +174,7 @@
   ],
   (
     MultipleChoiceAnswer(
-      [deux objets de masse différente suivent la même trajectoire s'ils ont les mêmes conditions initiales],
+      [deux objets de masses différentes suivent la même trajectoire s'ils ont les mêmes conditions initiales],
       is-right: true,
     ),
     MultipleChoiceAnswer(
@@ -212,7 +211,7 @@
       [l'objet avance uniformément avec le temps ($x(t) = v t + x_i$)],
       is-right: true,
     ),
-    MultipleChoiceAnswer([l'accélération est positive.]),
+    MultipleChoiceAnswer([l'accélération est positive]),
   ),
   answer-in-bold: show-answers,
 )
@@ -320,7 +319,7 @@
 )
 
 #multiple-choice(
-  [Quels éléments sont vrais à propos de l'image],
+  [Quels éléments sont vrais à propos de l'image?],
   (
     MultipleChoiceAnswer(
       [le moment de la résistance calculé en $A$ tend à faire fléchir le coude],
@@ -342,12 +341,12 @@
   ),
   side-content: scaled-include(path("media/levier-biceps.typ"), width: 75%),
   side-width: 30%,
-  extra-content-to-answer: [- (e) Il s'agit d'un levier intermoteur],
+  extra-content-to-answer: [- (e) Il s'agit d'un levier intermoteur.],
   answer-in-bold: show-answers,
 )
 
 #multiple-choice(
-  [Quels éléments sont vrais à propos de l'image],
+  [Quels éléments sont vrais à propos de l'image?],
   (
     MultipleChoiceAnswer(
       [la quantité de mouvement du corps est la somme des quantités de mouvement de chacun des segments],
@@ -366,7 +365,7 @@
 )
 
 #multiple-choice(
-  [Quels éléments sont vrais concernant les moments calculés en $A$],
+  [Quels éléments sont vrais concernant les moments calculés en $A$?],
   (
     MultipleChoiceAnswer([le moment de F1 est supérieur au moment de F2]),
     MultipleChoiceAnswer([le moment de F3 est nul], is-right: true),
@@ -424,25 +423,26 @@
 #written-question(
   [
     Quelle est l'énergie cinétique d'un plongeur corps carpé qui se déplace avec les caractéristiques suivantes:
-    - vitesse angulaire: #qty[1.5][saltos / s]
-    - vitesse linéaire: #qty[4][m/s]
-    - masse: #qty[65][kg], moment d'inertie #qty[6][kg m^2]
+    - vitesse angulaire: #qty[1.5][saltos / s];
+    - vitesse linéaire: #qty[4][m/s];
+    - masse: #qty[65][kg], moment d'inertie #qty[6][kg m^2].
   ],
   [
     $
       E_"CR" & = 1 / 2 times 6  & times & (1.5 times 2pi)^2 & = & #qty[266.5][J] \
       E_"CT" & = 1 / 2 times 65 & times & (4)^2             & = & #qty[520][J]
     $
-    L’énergie cinétique du plongeur est de $266.5 + 520 = #qty[786.5][J]$
+    L’énergie cinétique du plongeur est de $266.5 + 520 = #qty[786.5][J]$.
   ],
   show-answer: show-answers,
 )
 
 #written-question(
   [
-    Quelle est l'énergie cinétique d'un cycliste roulant à #qty[40][km/h]? On suppose les caractéristiques suivantes:
-    - masse du vélo #qty[10][kg]
-    - masse du cycliste #qty[70][kg]
+    Quelle est l'énergie cinétique d'un cycliste roulant à #qty[40][km/h]?
+    On suppose les caractéristiques suivantes:
+    - masse du vélo #qty[10][kg];
+    - masse du cycliste #qty[70][kg].
   ],
   [
     $
@@ -478,8 +478,8 @@
 #written-question(
   [Pourquoi une contraction isométrique ne produit-elle pas de travail?],
   [
-    parce qu’il n’y a pas de déplacement.
-    Seule une force dont le point d’application se déplace travaille
+    Parce qu’il n’y a pas de déplacement.
+    Seule une force dont le point d’application se déplace travaille.
   ],
   show-answer: show-answers,
 )
@@ -508,7 +508,7 @@
     MultipleChoiceAnswer([un plus grand déplacement], is-right: true),
     MultipleChoiceAnswer([un plus petit déplacement]),
   ),
-  extra-content-to-answer: [Une force doit travailler pour transformer l'énergie],
+  extra-content-to-answer: [Une force doit travailler pour transformer l'énergie.],
   answer-in-bold: show-answers,
 )
 
@@ -589,7 +589,7 @@
 )
 
 #multiple-choice(
-  [Même question à l'arrêt sans vent],
+  [Même question à l'arrêt sans vent?],
   (
     MultipleChoiceAnswer([résistance de vague]),
     MultipleChoiceAnswer([résistance visqueuse]),
@@ -603,7 +603,7 @@
 )
 
 #multiple-choice(
-  [Même question à l'arrêt avec du vent],
+  [Même question à l'arrêt avec du vent?],
   (
     MultipleChoiceAnswer([résistance de vague]),
     MultipleChoiceAnswer([résistance visqueuse]),
@@ -614,13 +614,13 @@
       is-right: true,
     ),
   ),
-  extra-content-to-answer: [Si le kayak ne bouge pas et qu’il y a du vent, une force doit compenser la résistance aérodynamique],
+  extra-content-to-answer: [Si le kayak ne bouge pas et qu’il y a du vent, une force doit compenser la résistance aérodynamique.],
   answer-in-bold: show-answers,
 )
 
 #written-question(
   [Le kayakiste reste-t-il vraiment immobile?],
-  [Non, s’il n’y a pas de force qui compense la résistance aérodynamique],
+  [Non, s’il n’y a pas de force qui compense la résistance aérodynamique.],
   show-answer: show-answers,
 )
 
@@ -679,10 +679,10 @@
 #written-question(
   [
     Quelle est la résistance aérodynamique d'un cycliste les coudes posés en avant du guidon, sachant qu'il a les caractéristiques suivantes:
-    - masse = #qty[70][kg]
+    - masse = #qty[70][kg];
     - masse volumique de l'air = #qty[1.22][kg/m^3];
     - vitesse = #qty[12][m/s];
-    - aucun vent
+    - aucun vent.
   ],
   [
     $
@@ -715,7 +715,7 @@
       [enjeu sportif: situation d'égalité entre les concurrents],
     ),
     MultipleChoiceAnswer(
-      [enjeu médical: 75% des accidents à l'école se produisent en éducation physique],
+      [enjeu médical: $75%$ des accidents à l'école se produisent en éducation physique],
       is-right: true,
     ),
     MultipleChoiceAnswer([enjeu juridique: contentieux en cas d'accident]),
@@ -754,7 +754,7 @@
 )
 
 #multiple-choice(
-  [Quel casque peut subir plusieurs chocs],
+  [Quel casque peut subir plusieurs chocs?],
   (
     MultipleChoiceAnswer([vélo]),
     MultipleChoiceAnswer([moto]),
@@ -773,7 +773,7 @@
     MultipleChoiceAnswer([ventiler]),
     MultipleChoiceAnswer([rester en place]),
     MultipleChoiceAnswer([distribuer les forces]),
-    MultipleChoiceAnswer([amortir un unique choc.]),
+    MultipleChoiceAnswer([amortir un unique choc]),
   ),
   answer-in-bold: show-answers,
 )
@@ -815,7 +815,7 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Pour #blank un marqueur en trois dimensions, il faut que le marqueur soit vu par au moins #blank caméras qui sont #blank.
+    \[_Compléter le texte_\] Pour #blank un marqueur en trois dimensions, il faut que le marqueur soit vu par au moins #blank caméras qui sont #blank.
   ],
   [
     #set enum(numbering: "(a)")
@@ -829,7 +829,7 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Le cycle de marche comprend deux phases : la phase de #blank (de 0 à 60 % du cycle) et la phase d'oscillation.
+    \[_Compléter le texte_\] Le cycle de marche comprend deux phases : la phase de #blank (de $0$ à $60%$ du cycle) et la phase d'oscillation.
     La première se divise en trois périodes : la réception, l'#blank et la #blank.
     La seconde se divise en deux périodes : l'#blank et l'atteinte.
   ],
@@ -840,7 +840,7 @@
     + poussée
     + envol
   ],
-  extra-content-to-answer: emph[Le cycle de marche comprend deux phases : la phase de _support_ (de 0 à 60 % du cycle) et la phase d'oscillation.
+  extra-content-to-answer: emph[Le cycle de marche comprend deux phases : la phase de _support_ (de $0$ à $60%$ du cycle) et la phase d'oscillation.
     La première se divise en trois périodes : la réception, l'_appui intermédiaire_ et la _poussée_.
     La seconde se divise en deux périodes : l'_envol_ et l'atteinte.],
   show-answer: show-answers,
@@ -848,7 +848,7 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Avec la maturité (de l'enfant à 7 ans), la cadence de marche #blank, la longueur des pas augmente, la vitesse #blank, et l'écart entre les pieds par rapport à la largeur du bassin #blank.
+    \[_Compléter le texte_\] Avec la maturité (de l'enfant à 7 ans), la cadence de marche #blank, la longueur des pas augmente, la vitesse #blank, et l'écart entre les pieds par rapport à la largeur du bassin #blank.
   ],
   [
     #set enum(numbering: "(a)")
@@ -862,49 +862,48 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] La force #blank lors de la marche montre une succession de décélération puis #blank qui correspondent à la #blank et à la poussée.
+    \[_Compléter le texte_\] La force #blank lors de la marche montre une succession de décélération puis #blank qui correspondent à la #blank et à la poussée.
   ],
   [
     #set enum(numbering: "(a)")
     + horizontale
-    + accélération
+    + d'accélération
     + réception
   ],
-  extra-content-to-answer: emph[La force _horizontale_ lors de la marche montre une succession de décélération puis _accélération_ qui correspondent à la _réception_ et à la poussée.],
+  extra-content-to-answer: emph[La force _horizontale_ lors de la marche montre une succession de décélération puis _d'accélération_ qui correspondent à la _réception_ et à la poussée.],
   show-answer: show-answers,
 )
 
 #written-question(
   [
-    \[_compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.#todo[Question à revoir ou à retirer : les notes ne traitent pas des actions musculaires.
-      Au genou, ce sont surtout les extenseurs (quadriceps) qui travaillent lors de la réception; « flexion » est discutable.]
+    \[_Compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.
   ],
   [
     #set enum(numbering: "(a)")
-    + flexion
+    + extension
     + flexion plantaire
   ],
-  extra-content-to-answer: emph[Le genou et la cheville ont respectivement des actions musculaires principalement en _flexion_ et _flexion plantaire_.],
+  extra-content-to-answer: emph[Le genou et la cheville ont respectivement des actions musculaires principalement en _extension_ et _flexion plantaire_.],
   show-answer: show-answers,
 )
 
 #written-question(
   [
-    \[_compléter le texte_\] La course se caractérise par l'absence d'appui #blank et par des phases #blank représentant #blank$%$ de la durée du cycle.
+    \[_Compléter le texte_\] La course se caractérise par l'absence d'appui #blank et par des phases #blank représentant #blank$%$ de la durée du cycle.
   ],
   [
     #set enum(numbering: "(a)")
     + bipodal
     + aériennes
-    + $20-30$
+    + $20$ à $30$
   ],
-  extra-content-to-answer: emph[La course se caractérise par une l'absence d'appui _bipodal_ et par des phases _aériennes_ représentant _$20-30%$_ de la durée du cycle.],
+  extra-content-to-answer: emph[La course se caractérise par l'absence d'appui _bipodal_ et par des phases _aériennes_ représentant _$20$ à $30%$_ de la durée du cycle.],
   show-answer: show-answers,
 )
 
 #written-question(
   [
-    \[_compléter le texte_\] Les pics de force verticale lors de la marche atteignent environ #blank$%$ du poids alors que le pic passif lors de la course peut représenter #blank fois le poids du sujet.
+    \[_Compléter le texte_\] Les pics de force verticale lors de la marche atteignent environ #blank$%$ du poids alors que le pic passif lors de la course peut représenter #blank fois le poids du sujet.
   ],
   [
     #set enum(numbering: "(a)")
@@ -929,9 +928,9 @@
     MultipleChoiceAnswer([sont plus gros]),
   ),
   extra-content-to-answer: [
-    - (b) Les deux sont striés;
-    - (c) Ils produisent plus de force, car il y a plus de fibres en parallèle;
-    - (e) Ils ne sont pas forcément plus gros.
+    - (b) les deux sont striés;
+    - (c) ils produisent plus de force, car il y a plus de fibres en parallèle;
+    - (e) ils ne sont pas forcément plus gros.
   ],
   answer-in-bold: show-answers,
 )
@@ -945,9 +944,9 @@
   ),
   extra-content-to-answer: [
     - Aucune réponse n'est vraie;
-    - (a) Le muscle est trop raccourci pour générer sa force maximale;
-    - (b) Quelques ponts existent encore;
-    - (c) La contraction n'est pas forcément excentrique.
+    - (a) le muscle est trop raccourci pour générer sa force maximale;
+    - (b) quelques ponts existent encore;
+    - (c) la contraction n'est pas forcément excentrique.
   ],
   answer-in-bold: show-answers,
 )
@@ -969,12 +968,12 @@
     MultipleChoiceAnswer([que le muscle soit le plus raccourci possible]),
   ),
   extra-content-to-answer: [
-    - (a) Plus le bras de levier sera grand, plus le moment sera grand;
-    - (b) Une force musculaire plus grande est atteinte en excentrique;
-    - (c) Le muscle produira plus de force.
+    - (a) plus le bras de levier sera grand, plus le moment sera grand;
+    - (b) une force musculaire plus grande est atteinte en excentrique;
+    - (c) le muscle produira plus de force.
       Toutefois, un muscle très étiré peut également produire beaucoup de force;
-    - (d) Voir b;
-    - (e) Un muscle raccourci ne produit pas beaucoup de force.
+    - (d) voir b;
+    - (e) un muscle raccourci ne produit pas beaucoup de force.
   ],
   answer-in-bold: show-answers,
 )
@@ -986,13 +985,19 @@
       [la composante contractile représente la production de force par les ponts actomyosine],
       is-right: true,
     ),
-    MultipleChoiceAnswer([le tendon fait partie de la composante élastique parallèle]),
-    MultipleChoiceAnswer([la titine fait partie de la composante élastique série]),
+    MultipleChoiceAnswer(
+      [le tendon fait partie de la composante élastique parallèle],
+    ),
+    MultipleChoiceAnswer(
+      [la titine fait partie de la composante élastique série],
+    ),
     MultipleChoiceAnswer(
       [les tissus conjonctifs qui entourent les fibres (épimysium, périmysium, endomysium) sont représentés par la composante élastique parallèle],
       is-right: true,
     ),
-    MultipleChoiceAnswer([la composante élastique série ne représente que le tendon]),
+    MultipleChoiceAnswer(
+      [la composante élastique série ne représente que le tendon],
+    ),
   ),
   extra-content-to-answer: [
     - (b) le tendon est en série avec la composante contractile : il fait partie de la composante élastique série;

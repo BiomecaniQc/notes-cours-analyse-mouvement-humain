@@ -1,8 +1,8 @@
 #import "book-template/lib.typ": capitalize, generate-gender-mapping
 #import "config.typ": config
 
-#let ie = [_i.e._]
-#let eg = [_e.g._]
+#let ie = [c.-à-d.]
+#let eg = [p. ex.]
 
 #let Livre = [_Livre_]
 

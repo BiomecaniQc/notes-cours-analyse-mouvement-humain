@@ -36,6 +36,7 @@ Les points marqués **✔ confirmé** ont été recoupés (deux réviseurs indé
 (La mémoire de Claude ne suit pas d'un ordinateur à l'autre : ces conventions font foi.)
 
 - *Français* : orthographe rectifiée 1990, usage québécois/OQLF ; corriger les fautes et les tournures maladroites sans restructurer. Ne pas toucher aux maths, étiquettes, `@ref`, URL, `#qty`, macros ni commentaires. L'espace fine avant « : ; ? ! » est ajoutée automatiquement par le gabarit : ne pas l'écrire à la main.
+- *Typographie (décidée le 2026-12-10)* : « c.-à-d. » / « p. ex. » via `#ie` / `#eg`; point final à toutes les légendes; pourcentages en mode math (`$10%$`); intervalles écrits avec « à » (`$15$ à $40$`, `$70$ à $80%$`, `$50$ à $75$ #unit[cm]`), jamais avec un trait d'union en mode math (rendu comme un signe moins); point décimal, nombres de tableaux en mode math (`[$0.90$]`); « fosbury » (OQLF, minuscule, sans italique); réponses d'exercices en minuscule dans les listes, majuscule aux réponses rédigées; libellés du formulaire avec majuscule initiale (noms d'unités en minuscule); indice 0 = repère global, indice i = instant initial. Guillemets : écrire `"…"` dans les sources, le gabarit les rend en « » (ne pas taper « » à la main).
 - *Couleurs* : axes spatiaux x rouge, y vert, z bleu (y compris repères locaux) ; axes de graphiques de données neutres (gris). Or = résultat, somme ou grandeur clé de la figure. Catégories : bleu, puis `palette.purple`, puis `palette.orange`. Rouge/vert avec un autre sens seulement dans les figures sans axes spatiaux. Forces musculaires toujours rouges. Pivots/points d'appui `palette.dark`. Lignes de projection de la couleur de la coordonnée lue. Tracés intermédiaires sur photos en orange. Si une légende ou le texte nomme une couleur, la changer avec la figure. Surveiller le contraste entre éléments voisins.
 - *Figures* : CeTZ 0.4.1, unités avec `#qty`/`#unit`, couleurs via `palette`. Brancher toute nouvelle figure dans `main.typ` tout de suite pour l'aperçu.
 - *Compilation* : `typst compile main.typ --input config=configs/EPS230.toml` (idem KIN2101). Pour quelques chapitres, copier la config en `configs/_x.local.toml` en réduisant `chapters-to-include`, puis la supprimer.
@@ -43,6 +44,94 @@ Les points marqués **✔ confirmé** ont été recoupés (deux réviseurs indé
 - *Questions à l'auteur* : par sondage (outil de questions à choix), avec toujours une option « Passer » pour chaque question. Présenter d'abord les points avec leurs liens cliquables (ligne ici + source) dans un message séparé, puis lancer le sondage au tour suivant : la fenêtre du sondage masque le texte du même tour. Une question par point : ne jamais fusionner des points distincts dans une même question (seulement des sous-parties étroitement liées); plusieurs sondages si plus de 4 points.
 - *Mise en forme* : une phrase par ligne dans les sources Typst (texte, légendes, corps des `#todo`, lignes de suite indentées).
 - *Revue de fond* : proposer, ne pas trancher seul; les réponses d'exercices et la physique discutable [S] demandent le jugement de l'auteur. Ne corriger qu'après accord.
+
+## Renvois aux figures (2026-12-10)
+
+`#todo` de `main.typ` « S'assurer que toutes les figures sont référencées dans le texte » : **fait**.
+Les 147 figures du document (images, tableaux et vidéos) ont maintenant une étiquette (`fig:`, `tab:`, `vid:`, noms anglais en kebab-case) et au moins un renvoi dans le texte (pas dans leur propre légende).
+Méthode : surtout des transformations de phrases d'introduction (« la figure ci-dessous » → « la @fig:… ») ou des renvois « (@fig:…) » en fin de phrase.
+Les figures écrites en mode code (`figure(` dans `#{…}`) sont enveloppées en `[#figure(...)<tab:…>]` pour accepter une étiquette.
+Vérification : `typst query main.typ figure` comparé à `typst query main.typ ref` (aucune figure sans renvoi), compilation sans erreur ni avertissement pour default, EPS230 et KIN2101.
+
+Phrases ajoutées (relues et confirmées par l'auteur le 2026-12-10) :
+- [x] cinetique-translation, sous « Résumé des paramètres cinétiques » : « Le @tab:kinetic-parameters-summary résume les paramètres cinématiques, inertiels et cinétiques en translation et en rotation. »
+- [x] geometrie-des-masses : « La @fig:trampolinist-blank-template fournit une image vierge de la trampoliniste pour refaire ce calcul. »
+- [x] newton-introduction : « La @vid:motion-conservation-microgravity illustre la conservation du mouvement en microgravité. »
+- [x] situations-pedagogiques : « Des éducatifs comme le saut de main, une rotation avant qui prépare au salto avant, permettent de travailler cette rotation (@vid:handspring-progressions). »
+
+## Seconde passe de français (2026-12-10)
+
+Dernier `#todo` de `main.typ` (« Corriger le français de façon générale »), seconde passe.
+Six relecteurs (sous-agents) ont relu tous les chapitres et le texte des figures : environ 160 corrections sûres appliquées directement (orthographe, accords, ponctuation, typographie, tournures maladroites évidentes); voir `git diff`.
+Note : l'espace tapée avant « : » est sans effet (la règle `show regex("\\s*\\:")` du gabarit l'absorbe).
+« traînée » ne subsiste que dans des commentaires de code (frottements/media).
+
+Points à trancher par l'auteur (sondage, tous traités le 2026-12-10) :
+
+*Conventions globales*
+- [x] F1. `#ie`/`#eg` affichent « _i.e._ »/« _e.g._ » ([common/variables.typ:4](common/variables.typ#L4)) : passer à « c.-à-d. »/« p. ex. » (préférence OQLF)? — fait : macros changées dans common/variables.typ.
+- [x] F2. Point final des légendes : certaines en ont, d'autres non (cinetique-translation, reperes-et-vecteurs, tableaux) : uniformiser avec ou sans? — fait : point final ajouté à 26 légendes.
+- [x] F3. Pourcentages : « 10% » en texte brut, « $10%$ », « 60 % » coexistent (geometrie-des-masses, analyse-blessures…) : quelle forme partout? — fait : forme $10%$ (geometrie-des-masses, exercices).
+- [x] F4. « fosbury flop » : _Fosbury flop_ (déjà corrigé dans situations-pedagogiques), _fosbury flop_ ([geometrie-des-masses:291](chapters/geometrie-des-masses/main.typ#L291), [introduction:87](chapters/introduction/main.typ#L87)), « Fosbury flop » (figure) : quelle forme? — fait : « fosbury » partout, sans italique; étiquette de figure « Fosbury ».
+- [x] F5. Séparateur décimal : « $1.0$ » vs « 0,90 - 0,95 » ([frottements:432](chapters/frottements/main.typ#L432)) : uniformiser? — fait : point décimal partout, nombres de tableaux en mode math (tableau des densités, tableau de la trampoliniste).
+- [x] F6. [formules:111](chapters/formules/main.typ#L111) : libellés en minuscule (« position », « vitesse ») puis avec majuscule (« Travail », « Puissance ») : uniformiser? — fait : majuscule initiale aux 20 libellés (noms d'unités des conversions laissés en minuscule).
+- [x] F7. Réponses des exercices : majuscule initiale ou non ([exercices:482](chapters/exercices/main.typ#L482) « parce qu'il n'y a pas… », listes « (b) Les deux sont striés »)? — fait : minuscule dans les listes de réponses, majuscule aux réponses rédigées hors liste.
+
+*Terminologie*
+- [x] F8. « football » → « soccer » (usage québécois) dans [chute-libre:162](chapters/chute-libre/main.typ#L162)? — rejeté : garder « football ».
+- [x] F9. « genoux valgus/varus » → « genu valgum/varum » dans [analyse-blessures:180](chapters/analyse-blessures/main.typ#L180)? — fait : « genu valgum » / « genu varum ».
+- [x] F10. « Fidès Éducation » ([informations-preliminaires:4](chapters/informations-preliminaires/main.typ#L4)) : l'éditeur s'écrit « Fides »? — fait : « Fides Éducation » (notice : Fides éducation, Anjou, 2011, ISBN 9782923989013).
+- [x] F11. « patrons de marche » ([frottements:141](chapters/frottements/main.typ#L141)) : garder (usuel au Québec) ou « schémas de marche »? — rejeté : garder « patrons de marche ».
+- [x] F12. « poteau » / « mât » pour le même objet ([situations-pedagogiques:193](chapters/situations-pedagogiques/main.typ#L193)) : lequel garder? — fait : « mât » aux deux endroits.
+- [x] F13. [exercices:866](chapters/exercices/main.typ#L866) « une succession de décélération puis #blank » → « de décélérations puis d'accélérations » (change la réponse attendue)? — fait par l'auteur.
+
+*Fond (physique ou logique)*
+- [x] F14. [la-biomecanique:132](chapters/la-biomecanique/main.typ#L132) : « Le poids est l'action qui s'exerce sur un corps immobile au voisinage de la Terre » : définition vague (→ « l'action de la pesanteur… »)? — fait : « l'action de la pesanteur (attraction terrestre) qui s'exerce sur un corps au voisinage de la Terre ».
+- [x] F15. [la-biomecanique:155](chapters/la-biomecanique/main.typ#L155) : « Cette équation montre que la gravité n'est pas la même… et qu'elle tourne sur elle-même » : $g = G M / R^2$ ne montre pas l'effet de la rotation. — fait : rotation déplacée dans une note de bas de page (diminue la gravité apparente).
+- [x] F16. [chute-libre:108](chapters/chute-libre/main.typ#L108) : « L'équation paramétrique… sans faire intervenir le temps » : c'est l'équation de la trajectoire (cartésienne). — fait : titre et phrase « Équation de la trajectoire ».
+- [x] F17. [chute-libre:109](chapters/chute-libre/main.typ#L109) : origine en $vec(x_0, y_0)$ alors qu'ailleurs la position initiale est $x_i, y_i$. — conservé : convention de l'auteur (indice 0 = repère global, indice i = instant initial), revérifiée le 2026-12-10 : aucun autre usage incohérent (L_0 = longueur optimale, d_0/t_0/V_0 = échantillons du tableau de Bolt).
+- [x] F18. [chute-libre:181](chapters/chute-libre/main.typ#L181) : « L'optimum théorique est proche de 40 à 42 degrés… » répète presque mot pour mot la ligne 151. — fait : ligne 181 raccourcie (« Comme nous l'avons vu, l'angle optimal… est inférieur à 45 degrés »).
+- [x] F19. [cinetique-translation:87](chapters/cinetique-translation/main.typ#L87) : « l'accélération a la même direction que la force appliquée » → « même direction et même sens que la résultante des forces »? — fait.
+- [x] F20. [frottements:21](chapters/frottements/main.typ#L21) : « force tangentielle (force dans la même direction que le déplacement) » → « (force parallèle à la surface de contact) »? — fait : « (parallèle à la surface de contact) ».
+- [x] F21. [frottements:408](chapters/frottements/main.typ#L408) : « de très faible densité, celle-ci produit une poussée d'Archimède assez importante » : la poussée dépend du volume immergé; c'est l'écart entre poussée et poids qui dépend de la densité. — fait.
+- [x] F22. [frottements:483](chapters/frottements/main.typ#L483) : combinaison « offrant moins de viscosité que la peau » → « moins de frottement »? — fait.
+- [x] F23. [energie-travail-puissance:18](chapters/energie-travail-puissance/main.typ#L18) : « Ce phénomène est appelé entropie » → « est lié à l'augmentation de l'entropie »? — fait.
+- [x] F24. [energie-travail-puissance:170](chapters/energie-travail-puissance/main.typ#L170) : « toutes les forces qui sont appliquées sur le système » → préciser « par l'environnement » (forces extérieures)? — fait.
+- [x] F25. [energie-travail-puissance:377](chapters/energie-travail-puissance/main.typ#L377) : « les fléchisseurs du bras » → « les fléchisseurs de l'épaule »? — fait.
+- [x] F26. [energie-travail-puissance:384](chapters/energie-travail-puissance/main.typ#L384) : « n'est pas suffisante… car la vitesse de l'avant-bras est négative » : lien causal inversé. — fait.
+- [x] F27. [introduction:31](chapters/introduction/main.typ#L31) : « En effet, l'enseignant ne pourra jamais départager… » ne découle pas de « rester en bonne santé ». — fait : « Par ailleurs, ».
+- [x] F28. [newton-introduction:47](chapters/newton-introduction/main.typ#L47) : « Soit un corps de masse $m$ constante, l'accélération subie… » : anacoluthe (si ce n'est pas une citation exacte). — conservé (citation).
+- [x] F29. [cinematique-rotation:169](chapters/cinematique-rotation/main.typ#L169) : « des repères visuels (#ie, de réception) » : sens peu clair. — fait.
+- [x] F30. [analyse-blessures:145](chapters/analyse-blessures/main.typ#L145) : « largeur du dos » (sac à dos) : peu clair (→ « dos suffisamment large »?). — fait.
+
+## Vérification de plagiat (2026-12-10)
+
+Méthode : provenance des 11 blocs `#quote` et recherche web de phrases distinctives (≈ 100 phrases, 4 à 7 par chapitre), avec comparaison aux pages liées.
+Limites : échantillon seulement (« aucune correspondance » ≠ preuve d'originalité); le manuel Allard, Dalleau, Begon et Blanchi (2011) n'est pas en ligne, donc les recoupements avec lui n'ont pas pu être vérifiés.
+Pour une vérification complète : outil institutionnel (Compilatio, Turnitin).
+Aucun long passage copié trouvé; les cas relevés sont des définitions courtes et des citations sans source.
+
+*Citations (`#quote`) sans source*
+- [x] P1. [newton-introduction:25](chapters/newton-introduction/main.typ#L25) 1re loi : texte de la traduction de Newton par Émilie du Châtelet (1756), via Wikipédia « Lois du mouvement de Newton ». — fait : source en note de bas de page.
+- [x] P2. [newton-introduction:46](chapters/newton-introduction/main.typ#L46) 2e loi : quasi mot pour mot de Wikipédia « Principe fondamental de la dynamique » (ancienne version). — fait : source en note de bas de page.
+- [x] P3. [newton-introduction:75](chapters/newton-introduction/main.typ#L75) 3e loi : mot pour mot de Wikipédia « Lois du mouvement de Newton » (énoncé moderne). — fait : source en note de bas de page.
+- [x] P4. [frottements:337](chapters/frottements/main.typ#L337) Archimède : quasi mot pour mot de Wikipédia « Poussée d'Archimède ». — fait : source en note de bas de page.
+- [x] P5. [reperes-et-vecteurs:142](chapters/reperes-et-vecteurs/main.typ#L142) Pythagore : quasi mot pour mot de Wikipédia « Théorème de Pythagore » (ancienne version). — fait : source en note de bas de page.
+- Les 6 autres citations (geometrie-des-masses, cinetique-translation, moment-cinetique, energie-travail-puissance) : aucune source trouvée en ligne.
+
+*Phrases de définition reprises sans guillemets*
+- [x] P6. [energie-travail-puissance:316](chapters/energie-travail-puissance/main.typ#L316) puissance = « produit d'une grandeur d'effort… par une grandeur de flux… » : quasi mot pour mot d'un document de l'académie de Versailles, mêmes exemples dans le même ordre, sans lien ni source. — fait : formulation conservée, source (académie de Versailles) en note de bas de page.
+- [x] P7. [marche-demarche:25](chapters/marche-demarche/main.typ#L25) définition du handicap : début mot pour mot de Wikipédia « Handicap », sans lien. — fait : reformulé.
+- [x] P8. [moment-force:10](chapters/moment-force/main.typ#L10) « l'aptitude d'une force à faire tourner un système mécanique autour d'un point donné qu'on nomme pivot » : mot pour mot de Wikipédia « Moment de force » (lien présent). — conservé : le lien vers l'article suffit.
+- [x] P9. [energie-travail-puissance:12](chapters/energie-travail-puissance/main.typ#L12) et [:14](chapters/energie-travail-puissance/main.typ#L14) définitions de la thermodynamique et de l'énergie : quasi mot pour mot de Wikipédia (lien présent pour la thermodynamique). — conservé (le lien suffit).
+- [x] P10. [frottements:162](chapters/frottements/main.typ#L162) définition de l'aérodynamique : quasi mot pour mot de Wikipédia « Aérodynamique » (lien l. 157). — conservé (le lien suffit).
+- [x] P11. [cinematique-translation:63](chapters/cinematique-translation/main.typ#L63) vitesse et [:204](chapters/cinematique-translation/main.typ#L204) accélération (répétée en [cinetique-translation:88](chapters/cinetique-translation/main.typ#L88)) : paraphrases très proches de Wikipédia. — conservé.
+- [x] P12. [geometrie-des-masses:21](chapters/geometrie-des-masses/main.typ#L21) définition de l'anthropométrie : paraphrase très proche de Wikipédia. — conservé.
+- [x] P13. [la-biomecanique:37](chapters/la-biomecanique/main.typ#L37) cinématique et [:133](chapters/la-biomecanique/main.typ#L133) point d'application du poids : paraphrases proches de Wikipédia (courtes). — conservé.
+- [x] P14. [informations-preliminaires:22](chapters/informations-preliminaires/main.typ#L22) « l'encyclopédie universelle, librement diffusable et disponible sur le Web » : fragment de la description de Wikipédia par elle-même (mineur). — conservé.
+
+*Hors plagiat, relevé en passant*
+- [x] P15. [analyse-blessures:141](chapters/analyse-blessures/main.typ#L141) conseils de l'OPPQ (source citée) : la liste ne correspond plus à l'article actuel (limite 10 à 15 %, pas de courroie de poitrine ni latérales, ajoute « ne jamais porter le sac sur une seule épaule »); la statistique de la l. 137 non plus. Confirme le `#todo` existant. — fait : liste reformulée d'après l'article actuel (titre « Un sac à dos bien ajusté pour un dos en santé »), statistique remplacée par celle de l'OPPQ, nom de l'ordre mis à jour; l'exemple « jusqu'à 20 % (9 kg) » reste sans source, conservé tel quel par l'auteur.
 
 ## Points en suspens d'une revue précédente (2026-12-03, à confirmer s'ils sont réglés)
 

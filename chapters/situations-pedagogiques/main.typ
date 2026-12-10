@@ -10,7 +10,7 @@ Il est alors tentant de s'en tenir à ce versant cinématique et de donner, en g
 Chaque phase du mouvement découle à la fois des actions faites durant celle-ci et de ce qui s'est passé dans la phase précédente.
 Il est alors plus intéressant et plus efficace de se concentrer sur "comment il faut faire" plutôt que sur "ce que doit être le résultat".
 
-Le tableau ci-dessous donne deux exemples simples.
+Le @tab:cause-vs-result-corrections donne deux exemples simples.
 
 #figure(caption: [Agir sur les causes plutôt que sur le résultat.], align(
   center,
@@ -29,7 +29,7 @@ Le tableau ci-dessous donne deux exemples simples.
       - Impulsion faible
       - Mauvaise technique de franchissement
     ])),
-    ["Abaisse ton corps \lors de la phase d'appel"],
+    ["Abaisse ton corps\ lors de la phase d'appel"],
 
     [Salto avant avec chute\ sur les fesses],
     [
@@ -44,24 +44,25 @@ Le tableau ci-dessous donne deux exemples simples.
 
     ["Cours plus vite"],
   )
-])
+])<tab:cause-vs-result-corrections>
 
 Lors de l'apprentissage du salto avant avec de jeunes élèves, la plupart d'entre eux tombent sur les fesses ou sur le dos à la réception.
 La cause première est le manque de #moment-cinetique.name pour compléter la rotation et avoir ensuite le temps de préparer la réception.
 Une façon rapide d'augmenter #moment-cinetique.le est de courir plus vite pour que le moment de la quantité de mouvement des segments distaux soit supérieur.
 Une autre raison est l'absence de repère visuel à la réception, ce qui oblige à faire de nombreuses répétitions avant de réussir à se réceptionner sur les pieds.
+Des éducatifs comme le saut de main, une rotation avant qui prépare au salto avant, permettent de travailler cette rotation (@vid:handspring-progressions).
 
 #video-figure(
   caption: [Exemple d'éducatifs pour le _saut de main_, une rotation avant qui prépare au salto avant.],
   url: "https://www.youtube.com/watch?v=96WU_77oRiM",
-)
+)<vid:handspring-progressions>
 
 == Le mouvement se conserve en l'absence de forces extérieures
 
 Que ce soit pour la rotation ou la translation en phase aérienne, la quantité de mouvement horizontale et #moment-cinetique.le se conservent, car aucune autre force que le poids --- force verticale uniquement qui ne génère pas de moment par rapport au centre de masse --- ni aucun moment de force ne cause d'accélération ou de décélération.
 Pour la translation, il faut alors prévoir les zones de réception en fonction des conditions d'éjection.
-Par exemple, en escalade (bloc), il faut prévoir que les élèves peuvent se repousser des murs et, après 2-3 mètres de chute, tomber encore plus loin de ceux-ci.
-Dans les activités acrobatiques, il faut également anticiper les erreurs que les élèves peuvent commettre (#eg, lâcher la barre fixe lors d'un balancé avant, saut très long en minitrampoline) et prévoir la quantité de tapis en conséquence.
+Par exemple, en escalade (bloc), il faut prévoir que les élèves peuvent se repousser des murs et, après 2 ou 3 mètres de chute, tomber encore plus loin de ceux-ci.
+Dans les activités acrobatiques, il faut également anticiper les erreurs que les élèves peuvent commettre (#eg, lâcher la barre fixe lors d'un balancé avant, saut très long en minitrampoline) et prévoir le nombre de tapis en conséquence.
 La conservation des rotations a son importance dans les consignes.
 Comme #moment-cinetique.le ne peut être créé#moment-cinetique.e que lors d'une phase de contact, l'enseignant doit axer sa consigne sur les actions à faire pour créer la rotation.
 
@@ -71,7 +72,7 @@ En application directe, il faut donner des projectiles (#eg, boulet pour le lanc
 D'une façon plus générale, il est important d'adapter les sports aux caractéristiques des élèves plutôt que de les contraindre à une prestation très médiocre dans un environnement normalisé, conçu pour la pratique d'athlètes d'élite.
 
 Ce principe est aussi à prendre en compte lorsque l'on donne des consignes sur la vitesse ou l'accélération recherchée dans un mouvement.
-Des mouvements de va-et-vient (#eg, musculation, pelletage de la neige, etc.) peuvent être très contraignants pour les articulations et la musculature si on recherche une cadence élevée, qui implique de fortes accélérations et, par conséquent, des forces musculaires importantes, même pour une faible charge.
+Des mouvements de va-et-vient (#eg, musculation, pelletage de la neige) peuvent être très contraignants pour les articulations et la musculature si on recherche une cadence élevée, qui implique de fortes accélérations et, par conséquent, des forces musculaires importantes, même pour une faible charge.
 Dans le cas du pelletage ou d'autres mouvements sportifs qui nécessitent de déplacer son corps, la masse, notamment celle du tronc, n'est pas à négliger.
 
 == L'accélération a la même direction que la force externe
@@ -79,7 +80,7 @@ Tout d'abord, il est important d'observer la direction des mouvements des élèv
 Des actions orientées dans une mauvaise direction ne sont pas efficaces et peuvent entrainer des contraintes articulaires lorsqu'il faut compenser l'instabilité due à ces mouvements parasites.
 Le second aspect concerne les consignes qui sont données aux élèves.
 Il faut, autant que possible, donner des informations sur la direction des actions.
-Comme les accélérations segmentaires et les forces de contact sont liées, il est souvent préférable de donner des consignes, imagées ou non, sur le geste et l'accélération recherchée plutôt que des consignes basées sur les efforts.
+Comme les accélérations segmentaires et les forces de contact sont liées, il est souvent préférable de donner des consignes, imagées ou non, sur le geste et l'accélération recherchés plutôt que des consignes basées sur les efforts.
 Prenons l'exemple d'un départ de sprint: la consigne "lance fort ton bras gauche et accélère ton tronc vers l'avant" devrait mieux fonctionner que "pousse fort dans tes jambes".
 Il faut aussi considérer la réciproque de ce principe: la force externe a la même direction que l'accélération.
 
@@ -99,9 +100,9 @@ Il sera également intéressant d'observer la phase de préappel pour voir si l'
 
 == La vitesse linéaire est tangente à la trajectoire
 Le sens commun n'est souvent pas le meilleur guide pour prédire à quel moment lâcher un objet en rotation.
-La vision et les sensations que l'on a lors d'un mouvement de rotation (#eg, au lancer de disque) fournissent de mauvaises informations, car le mouvement est trop rapide pour savoir véritablement à quel instant a eu lieu le lâcher, alors que le corps continue de tourner.
+La vision et les sensations que l'on a lors d'un mouvement de rotation (#eg, au lancer du disque) fournissent de mauvaises informations, car le mouvement est trop rapide pour savoir véritablement à quel instant a eu lieu le lâcher, alors que le corps continue de tourner.
 De plus, le corps ressent davantage les forces associées aux accélérations que la vitesse, qui détermine pourtant la trajectoire de l'objet.
-Or, dans un mouvement de rotation, cette force provient des l'accélération centripète.
+Or, dans un mouvement de rotation, cette force provient de l'accélération centripète.
 On pourrait trouver d'autres exemples dans les sports acrobatiques lors de mouvements de rotation (#eg, sortie salto arrière aux barres asymétriques) pour lesquels il est important d'apprendre l'instant du lâcher en travaillant sur la sensation de vitesse du corps.
 
 En anticipant que les élèves vont se fier à leurs sensations et en sachant que la vitesse est tangente à la trajectoire, on peut proposer des exercices, des consignes et des organisations matérielles sécuritaires et plus performantes.
@@ -125,7 +126,7 @@ Or, la trajectoire du centre de masse est fixée dès l'envol.
 Conséquemment, le reste du corps, dont la main placée au-dessus de la tête, monte d'autant, ce qui permet d'atteindre plus haut pour attraper le ballon.
 
 D'autres exemples en athlétisme illustrent parfaitement cette capacité à améliorer la performance en modifiant sa posture en phase aérienne.
-C'est le cas de la technique du _fosbury flop_ pour franchir une barre plus haute sans modifier la trajectoire de son centre de masse.
+C'est le cas de la technique du fosbury pour franchir une barre plus haute sans modifier la trajectoire de son centre de masse.
 Le simple fait que le centre de masse puisse passer plus près de la barre sans qu'aucun segment ne la fasse tomber permet de gagner quelques centimètres.
 Un autre exemple est le franchissement de haie, où la position du corps au-dessus de la haie (buste fermé sur la jambe de franchissement et évitement de la seconde jambe par un mouvement de circumduction) permet de ne pas trop élever le centre de masse par rapport à sa trajectoire en phase de course.
 La course de haies est donc davantage une course d'évitement que de franchissement, dans laquelle la technique est très importante pour ne pas perdre de temps lors des phases d'impulsion précédant le franchissement.
@@ -186,10 +187,10 @@ Lorsque l'on met en place du matériel, il faut s'assurer qu'il est en équilibr
 Dans l'eau, ce principe d'équilibre avec un moment résultant nul est mis en évidence lorsque le corps se met à tourner alors que le poids et la poussée d'Archimède sont de même norme.
 Tant que leurs points d'application ne sont pas alignés, le corps n'est pas en équilibre car il y a des moments.
 
-Alors, comment fait-on pour maintenir un "drapeau humain" comme les artistes de cirque?
+Alors, comment fait-on pour maintenir un "drapeau humain" comme les artistes de cirque (@vid:human-flag-guinness-record)?
 En effet, les points d'application du poids et des forces de contact font qu'il peut y avoir un moment résultant.
 Le poids est une force dirigée vers le bas.
-Il faut tout d'abord que la force appliquée par le poteau sur les mains soit dirigée vers le haut.
+Il faut tout d'abord que la force appliquée par le mât sur les mains soit dirigée vers le haut.
 Ensuite, il faut que la main du haut tire sur le mât et que celle du bas pousse.
 Ces deux forces créent un moment de force qui s'oppose au moment du poids et permet de conserver l'équilibre.
 C'est pourquoi les artistes ont les bras écartés: ainsi, les forces de contact produisent un plus grand moment de force.
@@ -197,7 +198,7 @@ C'est pourquoi les artistes ont les bras écartés: ainsi, les forces de contact
 #video-figure(
   caption: [Record Guinness du drapeau humain.],
   url: "https://www.youtube.com/watch?v=JmHtLycyIvQ",
-)
+)<vid:human-flag-guinness-record>
 
 == L'énergie dépend de la vitesse au carré, de la masse et de la hauteur
 En faisant appel à l'énergie potentielle de pesanteur et à l'énergie cinétique de translation, les paramètres qui ressortent sont la masse, la hauteur et la vitesse au carré.
@@ -205,7 +206,7 @@ Dans un souci de sécurité, il faut prévoir des zones de décélération suffi
 Il faut que les équipements de protection correspondent à la quantité d'énergie à dissiper.
 Comme les équipements sont souvent constitués de plusieurs matériaux simples ou composites, il est important de les choisir et de les tester en fonction de la masse des participants et de leur niveau de pratique.
 
-== Pour dissiper l'énergie il faut un déplacement ou une déformation
+== Pour dissiper l'énergie, il faut un déplacement ou une déformation
 L'énergie, qu'elle soit potentielle ou cinétique, doit être dissipée lors d'une chute, d'une réception ou d'un coup.
 Certaines structures du corps sont plus à même de dissiper cette énergie.
 Dans ce cadre, il est déconseillé de faire "travailler sa tête", car les forces appliquées au cerveau alors qu'il se déplace dans la boite crânienne peuvent mener à des commotions cérébrales.
@@ -216,7 +217,7 @@ Au lieu de se réceptionner en restant rigide avec une grande force d'impact qui
 Il faut apprendre aux élèves à la fois l'importance des équipements de protection et les techniques pour limiter des forces très importantes lors des chutes, qui pourraient être, à court ou à long terme, préjudiciables pour l'organisme.
 
 == La force maximale d'un muscle dépend de sa longueur, de sa vitesse de contraction et du type de contraction
-En plus du système de levier complexe qui existe entre les muscles et les os, les muscles ne sont pas des actionneurs (#eg, producteurs de force) simples.
+En plus du système de levier complexe qui existe entre les muscles et les os, les muscles ne sont pas des actionneurs (#ie, producteurs de force) simples.
 Ils ne produisent pas la même force dans toutes les conditions et rarement celle que l'on voudrait.
 Un muscle produit une force maximale à sa longueur optimale lorsque le chevauchement de l'actine et de la myosine permet le plus grand nombre de ponts actomyosine.
 Dès qu'on s'éloigne de cette position, le muscle est moins performant.
@@ -226,7 +227,7 @@ Le muscle ne peut pas non plus produire sa force maximale dès qu'il y a une vit
 En concentrique, la force diminue en fonction de la vitesse de mouvement jusqu'à devenir quasi nulle quand la vitesse est trop grande.
 Par contre, la force peut être plus élevée en excentrique (jusqu'à $150%$ de la force maximale isométrique).
 
-D'un point de vue pédagogique, il faut éviter des mouvements qui demandent une grande force en excentrique et des angles de grande amplitude, surtout en période de croissance.
+D'un point de vue pédagogique, il faut éviter les mouvements qui demandent une grande force en excentrique et des angles de grande amplitude, surtout en période de croissance.
 Ces mouvements, comme les sauts depuis un angle de genou très fermé, peuvent être éprouvants pour le système musculo-squelettique.
 En musculation, il y a une spécificité de l'entrainement, c'est-à-dire que l'on progresse principalement à l'angle et dans le type de régime (concentrique, isométrique ou excentrique) auxquels on travaille.
 
@@ -245,9 +246,9 @@ Dans les activités aquatiques, la propulsion est permise par la résistance de 
 Une nouvelle fois, c'est parce qu'il y a une force de frottement que le nageur ou le rameur peut avancer dans l'eau.
 
 == Les résistances aéro- et hydrodynamiques dépendent de la vitesse relative du fluide au carré et des surfaces
-Les résistances aérodynamiques et hydrodynamiques dépendent de paramètres sur lesquels il est difficile d'intervenir comme la masse volumique du fluide et d'autres sur lesquels on peut jouer en travaillant à la fois sur la posture et les équipements.
+Les résistances aérodynamiques et hydrodynamiques dépendent de paramètres sur lesquels il est difficile d'intervenir, comme la masse volumique du fluide, et d'autres sur lesquels on peut jouer en travaillant à la fois sur la posture et les équipements.
 Pour réduire ces frottements, il faut réduire la surface vue par l'écoulement (#ie, maitre-couple).
-On adoptera alors une posture allongée pour nager et, en vélo, une posture penchée vers l'avant, dos arrondi et coudes serrés.
+On adoptera alors une posture allongée pour nager et, à vélo, une posture penchée vers l'avant, dos arrondi et coudes serrés.
 Côté équipement, dans tous les sports de vitesse, il est préférable d'avoir des vêtements qui collent au corps (#eg, natation, patinage de vitesse, sprint, cyclisme).
 Pour la haute performance, il est également possible de travailler sur la forme des équipements et les matériaux pour réduire la résistance de forme et de surface.
 Le paramètre le plus important dans ces résistances visqueuses est la vitesse, qui intervient au carré.
@@ -263,7 +264,7 @@ En kayak ou en aviron, il ne faut pas que la surface des pales prévale sur leur
 Rappelons que la propulsion dépend de la vitesse relative.
 Avec une pale trop grande, les jeunes ne peuvent pas produire une vitesse suffisante pour se propulser car il faut d'abord que cette vitesse vers l'arrière compense la vitesse de déplacement du bateau vers l'avant.
 
-== Pour flotter dans l'eau il faut une densité inférieure à $1$
+== Pour flotter dans l'eau, il faut une densité inférieure à $1$
 La poussée d'Archimède est verticale, dirigée vers le haut, et son intensité correspond au poids du volume de fluide déplacé.
 Lorsque l'on développe une équation d'équilibre en translation entre le poids et la poussée d'Archimède, on se rend compte que, pour qu'un objet flotte, il faut que sa masse volumique soit inférieure à celle du fluide.
 Dans une piscine, cela revient à avoir une densité inférieure à $1$.

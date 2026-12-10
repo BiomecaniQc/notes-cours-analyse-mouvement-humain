@@ -10,36 +10,36 @@
 
 
 
-L'analyse cinématique du mouvement humain et du sport trouve son origine chez #link("https://fr.wikipedia.org/wiki/%C3%89tienne-Jules_Marey")[Marey] (1830-1904) et son brillant ingénieur #link("https://georges-demeny.blogspot.com/")[Demenÿ] (1850-1917), souvent qualifié d'inventeur oublié du cinéma.
-Ces Français ont eu un contemporain outre-Atlantique, #link("https://fr.wikipedia.org/wiki/Eadweard_Muybridge")[Muybridge] (1830-1904), qui réalisa des expérimentations similaires sur le mouvement des hommes et des animaux.
+L'analyse cinématique du mouvement humain et du sport trouve son origine chez #link("https://fr.wikipedia.org/wiki/%C3%89tienne-Jules_Marey")[Marey] (1830--1904) et son brillant ingénieur #link("https://georges-demeny.blogspot.com/")[Demenÿ] (1850--1917), souvent qualifié d'inventeur oublié du cinéma.
+Ces Français ont eu un contemporain outre-Atlantique, #link("https://fr.wikipedia.org/wiki/Eadweard_Muybridge")[Muybridge] (1830--1904), qui réalisa des expérimentations similaires sur le mouvement des hommes et des animaux.
 
 == Axes et plans de mouvement
 #see-handbook[Chapitre 2]
 
-Certains mouvements peuvent s'analyser dans un seul plan ou selon un axe, comme le golf dans le plan frontal, le baseball ou le disque dans le plan horizontal, et les saltos, le pagayage en canoë ou la course dans le plan sagittal.
+Certains mouvements peuvent s'analyser dans un seul plan ou selon un axe, comme le golf dans le plan frontal, le baseball ou le disque dans le plan horizontal, et les saltos, le pagayage en canoë ou la course dans le plan sagittal (@tab:planes-of-motion).
 
 
-#figure(caption: [Les plans pour analyser le mouvement], table(
+#figure(caption: [Les plans pour analyser le mouvement.], table(
   columns: 5,
   inset: 6pt,
   [*plan*], [*axe 1*], [*axe 2*], [*vue*], [*division*],
   [frontal], [vertical], [transversal], [face], [avant --- arrière],
   [horizontal], [transversal], [sagittal], [dessus], [haut --- bas],
   [sagittal], [sagittal], [vertical], [côté], [droite --- gauche],
-))
+))<tab:planes-of-motion>
 
 == Notion de vecteurs et de référentiels
 Dans le chapitre précédent, nous avons abordé l'importance de définir un référentiel; nous allons maintenant en illustrer l'intérêt et montrer comment le définir.
 
-Lorsque l'on dispose d'une carte, il est assez facile d'indiquer un trajet, un déplacement.
+Lorsque l'on dispose d'une carte, il est assez facile d'indiquer un trajet, un déplacement (@fig:route-on-map).
 La carte apporte des informations de distance (grâce à l'échelle), de sens et de direction.
 Une fois la carte enlevée, il est toujours possible d'indiquer approximativement une position en donnant la distance et en utilisant les points cardinaux.
 
 
 #figure(
   scaled-include(path("media/trajet-carte.typ"), width: 85%),
-  caption: [Représentation d'un trajet sur une carte],
-)
+  caption: [Représentation d'un trajet sur une carte.],
+)<fig:route-on-map>
 
 #interesting-note[
   Par exemple, Québec est à 250 km au nord-est de Montréal.
@@ -49,18 +49,18 @@ Une fois la carte enlevée, il est toujours possible d'indiquer approximativemen
 
 L'origine associée aux vecteurs unitaires (1 vecteur si l'espace d'analyse a une dimension, soit une droite, 2 vecteurs si l'espace est un plan et 3 vecteurs pour une analyse tridimensionnelle) définit un référentiel.
 Il existe différents types de référentiels, également appelés repères.
-Nous allons nous concentrer sur les #link("https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_galil%C3%A9en")[référentiels galiléens] (Galilée, 1564-1642, un des fondateurs de la physique moderne) et #link("https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_cart%C3%A9siennes")[cartésiens] (Descartes, 1596-1650, un des promoteurs du rationalisme moderne).
+Nous allons nous concentrer sur les #link("https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_galil%C3%A9en")[référentiels galiléens] (Galilée, 1564--1642, un des fondateurs de la physique moderne) et #link("https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_cart%C3%A9siennes")[cartésiens] (Descartes, 1596--1650, un des promoteurs du rationalisme moderne).
 
 === Repère cartésien
 Commençons par quelques définitions; un référentiel cartésien est défini par un point d'origine et une #link("https://fr.wikipedia.org/wiki/Base_orthonormale")[base orthonormée] (orthogonale + de norme 1), soit 3 vecteurs unitaires organisés dans le sens direct.
 Un vecteur unitaire donne trois informations:
 - une *direction*
-- un *sens* positif (si un vecteur va dans le sens du vecteur unitaire il est positif et s'il va dans le sens opposé il est négatif)
+- un *sens* positif (si un vecteur va dans le sens du vecteur unitaire, il est positif et s'il va dans le sens opposé il est négatif)
 - l'*unité* (le vecteur unitaire a une norme ou longueur égale à 1)
 
 Les trois vecteurs sont *orthogonaux* (perpendiculaires) les uns par rapport aux autres et organisés selon le sens direct, c'est-à-dire qu'une rotation d'un quart de tour dans le sens inverse des aiguilles d'une montre (vu depuis la pointe de l'axe de rotation) autour de l'axe $x$ amène $y$ vers $z$, la rotation autour de $y$ amène $z$ vers $x$ et la rotation autour de $z$ amène $x$ vers $y$.
 On tourne toujours dans le même sens $x arrow y arrow z arrow x$, appelé sens direct ou sens inverse des aiguilles d'une montre.
-On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pouce, $y$ l'index et $z$ le majeur.
+On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pouce, $y$ l'index et $z$ le majeur (@fig:right-hand-rule-reference-frame).
 
 
 #figure(
@@ -72,20 +72,20 @@ On peut utiliser le moyen mnémotechnique de la "main droite" où $x$ est le pou
 
 #figure(
   scaled-include(path("media/main-droite.typ"), width: 55%),
-  caption: [Technique de la main droite],
-)
+  caption: [Technique de la main droite.],
+)<fig:right-hand-rule-reference-frame>
 
 Les vecteurs unitaires définissent le sens positif; ce choix est arbitraire et ne correspond pas toujours au sens physique des évènements.
 Il faut uniquement se baser sur le schéma et non sur le "bon sens", qui n'est pas le plus adéquat pour faire des calculs.
 
 #interesting-note[
-  Par exemple, trois voitures $A$, $B$ et $C$ sont sur l'autoroute 20, la voiture $A$ se trouve à #qty[175][km] de Montréal et roule à #qty[100][km / h] en direction de Montréal, la $B$ est à Montréal et se déplace à #qty[100][km / h] en direction de Québec, et la $C$, à mi-chemin, roule en marche arrière à #qty[10][km / h] en direction de Montréal.
+  Par exemple, trois voitures $A$, $B$ et $C$ sont sur l'autoroute 20: la voiture $A$ se trouve à #qty[175][km] de Montréal et roule à #qty[100][km / h] en direction de Montréal, la $B$ est à Montréal et se déplace à #qty[100][km / h] en direction de Québec, et la $C$, à mi-chemin, roule en marche arrière à #qty[10][km / h] en direction de Montréal.
   Quelles valeurs de vitesse puis-je attribuer à ces trois voitures si je veux faire des calculs?
 
   Si la première réaction à avoir est d'exprimer les vitesses en #unit[m / s], la seconde consiste à définir un référentiel.
 
 
-  Comme le problème ne fait intervenir qu'une direction (l'axe Montréal-Québec), on peut utiliser un référentiel à une dimension où Montréal serait l'origine et $x$ le vecteur unitaire, positif dans le sens Montréal-Québec.
+  Comme le problème ne fait intervenir qu'une direction (l'axe Montréal-Québec), on peut utiliser un référentiel à une dimension où Montréal serait l'origine et $x$ le vecteur unitaire, positif dans le sens Montréal-Québec (@fig:one-dimension-montreal-quebec).
   Une fois que les voitures sont placées, il suffit de représenter les vecteurs vitesse selon leur sens de déplacement.
   Les valeurs dans le repère choisi seront alors:
 
@@ -93,16 +93,16 @@ Il faut uniquement se baser sur le schéma et non sur le "bon sens", qui n'est p
   $V_B = + 100 times 1000 / 3600 \= #qty[27.8][m / s]$ \
   $V_C = - 10 times 1000 / 3600 \= #qty[-2.78][m / s]$
 
-  Rappel, il y a #qty[1000][m] dans #qty[1][km] et $60 times 60$ secondes dans une heure, soit #qty[3600][s], d'où le facteur $1000 / 3600$ pour convertir des #unit[km / h] en #unit[m / s].
+  Rappel: il y a #qty[1000][m] dans #qty[1][km] et $60 times 60$ secondes dans une heure, soit #qty[3600][s], d'où le facteur $1000 / 3600$ pour convertir des #unit[km / h] en #unit[m / s].
 
   La valeur de la vitesse ne tient pas compte du fait que la voiture roule en marche avant ou arrière mais uniquement du sens positif choisi pour le référentiel.
-  Le plus souvent ce sens positif sera choisi comme le sens du mouvement.
+  Le plus souvent, ce sens positif sera choisi comme le sens du mouvement.
 
   #figure(
     scaled-include(path("media/repere-une-dimension.typ"), width: 85%),
     caption: [Repère à une dimension.
       Montréal correspond au point O et Québec au point Q.],
-  )
+  )<fig:one-dimension-montreal-quebec>
 ]
 
 === Propriétés des vecteurs
@@ -111,17 +111,17 @@ Il n'y a pas lieu de détailler toutes les #link("https://fr.wikipedia.org/wiki/
 #figure(
   scaled-include(path("media/point-repere-3d.typ"), width: 55%),
   caption: [Point $M$ dans un repère cartésien $O X Y Z$.],
-)
+)<fig:point-in-3d-frame>
 
-Pour situer le point $M$ dans un repère tridimensionnel, il faut connaitre ses coordonnées (valeurs selon les trois axes).
+Pour situer le point $M$ dans un repère tridimensionnel (@fig:point-in-3d-frame), il faut connaitre ses coordonnées (valeurs selon les trois axes).
 Il est alors possible d'écrire $M$ par rapport à l'origine $O$, soit le vecteur $arrow(O M)$, par l'équation suivante: $arrow(O M) = x arrow(X) + y arrow(Y) + z arrow(Z)$, où $x$ est la première composante, valeur de $M$ selon l'axe $arrow(O X)$, $y$ et $z$ les composantes selon $arrow(O Y)$ et $arrow(O Z)$.
 
-De la même façon, dans un repère en deux dimensions, on peut calculer un vecteur entre deux points.
+De la même façon, dans un repère en deux dimensions, on peut calculer un vecteur entre deux points (@fig:vector-ab-2d).
 
 #figure(
   scaled-include(path("media/vecteur-ab-2d.typ"), width: 70%),
   caption: [Le vecteur $arrow(A B)$ dans la base $(O, arrow(i), arrow(j))$.],
-)
+)<fig:vector-ab-2d>
 
 Ce vecteur $arrow(A B)$ est défini par:
 - sa direction: droite ($d$)
@@ -139,21 +139,21 @@ Il est possible à partir des composantes de $A$ et de $B$ de calculer le vecteu
 Il faut toujours utiliser la "formule" $"FIN" - "DÉBUT"$, dans ce cas $B-A$:
 $ arrow(A B) = vec(x_B - x_A, y_B - y_A) $
 
-Pour calculer la norme du vecteur, nous utilisons le théorème de Pythagore: #quote[Dans un triangle rectangle plan, le carré de la longueur de l'hypoténuse (côté opposé à l'angle droit) est égal à la somme des carrés des longueurs des côtés de l'angle droit.]
+Pour calculer la norme du vecteur, nous utilisons le théorème de Pythagore: #quote[Dans un triangle rectangle plan, le carré de la longueur de l'hypoténuse (côté opposé à l'angle droit) est égal à la somme des carrés des longueurs des côtés de l'angle droit.#footnote[#link("https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore")[Wikipédia, "Théorème de Pythagore"].]]
 
 Dans le plan, un vecteur est l'hypoténuse d'un triangle rectangle où les composantes en $x$ et $y$ sont les deux autres côtés:
 
 #figure(
   scaled-include(path("media/triangle-rectangle.typ"), width: 55%),
   caption: [Triangle rectangle pour calculer la norme d'un vecteur à partir de ses composantes.],
-)
+)<fig:right-triangle-vector-norm>
 
-Selon la figure, on peut écrire la relation suivante: $A B^2 = A C^2 + B C^2$, et en déduire la longueur du vecteur (ou sa norme) par $A B = sqrt(A C^2 + B C^2)$.
+Selon la @fig:right-triangle-vector-norm, on peut écrire la relation suivante: $A B^2 = A C^2 + B C^2$, et en déduire la longueur du vecteur (ou sa norme) par $A B = sqrt(A C^2 + B C^2)$.
 Avec une formulation vectorielle, cela donne: $norm(arrow(A B)) = sqrt(norm(arrow(A C))^2 + norm(arrow(B C))^2)$.
-Enfin, pour revenir à l'exemple du vecteur _AB_ de composantes _x_ et _y_, la norme de AB s'écrit: $norm(arrow(A B)) = sqrt(x^2 + y^2)$.
+Enfin, pour revenir à l'exemple du vecteur $arrow(A B)$ de composantes $x$ et $y$, la norme de $arrow(A B)$ s'écrit: $norm(arrow(A B)) = sqrt(x^2 + y^2)$.
 Comme une norme est une longueur, elle sera toujours positive.
 
-Dans le cas d'un vecteur défini dans un repère cartésien tridimensionnel, la norme se calcule comme la racine carrée de la somme des composantes élevées au carré soit pour le vecteur $arrow(A B)$_:_
+Dans le cas d'un vecteur défini dans un repère cartésien tridimensionnel, la norme se calcule comme la racine carrée de la somme des composantes élevées au carré, soit pour le vecteur $arrow(A B)$:
 $ arrow(A B) = vec(x, y, z) $
 nous obtenons $norm(arrow(A B)) = sqrt(x^2 + y^2 + z^2)$.
 
@@ -171,7 +171,7 @@ nous obtenons $norm(arrow(A B)) = sqrt(x^2 + y^2 + z^2)$.
 ]
 
 Les vecteurs permettent de nombreuses opérations comme l'addition.
-L'opposé d'un vecteur consiste à changer le signe des composantes:
+Obtenir l'opposé d'un vecteur consiste à changer le signe de ses composantes:
 $
                             arrow(A B) & = -arrow(B A) \
   vec(x_B - x_A, y_B - y_A, z_B - z_A) & = -vec(x_A - x_B, y_A - y_B, z_A - z_B)
@@ -183,12 +183,12 @@ La relation de Chasles est souvent utilisée pour additionner des vecteurs:
 $ arrow(A B) + arrow(B C) = arrow(A C) $
 
 
-Géométriquement, cela revient à positionner le second vecteur au bout du premier vecteur, puis à tracer le chemin allant du début du premier au bout du second.
+Géométriquement, cela revient à positionner le second vecteur au bout du premier vecteur, puis à tracer le chemin allant du début du premier au bout du second (@fig:chasles-vector-addition).
 
 #figure(
   scaled-include(path("media/relation-chasles.typ"), width: 55%),
   caption: [L'addition de deux vecteurs donne un vecteur résultant.],
-)
+)<fig:chasles-vector-addition>
 
 En reprenant la notion d'opposé d'un vecteur et celle d'addition, il est aussi possible de soustraire des vecteurs: $arrow(A B) - arrow(C B) = arrow(A B) + arrow(B C) = arrow(A C)$.
 Enfin, une dernière relation que nous utiliserons très souvent est le produit d'un vecteur avec un scalaire $k$.
@@ -199,19 +199,19 @@ L'intérêt du vecteur est de contenir en une même entité plusieurs dimensions
 On ne dissocie pas, par exemple, un déplacement de #qty[5][km] vers le nord et de #qty[3][km] vers l'ouest, car c'est un même mouvement vers le nord-ouest.
 Ce mouvement ne correspond pas à #qty[5][km] vers le nord plus #qty[3][km] vers l'ouest, mais à un mouvement global, qui est plus court!
 Quand on se déplace dans Montréal, on ne peut pas dire qu'on se trouve dans un espace bidimensionnel (vu sur la carte), car, quelles que soient les rues que l'on prend, on parcourt la même distance.
-C'est un espace à deux fois une dimension.
+C'est un espace à deux fois une dimension (@fig:two-dimensions-vs-two-one-dimensions).
 On ne peut pratiquement pas se déplacer en diagonale sauf quelques exceptions comme la rue Sherbrooke.
 
 
 #figure(
   scaled-include(path("media/espace-deux-dimensions.typ"), width: 80%),
   caption: [Différence entre un espace en deux dimensions et un espace en deux fois une dimension.],
-)
+)<fig:two-dimensions-vs-two-one-dimensions>
 
 === Référentiel galiléen
 Un *référentiel galiléen* est:
 - un référentiel où le principe d'inertie est vérifié,
-- un repère en translation rectiligne uniforme (#ie, vitesse linéaire constante) par rapport au référentiel héliocentrique (également appelé #link("https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_%28physique%29#R.C3.A9f.C3.A9rentiel_de_Copernic")[référentiel de Copernic]).
+- un repère en translation rectiligne uniforme (#ie, vitesse linéaire constante) par rapport au référentiel héliocentrique (également appelé #link("https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_%28physique%29#R.C3.A9f.C3.A9rentiel_de_Copernic")[référentiel de Copernic]),
 - tout repère en translation rectiligne uniforme par rapport à un référentiel galiléen est un référentiel galiléen.
 
 Le référentiel héliocentrique a pour origine le centre de masse du Soleil (_Hélios_ est la personnification même du soleil dans la mythologie grecque) et les vecteurs directeurs pointent vers des étoiles très éloignées.
@@ -224,9 +224,9 @@ Par exemple, si l'on est dans sa voiture et que l'on n'accélère pas, la voitur
 #interesting-note[
   Par exemple, la valise à roulettes dans le métro.
   Définissons un référentiel associé au métro, dans un coin d'une voiture.
-  La valise posée au sol est soumise uniquement à son poids et la force de réaction du sol sur la valise.
-  De ce fait elle devrait rester immobile tout au long du voyage selon la 1#super[re] loi de Newton.
-  Or lorsque le métro accélère et ralentit, la valise recule et avance.
+  La valise posée au sol est soumise uniquement à son poids et à la force de réaction du sol sur la valise.
+  De ce fait, elle devrait rester immobile tout au long du voyage selon la 1#super[re] loi de Newton.
+  Or, lorsque le métro accélère et ralentit, la valise recule et avance.
 
   Comme le référentiel défini dans le métro n'est pas en translation rectiligne uniforme, le principe d'inertie n'est pas vérifié.
   Les calculs deviendraient plus complexes; il est donc toujours préférable de définir le référentiel sur une partie immobile.

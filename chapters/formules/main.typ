@@ -30,50 +30,50 @@
 
     // Cinématique
     span(4)[*Cinématique*],
-    rspan(1)[position],
+    rspan(1)[Position],
     lspan(1)[$arrow(x)$],
-    rspan(1)[angle],
+    rspan(1)[Angle],
 
     lspan(1)[$arrow(theta)$],
 
-    rspan(1)[vitesse],
+    rspan(1)[Vitesse],
     lspan(1)[$arrow(v) = (arrow(x)_f - arrow(x)_i) / (t_f - t_i)$],
 
-    rspan(1)[vitesse angulaire],
+    rspan(1)[Vitesse angulaire],
     lspan(1)[$arrow(omega) = (arrow(theta)_f - arrow(theta)_i) / (t_f - t_i)$],
 
-    rspan(1)[accélération],
+    rspan(1)[Accélération],
     lspan(1)[$arrow(a) = (arrow(v)_f - arrow(v)_i) / (t_f - t_i)$],
 
-    rspan(1)[accélération angulaire],
+    rspan(1)[Accélération angulaire],
     lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - t_i)$],
 
-    rspan(2)[vitesse tangentielle],
+    rspan(2)[Vitesse tangentielle],
     lspan(1)[$v = r omega$],
     grid.cell(rowspan: 3, align: left + horizon)[où $r$ est le rayon],
-    rspan(2)[accélération tangentielle],
+    rspan(2)[Accélération tangentielle],
     lspan(1)[$a_T = r alpha$],
-    rspan(2)[accélération radiale], lspan(1)[$a_R = r omega^2$],
+    rspan(2)[Accélération radiale], lspan(1)[$a_R = r omega^2$],
 
     // Inertie
     span(4)[*Inertie*],
-    rspan(1)[masse],
+    rspan(1)[Masse],
     lspan(1)[$m$],
-    rspan(1)[moment d'inertie en $O$],
+    rspan(1)[Moment d'inertie en $O$],
     lspan(1)[$I_O = m d^2$],
 
-    rspan(1)[position du\ centre de masse],
+    rspan(1)[Position du\ centre de masse],
     lspan(1)[$ m arrow(O G)= sum_(k=1)^n m_k arrow(O G_k) $],
     span(2)[],
 
     // Cinétique
     span(4)[*Cinétique*],
-    rspan(1)[quantité de\ mouvement],
+    rspan(1)[Quantité de\ mouvement],
     lspan(1)[$arrow(p) = m arrow(v)$],
     rspan(1)[#moment-cinetique.name],
     lspan(1)[$arrow(#moment-cinetique.symbol) = I arrow(omega)$],
 
-    rspan(1)[quantité de\ mouvement du corps],
+    rspan(1)[Quantité de\ mouvement du corps],
     lspan(1)[$ arrow(p) = sum_k^n m_k arrow(v)_k $],
     rspan(1)[#moment-cinetique.name\ du corps],
     lspan(1)[$
@@ -82,21 +82,21 @@
 
     // Efforts
     span(4)[*Efforts*],
-    rspan(1)[force], lspan(1)[$arrow(F)$],
-    rspan(1)[moment (en 3D)],
+    rspan(1)[Force], lspan(1)[$arrow(F)$],
+    rspan(1)[Moment (en 3D)],
     lspan(1)[$ arrow(M) = arrow(O M) and arrow(F) $],
     rspan(2)[],
-    rspan(1)[moment (en 2D)],
+    rspan(1)[Moment (en 2D)],
     lspan(1)[$norm(arrow(M)) = F times d_perp$],
 
     // Dynamique
     span(4)[*Dynamique*],
-    rspan(1)[principe fondamental\ de la dynamique],
+    rspan(1)[Principe fondamental\ de la dynamique],
     lspan(1)[$ sum_k arrow(F)_k = m arrow(a) $],
-    rspan(1)[théorème #moment-cinetique.du],
+    rspan(1)[Théorème #moment-cinetique.du],
     lspan(1)[$ sum_k arrow(M)_k = I arrow(alpha) $],
 
-    rspan(1)[impulsion],
+    rspan(1)[Impulsion],
     lspan(1)[$arrow(F) Delta t = m Delta arrow(v)$],
     span(2)[],
 
@@ -149,8 +149,7 @@
     rspan(2)[Résistance de vague (hydrodynamique)],
     lspan(
       2,
-    )[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons.
-      Vérifier la source ou préciser l'unité de $C_W$.]],
+    )[$R_W & = 1/2 times rho_"eau" times C_W times (sigma / L)^2 times v^2$],
 
     rspan(2)[Poussée d'Archimède],
     lspan(2)[$arrow(P)_A = - rho V arrow(g)$],

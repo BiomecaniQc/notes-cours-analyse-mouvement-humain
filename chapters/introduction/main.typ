@@ -26,8 +26,9 @@ La réussite n'est pas une recette universelle, mais un mélange subtil et appro
 == Respecter l'intégrité des élèves
 Si la connaissance du développement psychomoteur de l'enfant et de la physiologie de l'exercice apporte de nombreuses recommandations quant aux exercices adaptés ou à proscrire à chaque stade de développement, la biomécanique est tout aussi indispensable.
 L'apport scientifique d'une formation universitaire a également comme objectif que l'enseignant communique des savoirs avec un langage juste et des termes appropriés, et non des croyances populaires.
-En comprenant l'interaction de l'élève avec les équipements sportifs et en connaissant les comportements mécaniques tant du système ostéo-articulaire et musculosquelettique que des équipements sportifs, l'enseignant proposera des situations d'apprentissage plus sécuritaires.
-Avant de déchainer la passion des foules de spectateurs par des exploits sportifs, il faut rester en bonne santé! En effet, l'enseignant ne pourra jamais départager la part due à son enseignement de celle due uniquement à la croissance (au sens large) dans les progrès de son groupe d'élèves.
+En comprenant l'interaction de l'élève avec les équipements sportifs et en connaissant les comportements mécaniques tant du système ostéoarticulaire et musculosquelettique que des équipements sportifs, l'enseignant proposera des situations d'apprentissage plus sécuritaires.
+Avant de déchainer la passion des foules de spectateurs par des exploits sportifs, il faut rester en bonne santé!
+Par ailleurs, l'enseignant ne pourra jamais départager la part due à son enseignement de celle due uniquement à la croissance (au sens large) dans les progrès de son groupe d'élèves.
 Les objectifs pédagogiques de l'éducation physique sont bien plus larges que la seule performance, mais nous ne sommes pas ici pour en discuter.
 
 == Proposer un exercice avec sa consigne
@@ -36,13 +37,13 @@ De ce fait, il doit, à partir de ses connaissances en physiologie, en biomécan
 Il est toujours possible d'aller chercher dans des livres qui proposent une multitude d'exercices en fonction de l'âge et du niveau des pratiquants.
 Cette approche présente des limites et n'est pas celle que l'on pourrait attendre d'un enseignant.
 Une autre approche (et je parle ici de mouvements techniques, pour lesquels la biomécanique prend toute sa pertinence) consisterait à analyser dans un premier temps le mouvement pour en dégager les "points importants", les difficultés potentielles, les prérequis techniques, etc.
-À partir de cette analyse, il sera possible de sélectionner, dans une banque exhaustive d'exercices, des exercices pertinents qui répondent aux besoins.
+À partir de cette analyse, il sera possible de sélectionner, dans une banque exhaustive d'exercices, des exercices pertinents qui répondent aux besoins (@fig:exercise-selection-approaches).
 Ce cours de biomécanique a pour objet d'apporter les éléments théoriques nécessaires pour mener une analyse des mouvements humains.
 
 #figure(
   scaled-include(path("media/choix-activites.typ"), width: 45%),
-  caption: [Démarches pour le choix d'exercices],
-)
+  caption: [Démarches pour le choix d'exercices.],
+)<fig:exercise-selection-approaches>
 
 
 == Corriger le mouvement
@@ -82,8 +83,8 @@ Mais, à partir de la compréhension des phénomènes en général, il vous sera
 
   #theme[_Citius, Altius, Fortius_]
   La devise des Jeux olympiques "_Citius, Altius, Fortius_" (plus vite, plus haut, plus fort) rappelle certains paramètres de la performance, notamment dans certaines disciplines sportives comme l'athlétisme.
-  En analysant l'évolution des performances en #sport-name[saut en hauteur], on remarque qu'elle est liée à l'évolution des techniques (#eg, ciseaux, rouleau ventral, _fosbury flop_).
-  En quoi le _fosbury flop_ est-il une technique plus performante?
+  En analysant l'évolution des performances en #sport-name[saut en hauteur], on remarque qu'elle est liée à l'évolution des techniques (#eg, ciseaux, rouleau ventral, fosbury).
+  En quoi le fosbury est-il une technique plus performante?
   Quels sont les paramètres qui conditionnent la performance en saut en hauteur?
 
   La performance en #sport-name[saut à la perche] est davantage associée à l'évolution des équipements, tant de la perche que des tapis de réception.

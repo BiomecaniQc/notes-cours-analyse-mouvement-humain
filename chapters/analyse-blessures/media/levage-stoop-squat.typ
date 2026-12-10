@@ -76,13 +76,13 @@
 
 #let techniques = (
   stoop: (
-    title: [Technique « stoop »],
+    title: [Technique "stoop"],
     subtitle: [genoux tendus, dos arrondi],
     pose: pose(78deg, 0deg, 5deg, pelvis: 20deg), // bassin moins incliné que le tronc
     flexion: 16deg, // flexion entre les deux vertèbres de la loupe
   ),
   squat: (
-    title: [Technique « squat »],
+    title: [Technique "squat"],
     subtitle: [genoux fléchis, dos droit, charge proche],
     flexion: 0deg,
     // Centre de masse (corps et charge) au-dessus des pieds, à environ un

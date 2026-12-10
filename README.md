@@ -1,5 +1,8 @@
 # Notes de cours — Analyse du mouvement humain par la biomécanique
 
+[![Compilation](https://github.com/BiomecaniQc/notes-cours-analyse-mouvement-humain/actions/workflows/compilation.yml/badge.svg?branch=main)](https://github.com/BiomecaniQc/notes-cours-analyse-mouvement-humain/actions/workflows/compilation.yml)
+[![Link check](https://github.com/BiomecaniQc/notes-cours-analyse-mouvement-humain/actions/workflows/link-check.yml/badge.svg?branch=main)](https://github.com/BiomecaniQc/notes-cours-analyse-mouvement-humain/actions/workflows/link-check.yml)
+
 Notes de cours rédigées en [Typst](https://typst.app).
 Chaque enseignant peut compiler sa propre version (ordre des chapitres, chapitres retirés) sans modifier les fichiers partagés.
 
