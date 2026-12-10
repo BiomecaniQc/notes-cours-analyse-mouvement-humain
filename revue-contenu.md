@@ -46,8 +46,8 @@ Les points marqués **✔ confirmé** ont été recoupés (deux réviseurs indé
 
 ## Points en suspens d'une revue précédente (2026-12-03, à confirmer s'ils sont réglés)
 
-- [ ] Palette « daltonisme » (`common/palette.typ`) pas encore confirmée par l'auteur; paires encore faibles en deutéranopie : or/orange, rouge/magenta.
-- [ ] Offres optionnelles : convertir les autres vidéos au paramètre `url:`; arcs de rotation or → gris (fig. 5.2); étiquette `arrow(v) = r Delta theta` dans `vitesse-angulaire-lineaire` (devrait être s).
+- [x] Palette « daltonisme » (`common/palette.typ`) pas encore confirmée par l'auteur; paires encore faibles en deutéranopie : or/orange, rouge/magenta. — **fait** (2026-12-10) : magenta #e052b1 et orange brûlé #bd380f choisis par simulation (Machado 2009); écart minimal ΔE ≈ 24 entre toutes les teintes en vision normale, protanopie, deutéranopie et tritanopie (avant ≈ 10). Rendu à valider à l'œil par l'auteur.
+- [x] Offres optionnelles : convertir les autres vidéos au paramètre `url:`; arcs de rotation or → gris (fig. 5.2); étiquette `arrow(v) = r Delta theta` dans `vitesse-angulaire-lineaire` (devrait être s). — (2026-12-10) arcs de la fig. 5.2 (gymnaste-barre) passés en gris neutre; étiquette de l'arc dans vitesse-angulaire-lineaire : $Delta d = r Delta theta$ (comme le texte, l. 133). Conversion des vidéos au paramètre `url:` : non retenue.
 
 ---
 

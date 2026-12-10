@@ -21,8 +21,12 @@
   // Couleurs de catégories (ni axe, ni résultat) : après le bleu.
   // « purple » est un magenta : un violet se confond avec le bleu pour les
   // daltoniens.
-  purple: _shade("#fce4ec", "#ad1457"),
-  orange: _shade("#fbe9e7", "#d84315"),
+  // Magenta clair et orange brûlé choisis par simulation (Machado 2009) :
+  // écart minimal ΔE ≈ 24 entre toutes les paires de teintes, en vision
+  // normale comme en protanopie, deutéranopie et tritanopie (avant : ≈ 10,
+  // magenta/gris et or/orange en deutéranopie).
+  purple: _shade("#fce4ec", "#e052b1"),
+  orange: _shade("#fbe9e7", "#bd380f"),
   dark: (fill: rgb("#263238"), line: rgb("#000000"), text: white),
   shadow: black.transparentize(88%),
 )

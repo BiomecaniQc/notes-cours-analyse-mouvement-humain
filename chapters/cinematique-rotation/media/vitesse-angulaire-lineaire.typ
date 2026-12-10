@@ -4,7 +4,7 @@
 
 // Relation entre vitesse angulaire et vitesse linéaire : en tournant de Δθ
 // (sens direct, vitesse angulaire ω), le point passe de A à B en décrivant
-// l'arc r Δθ; sa vitesse v est tangente au cercle (perpendiculaire au rayon).
+// l'arc Δd = r Δθ; sa vitesse v est tangente au cercle (perpendiculaire au rayon).
 
 #let (theta-a, theta-b) = (-25deg, 42deg)
 // La vitesse calculée entre A et B (comme entre k - 1 et k + 1) est celle
@@ -76,7 +76,7 @@
   ))
   content(polar(r, theta-a + 12deg), anchor: "west", padding: 0.2, text(
     size: 13pt,
-  )[$arrow(v) = (r Delta theta) / (Delta t)$])
+  )[$Delta d = r Delta theta$])
 
   // Tangente et vitesse au milieu M de l'arc
   let m = polar(r, theta-m)
