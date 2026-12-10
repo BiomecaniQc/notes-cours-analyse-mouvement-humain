@@ -2,20 +2,24 @@
 #import "@preview/cetz:0.4.1"
 
 
-// Cycle de marche (d'une attaque du talon à la suivante, en % du cycle) :
-// A. force de réaction antéropostérieure (freinage puis poussée; les deux
+// Cycle de marche (d'un contact initial au suivant, en % du cycle) :
+// A. force de réaction antéropostérieure (freinage puis propulsion; les deux
 //    impulsions s'annulent à vitesse constante);
 // B. force de réaction verticale (deux pics, au-dessus du poids, et un creux);
 // C. angle de flexion du genou (petite flexion en appui, grande flexion en
 //    oscillation).
-// Les forces ne s'exercent que pendant l'appui (≈ 60 % du cycle).
+// Les forces ne s'exercent que pendant la phase de support (≈ 60 % du cycle).
+// Phases (support, oscillation) et périodes (réception, appui intermédiaire,
+// poussée, envol, atteinte) comme dans le tableau des phases du chapitre.
 // Courbes typiques d'un adulte à vitesse spontanée (allure générale).
-// Couleurs : aire négative (freinage) en rouge, aire positive (poussée) en
+// Couleurs : aire négative (freinage) en rouge, aire positive (propulsion) en
 // vert, comme pour le travail; courbes de force en gris, angle en bleu.
 
 #let width = 11.0 // largeur des graphiques (100 % du cycle)
 #let height = 2.4 // hauteur de chaque graphique
-#let stance = 60 // fin de l'appui (% du cycle)
+#let stance = 60 // fin de la phase de support (% du cycle)
+// Périodes : (début, fin, nom), en % du cycle
+#let periods = ((0, 15, [réception]), (15, 40, [appui interm.]), (40, 60, [poussée]), (60, 80, [envol]), (80, 100, [atteinte]))
 
 /// Courbe lisse (Catmull-Rom) passant par les points (x, y), échantillonnée
 #let smooth(pts, n: 12) = {
@@ -62,12 +66,18 @@
     content((0.25, y-of(hi) + 0.25), anchor: "west", text(size: 10.5pt, fill: ink)[*#letter* #h(3pt) #title])
   }
 
-  // Bandes appui / oscillation sur toute la hauteur
+  // Bandes support / oscillation sur toute la hauteur, périodes en pointillé
   let (top, bottom) = (3 * (height + 1.3) - 0.6, -0.5)
   rect((x-of(stance), bottom), (x-of(100), top), fill: palette.neutral.fill, stroke: none)
-  line((x-of(stance), bottom), (x-of(stance), top), stroke: (paint: ink.transparentize(40%), thickness: 0.7pt, dash: "dashed"))
-  content((x-of(stance / 2), top), anchor: "south", text(size: 10pt, weight: "semibold", fill: ink)[appui])
-  content((x-of((100 + stance) / 2), top), anchor: "south", text(size: 10pt, weight: "semibold", fill: ink)[oscillation])
+  line((x-of(stance), bottom), (x-of(stance), top + 0.4), stroke: (paint: ink.transparentize(40%), thickness: 0.7pt, dash: "dashed"))
+  for (p0, p1, name) in periods {
+    if p0 != 0 and p0 != stance {
+      line((x-of(p0), bottom), (x-of(p0), top), stroke: (paint: ink.transparentize(65%), thickness: 0.5pt, dash: "dotted"))
+    }
+    content((x-of((p0 + p1) / 2), top), anchor: "south", padding: 0.05, text(size: 8.5pt, fill: ink, style: "italic", name))
+  }
+  content((x-of(stance / 2), top + 0.4), anchor: "south", text(size: 10pt, weight: "semibold", fill: ink)[support])
+  content((x-of((100 + stance) / 2), top + 0.4), anchor: "south", text(size: 10pt, weight: "semibold", fill: ink)[oscillation])
 
   // --- A : force antéropostérieure
   let y0 = 2 * (height + 1.3)
@@ -81,7 +91,7 @@
   line((x-of(31), zero), ..pos, (x-of(stance), zero), close: true, fill: palette.green.fill, stroke: none)
   line(..pts, stroke: 1.8pt + palette.neutral.line)
   content((x-of(13), y-of(-1.0)), text(size: 9.5pt, fill: palette.red.text)[freinage])
-  content((x-of(50), y-of(0.75)), text(size: 9.5pt, fill: palette.green.text)[poussée])
+  content((x-of(50), y-of(0.45)), text(size: 9.5pt, fill: palette.green.text)[propulsion])
 
   // --- B : force verticale
   let y0 = height + 1.3

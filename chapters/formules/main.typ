@@ -37,23 +37,23 @@
     lspan(1)[$arrow(theta)$],
 
     rspan(1)[vitesse],
-    lspan(1)[$arrow(v) = (arrow(x)_f - arrow(x)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(v) = (arrow(x)_f - arrow(x)_i) / (t_f - t_i)$],
 
     rspan(1)[vitesse angulaire],
-    lspan(1)[$arrow(omega) = (arrow(theta)_f - arrow(theta)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(omega) = (arrow(theta)_f - arrow(theta)_i) / (t_f - t_i)$],
 
     rspan(1)[accélération],
-    lspan(1)[$arrow(a) = (arrow(v)_f - arrow(v)_i) / (t_f - f_i)$],
+    lspan(1)[$arrow(a) = (arrow(v)_f - arrow(v)_i) / (t_f - t_i)$],
 
-    rspan(1)[accéleration angulaire],
-    lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - f_i)$],
+    rspan(1)[accélération angulaire],
+    lspan(1)[$arrow(alpha) = (arrow(omega)_f - arrow(omega)_i) / (t_f - t_i)$],
 
     rspan(2)[vitesse tangentielle],
-    lspan(1)[$arrow(v) = R omega$],
-    grid.cell(rowspan: 3, align: left + horizon)[où $R$ est le rayon],
+    lspan(1)[$v = r omega$],
+    grid.cell(rowspan: 3, align: left + horizon)[où $r$ est le rayon],
     rspan(2)[accélération tangentielle],
-    lspan(1)[$arrow(a)_T = R alpha$],
-    rspan(2)[accélération radiale], lspan(1)[$arrow(a)_R = R^2 omega$],
+    lspan(1)[$a_T = r alpha$],
+    rspan(2)[accélération radiale], lspan(1)[$a_R = r omega^2$],
 
     // Inertie
     span(4)[*Inertie*],
@@ -63,7 +63,7 @@
     lspan(1)[$I_O = m d^2$],
 
     rspan(1)[position du\ centre de masse],
-    lspan(1)[$ m arrow(O G)= sum_(k=1)^n m_k arrow(O G)_k $],
+    lspan(1)[$ m arrow(O G)= sum_(k=1)^n m_k arrow(O G_k) $],
     span(2)[],
 
     // Cinétique
@@ -77,7 +77,7 @@
     lspan(1)[$ arrow(p) = sum_k^n m_k arrow(v)_k $],
     rspan(1)[#moment-cinetique.name\ du corps],
     lspan(1)[$
-      arrow(#moment-cinetique.symbol) = sum_k^n ( I_k arrow(omega)_k + arrow(O G)_k times m_k arrow(v)_k)
+      arrow(#moment-cinetique.symbol) = sum_k^n ( I_k arrow(omega)_k + arrow(O G_k) and m_k arrow(v)_k)
     $],
 
     // Efforts
@@ -114,38 +114,46 @@
     lspan(2)[
       $W = arrow(F) dot arrow(d) = norm(arrow(F)) cos(theta) times norm(arrow(d))$
     ],
-    rspan(2)[Travail articulaire\ (via dépense énergétique)],
+    rspan(2)[Travail articulaire\ (via le travail des forces internes)],
     lspan(2)[$
-      W_1=integral_(t_i)^(t_f) abs(Delta E_"C" + Delta E_"PP" - W_arrow(F))
+      W_1 &= integral_(t_i)^(t_f) abs(dif E_"C" + dif E_"PP" - delta W_arrow(F)_"c") \
+      &approx sum_(t=t_i)^(t_(f-1)) abs(Delta E_("C",t) + Delta E_("PP",t) - W_(arrow(F)_"c",t))
     $],
     rspan(
       2,
-    )[Travail articulaire\ (via travail de forces internes borne minimale)],
+    )[Travail articulaire\ (via les puissances articulaires, borne minimale)],
     lspan(2)[$
-      W_(2a) = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t
+      W_(2a) & = integral_(t_i)^(t_f) abs(sum_k P_k (t)) dif t \
+             & approx sum_(t=t_i)^(t_(f-1)) abs(sum_k overline(P)_(k,t)) Delta t
     $],
-    rspan(2)[Travail articulaire\ (via travail de forces borne maximale)],
+    rspan(
+      2,
+    )[Travail articulaire\ (via les puissances articulaires, borne maximale)],
     lspan(2)[$
-      W_(2b) = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t
+      W_(2b) & = integral_(t_i)^(t_f) sum_k abs(P_k (t)) dif t \
+             & approx sum_(t=t_i)^(t_(f-1)) sum_k abs(overline(P)_(k,t)) Delta t
     $],
     rspan(2)[Puissance],
     lspan(2)[$ P = (W) / (Delta t) = (Delta E) / (Delta t) $],
     rspan(2)[Puissance articulaire],
     lspan(2)[$P = arrow(M) dot arrow(omega)$],
 
-    span(4)[*Hydro- et aéro-dynamique*],
+    span(4)[*Hydro- et aérodynamique*],
     rspan(2)[Résistance de trainée (aérodynamique)],
     lspan(2)[$R = 1/2 times rho times C_x times S times v^2$],
-    rspan(2)[Résistance de portance (aérodynamique)],
+    rspan(2)[Force de portance (aérodynamique)],
     lspan(2)[$R = 1/2 times rho times C_z times S times v^2$],
 
     rspan(2)[Résistance visqueuse (hydrodynamique)],
     lspan(2)[$R_V & = 1/2 times rho_"eau" times C_V times S times v^2$],
     rspan(2)[Résistance de vague (hydrodynamique)],
-    lspan(2)[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$],
+    lspan(
+      2,
+    )[$R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2$#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons.
+      Vérifier la source ou préciser l'unité de $C_W$.]],
 
     rspan(2)[Poussée d'Archimède],
-    lspan(2)[$P_A = - rho V arrow(g)$],
+    lspan(2)[$arrow(P)_A = - rho V arrow(g)$],
   )
 }
 
@@ -178,8 +186,9 @@
   // Mass and force
   let pounds = simple([livre], [lb], newline: false)
   let kilograms = simple([kilogramme], [kg], newline: false)
-  let kgf = simple([kilogramme], [kg], newline: false)
-  let newtons = simple([newton], [N], newline: false)
+  // Masse ⇒ poids : relation W = m g (sur Terre), pas une conversion d'unités
+  let mass = simple([masse], [kg], newline: false)
+  let weight-earth = simple([poids sur Terre], [N])
   // Energy and power
   let kcal = simple([kilocalorie], [kcal], newline: false)
   let kj = simple([kilojoule], [kJ], newline: false)
@@ -214,7 +223,7 @@
           + if x == 0 { (left: 1pt) } else if x > 1 { (right: 1pt) }
       )
     },
-    table.header(repeat: true,)[$x$][$=>$][$y$][Equation][Exemple],
+    table.header(repeat: true,)[$x$][$=>$][$y$][Équation][Exemple],
 
     // Angles
     ..conversion(turns, radians, x => $2 pi times (#x)$, (1, $2 pi$)),
@@ -242,7 +251,7 @@
 
     // Mass and force
     ..conversion(pounds, kilograms, x => $0.4536 times (#x)$, (100, 45.36)),
-    ..conversion(kgf, newtons, x => $9.81 times (#x)$, (70, 686.7)),
+    ..conversion(mass, weight-earth, x => $9.81 times (#x)$, (70, 686.7)),
 
     // Energy and power
     ..conversion(kcal, kj, x => $4.184 times (#x)$, (100, 418.4)),
@@ -266,8 +275,8 @@
     width: 100%,
   ),
   $
-    cos(theta) & = "adjacent" / "hypothénuse" = (A C)/(A B) \
-    sin(theta) & = "opposé" / "hypothénuse" = (B C)/(A B) \
+    cos(theta) & = "adjacent" / "hypoténuse" = (A C)/(A B) \
+    sin(theta) & = "opposé" / "hypoténuse" = (B C)/(A B) \
     tan(theta) & = sin(θ)/cos(θ) = "opposé" / "adjacent" = (B C)/(A C)
   $,
 )

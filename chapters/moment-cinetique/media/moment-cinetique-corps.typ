@@ -5,7 +5,7 @@
 // Calcul du moment cinétique du corps autour de O : somme, sur tous les
 // segments k, de deux contributions (même couleur dans l'équation et sur le
 // dessin) :
-//   - la rotation propre du segment autour de son centre de masse : I_k ω_k
+//   - la rotation propre du segment autour de son centre de masse : I_(G_k) ω_k
 //   - le moment de sa quantité de mouvement : OG_k ∧ (m_k v_k)
 // Exemple : corps en extension tournant dans le sens direct autour de O; le
 // segment k est le bras droit.
@@ -13,8 +13,8 @@
 #let sym = moment-cinetique.symbol
 // display() : sinon le texte sous les accolades est réduit (taille indice)
 #let equation = text(size: 14pt)[$
-  #text(fill: palette.gold.text)[$#sym _O$] = sum_(k=1)^n (
-    underbrace(#text(fill: palette.orange.text)[$I_k omega_k$], display(#text(size: 12pt, fill: palette.orange.text)[#moment-cinetique.Name]))
+  #text(fill: palette.gold.text)[$arrow(#sym)_O$] = sum_(k=1)^n (
+    underbrace(#text(fill: palette.orange.text)[$I_(G_k) arrow(omega)_k$], display(#text(size: 12pt, fill: palette.orange.text)[#moment-cinetique.Name propre (en $G_k$)]))
     + underbrace(
       #text(fill: palette.blue.text)[$arrow(O G_k)$] and #text(fill: palette.purple.text)[$(m_k arrow(v)_k)$],
       display(#text(size: 12pt)[moment de sa quantité de mouvement])
@@ -112,7 +112,7 @@ $]
   content(add(g, (0.5, -0.45)), anchor: "west", text(
     size: 13pt,
     fill: palette.orange.text,
-  )[$I_k omega_k$])
+  )[$I_(G_k) arrow(omega)_k$])
 
   // Points
   circle(g, radius: 0.08, fill: ink, stroke: 1pt + white)

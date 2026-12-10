@@ -7,11 +7,11 @@
 #let Livre = [_Livre_]
 
 
-#let Hertz = [_#link("https://fr.wikipedia.org/wiki/Hertz")[Hertz]_]
-#let Joule = [_#link("https://fr.wikipedia.org/wiki/Joule")[Joule]_]
-#let Newton = [_#link("https://fr.wikipedia.org/wiki/Newton_%28unit%C3%A9%29")[Newton]_]
-#let Pascal = [_#link("https://fr.wikipedia.org/wiki/Pascal")[Pascal]_]
-#let Watt = [_#link("https://fr.wikipedia.org/wiki/Watt")[Watt]_]
+#let Hertz = [_#link("https://fr.wikipedia.org/wiki/Hertz")[hertz]_]
+#let Joule = [_#link("https://fr.wikipedia.org/wiki/Joule")[joule]_]
+#let Newton = [_#link("https://fr.wikipedia.org/wiki/Newton_%28unit%C3%A9%29")[newton]_]
+#let Pascal = [_#link("https://fr.wikipedia.org/wiki/Pascal")[pascal]_]
+#let Watt = [_#link("https://fr.wikipedia.org/wiki/Watt")[watt]_]
 
 // Termes configurables, lus dans la section [terminology] de la
 // configuration. Chaque entrée devient un dictionnaire de déclinaisons

@@ -5,13 +5,15 @@
 // Variation de la vitesse angulaire avec le moment d'inertie pendant une
 // acrobatie : le moment cinétique (I ω) est conservé en l'air, donc la vitesse
 // angulaire est inversement proportionnelle au moment d'inertie.
-//   décollage proche de l'extension (I = 12) → groupé (I = 4, ω × 3) → tendu
-// Valeurs en unités arbitraires (cf. la figure des moments d'inertie).
+//   décollage en extension, bras dans le prolongement du corps (I = 15)
+//   → groupé (I = 4) → tendu, bras le long du corps (I = 12)
+// Valeurs en kg m² (cf. la figure des moments d'inertie et le texte).
+// Les deux postures étendues ne diffèrent que par la position des bras.
 
 #let sigma = 12 // moment cinétique conservé (I ω)
 // Moment d'inertie : paliers reliés par des transitions douces
 // (début, fin, valeur) des paliers
-#let plateaus = ((0, 1.6, 12), (3.2, 6.6, 4), (8.2, 10.5, 10))
+#let plateaus = ((0, 1.6, 15), (3.2, 6.6, 4), (8.2, 10.5, 12))
 #let inertia(t) = {
   for (i, (t0, t1, value)) in plateaus.enumerate() {
     if t <= t1 { return value }
@@ -32,7 +34,7 @@
   let ink = palette.neutral.text
   let (t-max, sx) = (10.5, 1.0)
   let height = 4.5
-  let (i-max, w-max) = (13, 3.25)
+  let (i-max, w-max) = (16, 3.25)
   let pi(v) = v / i-max * height
   let pw(v) = v / w-max * height
   let arrow-mark(shade) = (end: "stealth", fill: shade, stroke: shade)
@@ -41,18 +43,20 @@
   for t in (1.6, 3.2, 6.6, 8.2) {
     line((t * sx, 0), (t * sx, height + 0.3), stroke: (paint: ink.transparentize(50%), thickness: 0.6pt, dash: "dotted"))
   }
-  for (t0, t1, body) in ((0, 1.6, [extension]), (3.2, 6.6, [groupé]), (8.2, t-max, [tendu])) {
-    content(((t0 + t1) / 2 * sx, height + 0.3), anchor: "south", text(size: 11pt, fill: ink, style: "italic", body))
+  for (t0, t1, body) in ((0, 1.6, [extension\ bras en haut]), (3.2, 6.6, [groupé]), (8.2, t-max, [tendu\ bras le long du corps])) {
+    // La dernière étiquette, plus large que son palier, s'arrête avant l'axe de droite
+    let (x, side) = if t1 == t-max { (t1 * sx - 0.15, "south-east") } else { ((t0 + t1) / 2 * sx, "south") }
+    content((x, height + 0.3), anchor: side, text(size: 11pt, fill: ink, style: "italic", align(if t1 == t-max { right } else { center }, body)))
   }
 
   // Axes neutres (graphique de données) : I à gauche (étiquette violette),
   // ω à droite (étiquette verte)
   line((0, 0), (t-max * sx + 0.3, 0), stroke: 0.8pt + ink, mark: arrow-mark(ink))
   content((t-max * sx + 0.3, 0), anchor: "north-east", padding: 0.12, text(size: 11pt, fill: ink)[temps (#unit[s])])
-  line((0, 0), (0, height + 0.6), stroke: 1.2pt + ink, mark: arrow-mark(ink))
-  content((0, height + 0.6), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.purple.text)[$I$ (#unit[kg m^2])])
-  line((t-max * sx, 0), (t-max * sx, height + 0.6), stroke: 1.2pt + ink, mark: arrow-mark(ink))
-  content((t-max * sx, height + 0.6), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.green.text)[$omega$ (#unit[rad / s])])
+  line((0, 0), (0, height + 1.4), stroke: 1.2pt + ink, mark: arrow-mark(ink))
+  content((0, height + 1.4), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.purple.text)[$I$ (#unit[kg m^2])])
+  line((t-max * sx, 0), (t-max * sx, height + 1.4), stroke: 1.2pt + ink, mark: arrow-mark(ink))
+  content((t-max * sx, height + 1.4), anchor: "south", padding: 0.1, text(size: 12pt, fill: palette.green.text)[$omega$ (#unit[rad / s])])
 
   // Courbes
   let ts = range(0, 211).map(k => k / 20)

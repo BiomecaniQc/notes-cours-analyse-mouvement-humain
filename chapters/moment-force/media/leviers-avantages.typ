@@ -63,7 +63,7 @@
   columns: (auto, 1fr, 1fr, 1fr),
   align: horizon,
   [Genre de levier], [Cinématique \ (vitesse)], [Aucun], [Mécanique \ (force)],
-  [inter-appui], lever(0.3, 0, 1), lever(0.5, 0, 1), lever(0.75, 0, 1),
-  [inter-moteur], lever(0, 0.35, 1, f-up: true), [], [],
-  [inter-résistant], [], [], lever(0, 1, 0.45, f-up: true),
+  [interappui], lever(0.3, 0, 1), lever(0.5, 0, 1), lever(0.75, 0, 1),
+  [intermoteur], lever(0, 0.35, 1, f-up: true), [], [],
+  [interrésistant], [], [], lever(0, 1, 0.45, f-up: true),
 )

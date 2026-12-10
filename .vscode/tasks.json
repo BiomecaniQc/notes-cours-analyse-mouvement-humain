@@ -1,0 +1,13 @@
+{
+  // Run with Ctrl+Shift+P → "Tasks: Run Task".
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Check links (all configurations)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.github/scripts/check-links.sh",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+  ]
+}

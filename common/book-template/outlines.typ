@@ -16,16 +16,16 @@
   }
 
   #if show-figures {
-    outline(title: "Table des figures", target: figure.where(kind: image))
+    outline(title: "Liste des figures", target: figure.where(kind: image))
   }
 
   #if show-tables {
-    outline(title: "Table des tableaux", target: figure.where(kind: table))
+    outline(title: "Liste des tableaux", target: figure.where(kind: table))
   }
 
   #if show-videos {
     // L'adresse ajoutée aux légendes par `video-figure` n'a pas sa place ici
     show <video-figure-url>: none
-    outline(title: "Table des vidéos", target: figure.where(kind: "video"))
+    outline(title: "Liste des vidéos", target: figure.where(kind: "video"))
   }
 ]

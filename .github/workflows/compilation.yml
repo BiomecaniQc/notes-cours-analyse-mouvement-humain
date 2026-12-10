@@ -1,0 +1,81 @@
+# Compiles one PDF per tracked configuration in configs/ (except default.toml
+# and *.local.toml), in parallel.
+#   - Pull request or push to main: acts as a compilation test; the PDFs are
+#     available as artifacts (one per configuration) at the bottom of the run
+#     page.
+#   - Release published: the PDFs are also attached to the release.
+#   - Manual run ("Actions" tab): artifacts only.
+name: Compilation
+
+on:
+  pull_request:
+    paths: &sources
+      - "**.typ"
+      - "configs/**"
+      - "chapters/**"
+      - "common/**"
+      - ".github/workflows/compilation.yml"
+  push:
+    branches: [main]
+    paths: *sources
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write # needed to attach the PDFs to the release
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'release' }}
+
+jobs:
+  configurations:
+    name: List configurations
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.list.outputs.names }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        run: |
+          names=$(ls configs/*.toml | xargs -n1 basename -s .toml \
+            | grep -vE '^default$|\.local$' | jq -Rnc '[inputs]')
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+          echo "Configurations: $names"
+
+  pdf:
+    name: PDF (${{ matrix.config }})
+    needs: configurations
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false # one failing configuration does not cancel the others
+      matrix:
+        config: ${{ fromJson(needs.configurations.outputs.names) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: typst-community/setup-typst@v5
+        with:
+          typst-version: "0.15.1"
+
+      - name: Compile
+        run: |
+          typst compile main.typ "notes-de-cours-${{ matrix.config }}.pdf" \
+            --input config="configs/${{ matrix.config }}.toml"
+
+      - name: Upload the PDF as an artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: notes-de-cours-${{ matrix.config }}
+          path: notes-de-cours-${{ matrix.config }}.pdf
+          if-no-files-found: error
+
+      - name: Attach the PDF to the release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ github.event.release.tag_name }}" \
+            "notes-de-cours-${{ matrix.config }}.pdf" --clobber

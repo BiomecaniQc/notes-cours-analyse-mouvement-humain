@@ -6,7 +6,7 @@
 // Même démarche que l'exemple du chapitre « Géométrie des masses »
 // (trampoliniste.typ) : modèle à trois segments et table de Winter.
 //   - membres inférieurs (MI) : hanche → cheville, CM à 0.447, masse 2 × 0.161
-//   - tête-cou-tronc (TT) : épaule → hanche, CM à 0.66, masse 0.578
+//   - tête-cou-tronc (TT) : hanche → épaule, CM à 0.66, masse 0.578
 //   - membres supérieurs (MS) : épaule → poignet, CM à 0.53, masse 2 × 0.05
 //
 // Coordonnées en pixels de l'image d'origine (486 × 355 px, origine en haut à
@@ -25,7 +25,7 @@
 #let _segments = (
   // (nom, origine, extrémité, position relative du CM, masse relative)
   ("MI", _hip, _ankle, 0.447, 2 * 0.161),
-  ("TT", _shoulder, _hip, 0.66, 0.578),
+  ("TT", _hip, _shoulder, 0.66, 0.578),
   ("MS", _shoulder, _wrist, 0.53, 2 * 0.05),
 )
 #let _coms = _segments.map(((name, from, to, r, m)) => (name: name, pos: _lerp(from, to, r), mass: m))

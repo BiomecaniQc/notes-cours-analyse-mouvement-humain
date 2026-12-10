@@ -22,7 +22,12 @@
 #cetz.canvas(length: 1cm, {
   import cetz.draw: *
   let ink = palette.neutral.text
-  let vec(from, d, shade, width: 2.4pt) = line(from, (from.at(0) + d.at(0), from.at(1) + d.at(1)), stroke: width + shade.line, mark: (end: "stealth", fill: shade.line, stroke: shade.line, scale: 1.1))
+  let vec(from, d, shade, width: 2.4pt) = line(
+    from,
+    (from.at(0) + d.at(0), from.at(1) + d.at(1)),
+    stroke: width + shade.line,
+    mark: (end: "stealth", fill: shade.line, stroke: shade.line, scale: 1.1),
+  )
   let tip(from, d) = (from.at(0) + d.at(0), from.at(1) + d.at(1))
   let scaled(d, k) = (d.at(0) * k, d.at(1) * k)
 
@@ -31,7 +36,13 @@
     let y = -3.4 + 6.8 * i / 40
     (side * 0.6 * (1 - calc.pow(y / 3.4, 2)), y)
   })
-  line(..hull(1), ..hull(-1).rev(), close: true, fill: palette.neutral.fill.darken(4%), stroke: 1.2pt + palette.neutral.line)
+  line(
+    ..hull(1),
+    ..hull(-1).rev(),
+    close: true,
+    fill: palette.neutral.fill.darken(4%),
+    stroke: 1.2pt + palette.neutral.line,
+  )
   // Arête du pont, à l'avant et à l'arrière du cockpit
   line((0, 3.1), (0, 0.75), stroke: 0.6pt + palette.neutral.line.lighten(30%))
   line((0, -0.95), (0, -3.1), stroke: 0.6pt + palette.neutral.line.lighten(30%))
@@ -40,24 +51,63 @@
     let t = 360deg * i / 40
     (0.4 * calc.cos(t), -0.1 + 0.8 * calc.sin(t))
   })
-  line(..cockpit, close: true, fill: palette.neutral.fill.darken(25%), stroke: 1.6pt + palette.neutral.line)
+  line(
+    ..cockpit,
+    close: true,
+    fill: palette.neutral.fill.darken(25%),
+    stroke: 1.6pt + palette.neutral.line,
+  )
   let shoulders = range(0, 41).map(i => {
     let t = 360deg * i / 40
     (0.62 * calc.cos(t), -0.05 + 0.22 * calc.sin(t))
   })
-  line(..shoulders, close: true, fill: palette.blue.fill.darken(10%), stroke: 0.9pt + palette.blue.line)
-  circle((0, 0.02), radius: 0.2, fill: palette.blue.fill.darken(25%), stroke: 0.9pt + palette.blue.line)
-  line((0, 1.3), (0, 2.5), stroke: 1.4pt + ink, mark: (end: "stealth", fill: ink, stroke: ink))
-  content((0, 3.5), anchor: "south", text(size: 10pt, fill: ink, style: "italic")[avancement])
+  line(
+    ..shoulders,
+    close: true,
+    fill: palette.blue.fill.darken(10%),
+    stroke: 0.9pt + palette.blue.line,
+  )
+  circle(
+    (0, 0.02),
+    radius: 0.2,
+    fill: palette.blue.fill.darken(25%),
+    stroke: 0.9pt + palette.blue.line,
+  )
+  line((0, 1.3), (0, 2.5), stroke: 1.4pt + ink, mark: (
+    end: "stealth",
+    fill: ink,
+    stroke: ink,
+  ))
+  content((0, 3.5), anchor: "south", text(
+    size: 10pt,
+    fill: ink,
+    style: "italic",
+  )[avancement])
 
   // --- Pale plate (à gauche)
   let a = (-2.6, 0)
-  rect((a.at(0) - 0.6, a.at(1) - 0.06), (a.at(0) + 0.6, a.at(1) + 0.06), fill: palette.dark.fill, stroke: none)
+  rect(
+    (a.at(0) - 0.6, a.at(1) - 0.06),
+    (a.at(0) + 0.6, a.at(1) + 0.06),
+    fill: palette.dark.fill,
+    stroke: none,
+  )
   vec(a, (0, -2.0), palette.blue, width: 1.4pt)
-  content((a.at(0) + 0.15, a.at(1) - 1.6), anchor: "west", text(size: 12pt, fill: palette.blue.text)[$arrow(v)$])
+  content((a.at(0) + 0.15, a.at(1) - 1.6), anchor: "west", text(
+    size: 12pt,
+    fill: palette.blue.text,
+  )[$arrow(v)$])
   vec((a.at(0), a.at(1) + 0.08), (0, force-len), palette.gold, width: 3pt)
-  content(tip(a, (0, force-len)), anchor: "south", padding: 0.12, text(size: 11pt, fill: palette.gold.text, align(center)[*force propulsive* \ (traînée)]))
-  content((a.at(0), -3.4), anchor: "north", text(size: 11pt, weight: "semibold", fill: ink)[Pale plate])
+  content(tip(a, (0, force-len)), anchor: "south", padding: 0.12, text(
+    size: 11pt,
+    fill: palette.gold.text,
+    align(center)[*force propulsive* \ (trainée)],
+  ))
+  content((a.at(0), -3.4), anchor: "north", text(
+    size: 11pt,
+    weight: "semibold",
+    fill: ink,
+  )[Pale plate])
 
   // --- Pale creuse (à droite) : profil cambré, convexe vers l'avant
   let b = (2.8, 0)
@@ -72,24 +122,48 @@
   })
   line(..upper, ..lower, close: true, fill: palette.dark.fill, stroke: none)
   vec(b, scaled(v-dir, 2.1), palette.blue, width: 1.4pt)
-  content(tip(b, scaled(v-dir, 1.7)), anchor: "west", padding: 0.15, text(size: 12pt, fill: palette.blue.text)[$arrow(v)$])
+  content(tip(b, scaled(v-dir, 1.7)), anchor: "west", padding: 0.15, text(
+    size: 12pt,
+    fill: palette.blue.text,
+  )[$arrow(v)$])
   // Traînée (opposée à v) et portance (perpendiculaire à v) : leur somme
   // est dirigée vers l'avant
   let drag-dir = (-v-dir.at(0), -v-dir.at(1))
   let lift-dir = (-v-dir.at(1), v-dir.at(0))
-  let lift-dir = if lift-dir.at(1) < 0 { (-lift-dir.at(0), -lift-dir.at(1)) } else { lift-dir }
+  let lift-dir = if lift-dir.at(1) < 0 {
+    (-lift-dir.at(0), -lift-dir.at(1))
+  } else { lift-dir }
   // Normes telles que la somme soit verticale et de norme force-len
   let ratio = -drag-dir.at(0) / lift-dir.at(0)
   let drag = force-len / (drag-dir.at(1) + ratio * lift-dir.at(1))
   let lift = ratio * drag
   let o = (b.at(0), b.at(1) + 0.2)
   let guide = (paint: ink.transparentize(45%), thickness: 0.7pt, dash: "dashed")
-  line(tip(o, scaled(drag-dir, drag)), tip(o, (0, force-len)), tip(o, scaled(lift-dir, lift)), stroke: guide)
+  line(
+    tip(o, scaled(drag-dir, drag)),
+    tip(o, (0, force-len)),
+    tip(o, scaled(lift-dir, lift)),
+    stroke: guide,
+  )
   vec(o, scaled(drag-dir, drag), palette.red)
-  content(tip(o, scaled(drag-dir, drag)), anchor: "east", padding: 0.12, text(size: 11pt, fill: palette.red.text)[traînée])
+  content(tip(o, scaled(drag-dir, drag)), anchor: "east", padding: 0.12, text(
+    size: 11pt,
+    fill: palette.red.text,
+  )[trainée])
   vec(o, scaled(lift-dir, lift), palette.green)
-  content(tip(o, scaled(lift-dir, lift)), anchor: "west", padding: 0.12, text(size: 11pt, fill: palette.green.text)[portance])
+  content(tip(o, scaled(lift-dir, lift)), anchor: "west", padding: 0.12, text(
+    size: 11pt,
+    fill: palette.green.text,
+  )[portance])
   vec(o, (0, force-len), palette.gold, width: 3pt)
-  content(tip(o, (0, force-len)), anchor: "south", padding: 0.12, text(size: 11pt, weight: "semibold", fill: palette.gold.text)[force propulsive])
-  content((b.at(0), -3.4), anchor: "north", text(size: 11pt, weight: "semibold", fill: ink)[Pale creuse])
+  content(tip(o, (0, force-len)), anchor: "south", padding: 0.12, text(
+    size: 11pt,
+    weight: "semibold",
+    fill: palette.gold.text,
+  )[force propulsive])
+  content((b.at(0), -3.4), anchor: "north", text(
+    size: 11pt,
+    weight: "semibold",
+    fill: ink,
+  )[Pale creuse])
 })

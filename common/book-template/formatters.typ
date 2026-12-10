@@ -239,7 +239,12 @@
     month = lower(month)
   }
 
-  return [#date.day() #month #date.year()]
+  // En français, le premier jour du mois s'écrit « 1er » (« er » en exposant)
+  let day = if (
+    lang == "fr" and date.day() == 1
+  ) [1#super[er]] else [#date.day()]
+
+  return [#day #month #date.year()]
 }
 
 /// Hide content without taking any space in the layout (unlike `hide`, which keeps its space).
@@ -323,6 +328,7 @@
     les: "les ",
     des: "des ",
     aux: "aux ",
+    son: if feminine { "sa " } else { "son " },
   )
   let cap(key) = upper(key.first()) + key.slice(1)
   for (key, value) in article {
@@ -341,7 +347,7 @@
     il: if feminine { "elle" } else { "il" },
     Il: if feminine { "Elle" } else { "Il" },
   )
-  for key in ("le", "du", "au", "un", "ce", "les", "des", "aux") {
+  for key in ("le", "du", "au", "un", "ce", "les", "des", "aux", "son") {
     let noun = if key in ("les", "des", "aux") { names } else { name }
     forms.insert(key, article.at(key) + noun)
     forms.insert(cap(key), capitalize(article.at(key) + noun))

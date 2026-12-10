@@ -1,0 +1,15 @@
+# lychee settings, shared by the GitHub action and by
+# .github/scripts/check-links.sh (local check).
+
+no_progress = true
+max_concurrency = 8
+max_retries = 3
+timeout = 30
+
+# 429 ("too many requests") is accepted to avoid failures caused by the rate
+# limiting of some sites (Wikipedia).
+accept = ["200..=299", "429"]
+
+# YouTube always answers "200", even for a deleted video: its links are
+# checked by .github/scripts/check-youtube.py.
+exclude = ['youtube\.com', 'youtu\.be']

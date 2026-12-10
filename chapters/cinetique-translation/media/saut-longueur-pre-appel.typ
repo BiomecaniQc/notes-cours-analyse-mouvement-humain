@@ -22,7 +22,7 @@
 // de référence pour la hauteur de course habituelle.
 #let steps = (
   (2.4, 1.0, 3), // référence (non dessiné)
-  (2.4, 1.7, 5), // pré-appel : pas plus longs dans le temps et plus fléchis
+  (2.4, 1.7, 5), // préappel : pas plus longs dans le temps et plus fléchis
   (2.4, 2.3, 5),
   (2.4, 1.8, 4), // appel (le troisième des derniers pas), appui plus long
 )
@@ -37,8 +37,22 @@
 }
 
 // Angles d'une jambe selon sa phase dans le cycle (2 pas) ; 0 = pose du pied
-#let _hip = ((0, 25deg), (0.225, -20deg), (0.5, 40deg), (0.75, 55deg), (1, 25deg))
-#let _knee = ((0, 15deg), (0.1, 35deg), (0.225, 15deg), (0.45, 105deg), (0.7, 60deg), (0.9, 10deg), (1, 15deg))
+#let _hip = (
+  (0, 25deg),
+  (0.225, -20deg),
+  (0.5, 40deg),
+  (0.75, 55deg),
+  (1, 25deg),
+)
+#let _knee = (
+  (0, 15deg),
+  (0.1, 35deg),
+  (0.225, 15deg),
+  (0.45, 105deg),
+  (0.7, 60deg),
+  (0.9, 10deg),
+  (1, 15deg),
+)
 #let _ankle = ((0, 0deg), (0.1, 20deg), (0.225, -25deg), (0.4, 5deg), (1, 0deg))
 
 #let _side(k) = if calc.rem(k, 2) == 0 { "r" } else { "l" }
@@ -51,7 +65,9 @@
   for (side, p) in ((_side(k), s / 2), (_side(k + 1), 0.5 + s / 2)) {
     let knee = _interp(_knee, p)
     // Flexion supplémentaire du genou pendant l'appui
-    if p < stance-ratio / 2 { knee = 15deg + (knee - 15deg) * depth + (depth - 1) * 15deg }
+    if p < stance-ratio / 2 {
+      knee = 15deg + (knee - 15deg) * depth + (depth - 1) * 15deg
+    }
     let hip = _interp(_hip, p)
     pose.insert("hip-" + side, hip)
     pose.insert("knee-" + side, knee)
@@ -85,7 +101,10 @@
 }
 
 // Abscisse de la pose du pied pour chaque pas
-#let _contacts = range(steps.len() + 1).map(k => steps.slice(0, k).map(s => s.at(0)).sum(default: 0))
+#let _contacts = range(steps.len() + 1).map(k => steps
+  .slice(0, k)
+  .map(s => s.at(0))
+  .sum(default: 0))
 
 // Origine qui place le pied d'appui `side` (milieu du pied) en `x`, au sol
 #let _plant(pose, side, x) = {
@@ -146,7 +165,10 @@
   })
   // Hauteur de course habituelle, donnée par le pas de référence
   let reference = all.filter(f => f.phase == "reference")
-  let run-height = reference.map(f => f.local-com.at(2) + f.origin.at(1)).sum() / reference.len()
+  let run-height = (
+    reference.map(f => f.local-com.at(2) + f.origin.at(1)).sum()
+      / reference.len()
+  )
   let frames = all.filter(f => f.phase != "reference")
 
   // Envol : une image de plus, le centre de masse continue de monter
@@ -159,11 +181,13 @@
   ))
 
   // Chaque pose est centrée sur sa case (centre de masse au milieu)
-  let frames = frames.enumerate().map(((i, f)) => {
-    let x = i * slot
-    let origin = (x - f.local-com.at(0), f.origin.at(1))
-    (..f, x: x, origin: origin, com: (x, f.local-com.at(2) + origin.at(1)))
-  })
+  let frames = frames
+    .enumerate()
+    .map(((i, f)) => {
+      let x = i * slot
+      let origin = (x - f.local-com.at(0), f.origin.at(1))
+      (..f, x: x, origin: origin, com: (x, f.local-com.at(2) + origin.at(1)))
+    })
   let n = frames.len()
   let (x-min, x-max) = (-slot / 2 - 0.3, (n - 1) * slot + slot / 2 + 0.3)
 
@@ -172,7 +196,13 @@
   line((x-min, 0), (x-max, 0), stroke: 1pt + palette.neutral.line)
 
   for (i, f) in frames.enumerate() {
-    mannequin(size: size, origin: f.origin, view: view, pose: f.pose, name: "f" + str(i))
+    mannequin(
+      size: size,
+      origin: f.origin,
+      view: view,
+      pose: f.pose,
+      name: "f" + str(i),
+    )
   }
 
   // Hauteur de course habituelle et trajectoire du centre de masse
@@ -181,7 +211,10 @@
     thickness: 0.8pt,
     dash: "dashed",
   ))
-  content((x-min, run-height), anchor: "east", padding: 0.1, text(size: 11pt, fill: palette.neutral.text)[
+  content((x-min, run-height), anchor: "east", padding: 0.1, text(
+    size: 11pt,
+    fill: palette.neutral.text,
+  )[
     hauteur de course
   ])
   catmull(..frames.map(f => f.com), stroke: 1.8pt + palette.blue.line)
@@ -192,32 +225,60 @@
   // Une graduation par image (intervalle de temps constant)
   let y-ticks = -0.35
   for f in frames {
-    line((f.x, y-ticks), (f.x, y-ticks - 0.2), stroke: 0.8pt + palette.neutral.text)
+    line(
+      (f.x, y-ticks),
+      (f.x, y-ticks - 0.2),
+      stroke: 0.8pt + palette.neutral.text,
+    )
   }
-  line((x-min, y-ticks), (x-max, y-ticks), stroke: 0.8pt + palette.neutral.text, mark: (end: "stealth", fill: palette.neutral.text))
-  content((x-max, y-ticks), anchor: "south-east", padding: 0.08, text(size: 11pt)[temps])
+  line(
+    (x-min, y-ticks),
+    (x-max, y-ticks),
+    stroke: 0.8pt + palette.neutral.text,
+    mark: (end: "stealth", fill: palette.neutral.text),
+  )
+  content((x-max, y-ticks), anchor: "south-east", padding: 0.08, text(
+    size: 11pt,
+  )[temps])
 
   // Appuis des pas du pré-appel (en gris) et de l'appel (en or) : images où
   // un pied est au sol
   let y-bars = y-ticks - 0.5
   for k in range(1, steps.len()) {
-    let xs = frames.filter(f => f.step == k and f.stance and f.phase != "vol").map(f => f.x)
-    let shade = if k == steps.len() - 1 { palette.gold } else { palette.neutral }
-    line((calc.min(..xs) - 0.25, y-bars), (calc.max(..xs) + 0.25, y-bars), stroke: (
-      paint: shade.line,
-      thickness: 4pt,
-      cap: "round",
-    ))
+    let xs = frames
+      .filter(f => f.step == k and f.stance and f.phase != "vol")
+      .map(f => f.x)
+    let shade = if k == steps.len() - 1 { palette.gold } else {
+      palette.neutral
+    }
+    line(
+      (calc.min(..xs) - 0.25, y-bars),
+      (calc.max(..xs) + 0.25, y-bars),
+      stroke: (
+        paint: shade.line,
+        thickness: 4pt,
+        cap: "round",
+      ),
+    )
   }
-  content((x-min, y-bars), anchor: "east", padding: 0.1, text(size: 11pt)[pied au sol])
+  content((x-min, y-bars), anchor: "east", padding: 0.1, text(
+    size: 11pt,
+  )[pied au sol])
 
   // Phases
   let top = size * 1.25 // au-dessus des mains levées à l'appel
   let phase-label(x0, x1, body) = {
-    line((x0, top), (x1, top), stroke: 0.8pt + palette.neutral.text, mark: (start: "|", end: "|"))
-    content(((x0 + x1) / 2, top), anchor: "south", padding: 0.1, text(size: 13pt, weight: "semibold", body))
+    line((x0, top), (x1, top), stroke: 0.8pt + palette.neutral.text, mark: (
+      start: "|",
+      end: "|",
+    ))
+    content(((x0 + x1) / 2, top), anchor: "south", padding: 0.1, text(
+      size: 13pt,
+      weight: "semibold",
+      body,
+    ))
   }
   let first-appel = frames.position(f => f.step == steps.len() - 1)
-  phase-label(x-min + 0.1, first-appel * slot - slot / 2 - 0.05, [Pré-appel])
+  phase-label(x-min + 0.1, first-appel * slot - slot / 2 - 0.05, [Préappel])
   phase-label(first-appel * slot - slot / 2 + 0.05, x-max - 0.1, [Appel])
 })
