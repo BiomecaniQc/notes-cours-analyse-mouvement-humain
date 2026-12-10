@@ -23,4 +23,4 @@
 - https://orbi.uliege.be/bitstream/2268/179621/1/12-KLaffaye-Jidovtseff-1-2-auteur.pdf (même document : détente, puissance et hauteur de saut à partir du temps de vol)
 
 == Lancer
-- https://www.athle.fr/pdf/athle_jeunes/N5/article_javelot_Lichtle_SSS.pdf (Fédération française d'athlétisme : biomécanique du lancer du javelot et prévention des blessures)
+- https://www.aeifa.com/wp-content/uploads/2016/05/Lancer-du-javelot-1-La-technique-par-Didier-Poppe.pdf (technique du lancer du javelot, traduction d'un ouvrage de référence pour la formation des entraineurs de l'IAAF)
