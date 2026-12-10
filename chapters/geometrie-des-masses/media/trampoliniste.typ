@@ -4,7 +4,7 @@
 //
 // Les coordonnées sont en pixels de l'image d'origine (1502 × 635 px, origine
 // en haut à gauche, y vers le bas). Imprimée sur 5.87 in (149.1 mm), l'image
-// donne environ 10.07 px/mm : les mesures du tableau VII.2 sont faites à cette
+// donne environ 10.07 px/mm : les mesures du tableau sont faites à cette
 // échelle.
 
 #import "../../../common/lib.typ": *
@@ -19,21 +19,28 @@
 // Centres articulaires
 #let _hip = (728, 440)
 #let _ankle = (225, 175)
-#let _knee = (506, 323) // à 31.5 mm de la malléole, sur l'axe du membre
+#let _knee = (470, 310) // à 27.8 mm de la malléole, sur l'axe du membre
 #let _shoulder = (1108, 410)
 #let _wrist = (1370, 160)
 
 // Point exprimé en mm dans le repère de l'image → pixels
-#let _from-mm(x, y) = (_origin.at(0) + x * _px-per-mm, _origin.at(1) - y * _px-per-mm)
-
-// Centres de masse segmentaires, aux coordonnées du tableau VII.2
-#let _com = (
-  mi: _from-mm(48, 29),
-  tt: _from-mm(84, 19),
-  ms: _from-mm(123, 34.5),
+#let _from-mm(x, y) = (
+  _origin.at(0) + x * _px-per-mm,
+  _origin.at(1) - y * _px-per-mm,
 )
 
-// Segments et articulations : orange (étapes de calcul); centres de masse : grandeur clé (or);
+// Centres de masse segmentaires, aux coordonnées du tableau
+#let _com = (
+  mi: _from-mm(48, 29),
+  tt: _from-mm(95, 19),
+  ms: _from-mm(123, 34.5),
+)
+// Centre de masse du corps, résultat du tableau
+#let _com-global = _from-mm(82.7, 23.8)
+
+// Segments et articulations : orange (étapes de calcul); centre de masse résultat
+// (celui de la jambe en A, celui du corps en B) : grandeur clé (or); centres de
+// masse segmentaires du modèle à trois segments : bleu (comme l'exercice);
 // projections : x en rouge, y en vert; vecteur position : bleu. Les axes
 // restent noirs, comme ceux imprimés sur l'image.
 #let _segment-color = palette.orange.line // étapes de calcul (segments)
@@ -84,9 +91,20 @@
   ))
 }
 
-#let _com-marker(p, pos, radius: 11) = {
+#let _com-marker(p, pos, radius: 11, color: _com-color) = {
   import cetz.draw: *
-  circle(p(pos), radius: radius, fill: _com-color, stroke: 1pt + white)
+  circle(p(pos), radius: radius, fill: color, stroke: 1pt + white)
+}
+
+// Étiquette (MI, TT, MS, G) sur fond blanc translucide, lisible sur la photo
+#let _label(p, pos, body, color, side: "south-west") = {
+  import cetz.draw: *
+  content(p(pos), anchor: side, padding: 14, box(
+    fill: white.transparentize(15%),
+    inset: 2pt,
+    radius: 2pt,
+    text(size: 8pt, weight: "bold", fill: color, body),
+  ))
 }
 
 // Projections d'un point sur les axes d'origine `origin` : chaque trait prend
@@ -114,7 +132,12 @@
 
     // Masque le repère de l'image entière qui déborde dans le rognage
     rect(p((crop.x, 440)), p((220, crop.y + crop.h)), fill: white, stroke: none)
-    rect(p((crop.x, crop.y)), p((40, crop.y + crop.h)), fill: white, stroke: none)
+    rect(
+      p((crop.x, crop.y)),
+      p((40, crop.y + crop.h)),
+      fill: white,
+      stroke: none,
+    )
 
     // Repère local
     let axis-style = (
@@ -140,7 +163,8 @@
 }
 
 /// Modèle à trois segments : membres inférieurs (hanche → cheville),
-/// tête-cou-tronc (épaule → hanche) et membres supérieurs (épaule → poignet).
+/// tête-cou-tronc (hanche → épaule) et membres supérieurs (épaule → poignet);
+/// centres de masse segmentaires (bleu) et centre de masse du corps G (or).
 #let trampoliniste-exemple(height: 1.7in) = _annotated(height, draw: p => {
   import cetz.draw: *
 
@@ -149,7 +173,16 @@
   line(p(_origin), p(_com.mi), stroke: 1.5pt + _position-color)
 
   _segment(p, _hip, _ankle)
-  _segment(p, _shoulder, _hip)
+  _segment(p, _hip, _shoulder)
   _segment(p, _shoulder, _wrist)
-  for pos in _com.values() { _com-marker(p, pos, radius: 16) }
+  let names = (mi: "MI", tt: "TT", ms: "MS")
+  for (key, pos) in _com {
+    _com-marker(p, pos, radius: 16, color: _position-color)
+    // TT au-dessus, pour laisser la place à G en dessous
+    _label(p, pos, names.at(key), _position-color, side: if key == "tt" {
+      "south"
+    } else { "south-west" })
+  }
+  _com-marker(p, _com-global, radius: 20)
+  _label(p, _com-global, $G$, palette.gold.text, side: "north")
 })

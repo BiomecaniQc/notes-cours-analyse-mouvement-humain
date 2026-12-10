@@ -3,7 +3,8 @@
 
 
 // Séquence d'images d'une éolienne de Cap-Chat (d'après une vidéo à 25 Hz
-// dont on ne garde qu'une image sur trois). Le bout d'une pale est marqué en
+// dont on ne garde qu'une image sur dix : 0.4 s entre deux images, soit un
+// tour en 3.6 s, environ 17 tr/min). Le bout d'une pale est marqué en
 // rouge; il tourne dans le sens direct d'environ 40° entre deux images
 // représentées, et revient à sa position de départ à la dernière image.
 

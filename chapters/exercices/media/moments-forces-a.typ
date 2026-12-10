@@ -8,8 +8,9 @@
 //   - F2 verticale vers le bas, à gauche de A ;
 //   - F3 dont la ligne d'action passe par A : moment nul.
 // Les trois forces partent de l'horizontale passant par A.
-// Moments en A (r × F) : F1 ≈ -1.9 (horaire), F2 ≈ +2.9 (direct), F3 = 0 ;
-// moment résultant ≈ +1.0 (direct). Ces valeurs fixent les bonnes réponses de
+// Moments en A (r × F) : F1 ≈ -1.2 (horaire), F2 ≈ +2.9 (direct), F3 = 0 ;
+// moment résultant ≈ +1.7 (direct). F1 est presque horizontale, avec un bras
+// de levier semblable à celui de F2 : son moment est visiblement plus petit. Ces valeurs fixent les bonnes réponses de
 // l'exercice.
 // Ce sont des forces et non des axes : les couleurs évitent le rouge (x) et le
 // vert (y) et l'or (réservé au résultat) : bleu, foncé, gris neutre.
@@ -17,7 +18,7 @@
 #let a = (0, 0)
 #let forces = (
   // (nom, point d'application, vecteur, couleur, ancre de l'étiquette)
-  ($arrow(F)_1$, (-1.55, 0), (-2.05, 1.25), palette.blue, "east"),
+  ($arrow(F)_1$, (-1.55, 0), (-2.3, 0.8), palette.blue, "east"),
   ($arrow(F)_2$, (-1.3, 0), (0, -2.25), palette.dark, "east"),
   ($arrow(F)_3$, (1.0, 0), (3.2, 0), palette.neutral, "south"),
 )

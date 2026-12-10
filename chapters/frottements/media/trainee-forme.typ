@@ -24,15 +24,32 @@
   let (x-shape, x-front, x-bar) = (0, 4.2, 6.2)
 
   // En-têtes de colonnes
-  let header(x, body) = content((x, 1.6), text(size: 11pt, weight: "semibold", fill: ink, body))
+  let header(x, body) = content((x, 1.6), text(
+    size: 11pt,
+    weight: "semibold",
+    fill: ink,
+    body,
+  ))
   header(x-shape, [Forme])
   header(x-front, [Surface frontale])
-  content((x-bar, 1.6), anchor: "west", text(size: 11pt, weight: "semibold", fill: ink)[Traînée de forme])
+  content((x-bar, 1.6), anchor: "west", text(
+    size: 11pt,
+    weight: "semibold",
+    fill: ink,
+  )[Trainée de forme])
 
   // Écoulement, venant de la gauche
   let flow = palette.blue
-  line((-2.4, 1.6), (-1.5, 1.6), stroke: 1.4pt + flow.line, mark: (end: "stealth", fill: flow.line, stroke: flow.line))
-  content((-2.4, 1.6), anchor: "east", padding: 0.1, text(size: 10pt, fill: flow.text, style: "italic")[écoulement])
+  line((-2.4, 1.6), (-1.5, 1.6), stroke: 1.4pt + flow.line, mark: (
+    end: "stealth",
+    fill: flow.line,
+    stroke: flow.line,
+  ))
+  content((-2.4, 1.6), anchor: "east", padding: 0.1, text(
+    size: 10pt,
+    fill: flow.text,
+    style: "italic",
+  )[écoulement])
 
   let rows = (
     ("cube", [Cube], 100),
@@ -47,8 +64,24 @@
       // Cube en perspective : face avant, dessus et côté
       let (h, d) = (side / 2, 0.45)
       rect((-h, y - h), (h, y + h), ..object)
-      line((-h, y + h), (-h + d, y + h + d), (h + d, y + h + d), (h, y + h), close: true, fill: palette.blue.fill.lighten(40%), stroke: object.stroke)
-      line((h, y + h), (h + d, y + h + d), (h + d, y - h + d), (h, y - h), close: true, fill: palette.blue.fill.darken(10%), stroke: object.stroke)
+      line(
+        (-h, y + h),
+        (-h + d, y + h + d),
+        (h + d, y + h + d),
+        (h, y + h),
+        close: true,
+        fill: palette.blue.fill.lighten(40%),
+        stroke: object.stroke,
+      )
+      line(
+        (h, y + h),
+        (h + d, y + h + d),
+        (h + d, y - h + d),
+        (h, y - h),
+        close: true,
+        fill: palette.blue.fill.darken(10%),
+        stroke: object.stroke,
+      )
     } else if kind == "ball" {
       circle((0, y), radius: diameter / 2, ..object)
     } else {
@@ -68,19 +101,36 @@
       })
       line(..front, ..back(-1), ..back(1).rev(), close: true, ..object)
     }
-    content((x-shape, y - diameter / 2 - 0.15), anchor: "north", text(size: 11pt, fill: ink, name))
+    content((x-shape, y - diameter / 2 - 0.15), anchor: "north", text(
+      size: 11pt,
+      fill: ink,
+      name,
+    ))
 
     // Surface frontale (même aire pour les trois objets)
     if kind == "cube" {
-      rect((x-front - side / 2, y - side / 2), (x-front + side / 2, y + side / 2), ..frontal)
+      rect(
+        (x-front - side / 2, y - side / 2),
+        (x-front + side / 2, y + side / 2),
+        ..frontal,
+      )
     } else {
       circle((x-front, y), radius: diameter / 2, ..frontal)
     }
 
     // Traînée de forme : barre proportionnelle
     let len = bar-max * drag / 100
-    rect((x-bar, y - 0.3), (x-bar + len, y + 0.3), fill: palette.red.fill, stroke: 1pt + palette.red.line)
-    content((x-bar + len, y), anchor: "west", padding: 0.15, text(size: 12pt, weight: "semibold", fill: palette.red.text)[#drag~%])
+    rect(
+      (x-bar, y - 0.3),
+      (x-bar + len, y + 0.3),
+      fill: palette.red.fill,
+      stroke: 1pt + palette.red.line,
+    )
+    content((x-bar + len, y), anchor: "west", padding: 0.15, text(
+      size: 12pt,
+      weight: "semibold",
+      fill: palette.red.text,
+    )[#drag~%])
   }
   line((x-bar, 0.8), (x-bar, -2 * row-gap - 0.8), stroke: 0.8pt + ink)
 })

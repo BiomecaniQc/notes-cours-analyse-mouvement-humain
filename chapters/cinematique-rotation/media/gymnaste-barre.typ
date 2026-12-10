@@ -54,7 +54,7 @@
     (0, 0),
     ..arc(r-arc, angle-a, angle-b),
     close: true,
-    fill: palette.gold.fill,
+    fill: palette.neutral.fill,
     stroke: none,
   )
 
@@ -65,7 +65,7 @@
   let r-arrow = 1.3 * scale
   let end = angle-b - 8deg
   line(..arc(r-arrow, angle-a + 8deg, end - 6deg), stroke: (
-    paint: palette.gold.line,
+    paint: palette.neutral.text,
     thickness: 3pt,
     cap: "round",
   ))
@@ -77,14 +77,14 @@
     (back.at(0) + side.at(0), back.at(1) + side.at(1)),
     (back.at(0) - side.at(0), back.at(1) - side.at(1)),
     close: true,
-    fill: palette.gold.line,
+    fill: palette.neutral.text,
     stroke: none,
   )
   // À l'extérieur de la flèche, loin de la tête du gymnaste en A
   content(polar(r-arrow - 1.2, 130deg), anchor: "east", text(
     size: 13pt,
     weight: "semibold",
-    fill: palette.gold.text,
+    fill: palette.neutral.text,
   )[$+120 degree$])
 
   // Barre (vue en coupe)

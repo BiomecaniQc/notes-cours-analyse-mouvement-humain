@@ -23,9 +23,9 @@
   import cetz.draw: *
 
   let ink = palette.neutral.text
-  let force(from, to, shade, label, side) = {
+  let force(from, to, shade, label, side, at: none) = {
     line(from, to, stroke: 2.8pt + shade.line, mark: (end: "stealth", fill: shade.line, stroke: shade.line, scale: 1.3))
-    content(to, anchor: side, padding: 0.1, text(size: 14pt, fill: shade.text, label))
+    content(if at == none { to } else { at }, anchor: side, padding: 0.1, text(size: 14pt, fill: shade.text, label))
   }
 
   // Sol
@@ -50,8 +50,10 @@
   circle(c, radius: 0.13, fill: palette.dark.fill, stroke: 1pt + white)
 
   // Forces
-  force((0, 0), (0, 2.6), palette.purple, $arrow(R)$, "south")
-  force(g, (g.at(0), 0.35), palette.blue, $arrow(P)$, "north-west")
+  // Réaction à la roue (N) et résistance (R, la charge), comme dans le texte
+  force((0, 0), (0, 2.6), palette.purple, $arrow(N)$, "south")
+  // (étiquette à côté de la pointe, au-dessus du sol)
+  force(g, (g.at(0), 0.35), palette.blue, $arrow(R)$, "west", at: (g.at(0) + 0.1, 0.65))
   force(m, (m.at(0), m.at(1) + 1.2), palette.red, $arrow(F)$, "south")
   circle(g, radius: 0.08, fill: palette.blue.line, stroke: 1pt + white)
 
@@ -60,7 +62,7 @@
   content(g, anchor: "south-west", padding: 0.12, text(size: 13pt, weight: "bold", fill: ink)[$G$])
   content(m, anchor: "north-west", padding: 0.12, text(size: 13pt, weight: "bold", fill: ink)[$M$])
 
-  // Distances a (C à P) et b (C à F)
+  // Distances a (C à R) et b (C à F)
   let guide = (paint: ink.transparentize(50%), thickness: 0.6pt, dash: "dotted")
   for x in (0, g.at(0), m.at(0)) { line((x, if x == g.at(0) { 0.35 } else { 0 }), (x, -1.35), stroke: guide) }
   let dim(x1, y, shade, label) = {

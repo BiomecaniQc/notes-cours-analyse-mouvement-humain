@@ -50,7 +50,7 @@
     )[Temps $[#unit[s]]$])
     content((x0, y-max), anchor: "south", padding: 0.1, text(
       fill: force.text,
-    )[Force $[#unit[N]]$])
+    )[Somme des forces $[#unit[N]]$])
 
     content((x0 + x-max / 2, -y-max - 0.2), anchor: "north", text(
       weight: "semibold",

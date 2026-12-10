@@ -3,37 +3,47 @@
 #import "@preview/cetz:0.4.1"
 
 
-// Soulever une charge : technique « stoop » (genoux tendus, tronc fléchi) et
-// « squat » (genoux fléchis, tronc redressé, charge proche du corps).
+// Soulever une charge : technique « stoop » (genoux tendus, dos arrondi) et
+// « squat » (genoux fléchis, dos droit, charge proche du corps).
 //
-// Pour chaque technique :
-//   - bras de levier d de la charge par rapport au rachis lombaire (L5/S1) ;
-//   - loupe sur deux vertèbres lombaires et leur disque, perpendiculaire à
-//     l'axe du tronc. Le poids W (charge et haut du corps) est le même pour
-//     les deux techniques et vertical ; on le décompose au centre du disque :
-//     compression (perpendiculaire au disque, W cos θ) et cisaillement
-//     (parallèle au disque, vers l'avant, W sin θ), θ étant l'inclinaison du
-//     tronc. Plus le tronc est fléchi, plus le cisaillement domine.
-//
-// Non représentée : la force des muscles érecteurs du rachis, qui ajoute une
-// forte compression selon l'axe du rachis, proportionnelle au moment de la
-// charge (donc au bras de levier d).
+// Explication volontairement simplifiée, pour chaque technique :
+//   - bras de levier d de la charge par rapport au rachis lombaire (jonction du
+//     bassin et du tronc) ;
+//   - loupe sur deux vertèbres lombaires et leur disque :
+//       * la force des muscles érecteurs du rachis F_m, appliquée en arrière
+//         (apophyse épineuse) selon l'axe du rachis, équilibre le moment de la
+//         charge : F_m × r = R × d avec r ≈ 5 cm, donc F_m est proportionnelle
+//         à d et bien plus grande que R (échelle réduite ici) ;
+//       * la compression du disque = R cos θ + F_m, plus grande en « stoop » ;
+//       * en « stoop », les vertèbres sont fléchies l'une sur l'autre : le
+//         disque est pincé à l'avant et son noyau est poussé vers l'arrière
+//         (risque de hernie discale); en « squat », le disque reste parallèle
+//         et le noyau centré.
 
 #let compression = palette.green
-#let shear = palette.red // le cisaillement est la contrainte dangereuse
-#let load = (fill: palette.neutral.fill.darken(15%), line: palette.neutral.line) // caisse : objet neutre
+#let nucleus = palette.blue // noyau du disque
+#let muscle = palette.red // forces musculaires en rouge
+#let load = (
+  fill: palette.neutral.fill.darken(15%),
+  line: palette.neutral.line,
+) // caisse : objet neutre
 #let lever = palette.blue
 #let bone = palette.neutral
 #let body-color = rgb("#5c6bc0").lighten(25%)
 #let size = 6
 
 // Étiquette lisible par-dessus le dessin (fond blanc)
-#let tag(body, paint: black) = box(fill: white.transparentize(10%), inset: 2pt, radius: 2pt, text(
-  size: 12pt,
-  weight: "bold",
-  fill: paint,
-  body,
-))
+#let tag(body, paint: black) = box(
+  fill: white.transparentize(10%),
+  inset: 2pt,
+  radius: 2pt,
+  text(
+    size: 12pt,
+    weight: "bold",
+    fill: paint,
+    body,
+  ),
+)
 
 #let add((ax, ay), (bx, by)) = (ax + bx, ay + by)
 #let sub((ax, ay), (bx, by)) = (ax - bx, ay - by)
@@ -42,17 +52,22 @@
 #let unit(v) = mul(v, 1 / norm(v))
 #let dot((ax, ay), (bx, by)) = ax * bx + ay * by
 
-// Le tronc s'incline avec le bassin (`global.pitch`) ; les hanches fléchissent
-// d'autant pour ramener les jambes. Les angles `lean` (inclinaison du tronc)
-// et `leg` (flexion de la cuisse par rapport à la verticale) sont donc ceux
-// vus à l'écran. Pieds à plat : cheville = genou - `leg`.
-#let pose(lean, leg, knee, head: -20deg) = (
-  global: (pitch: lean),
+// Le bassin s'incline de `pelvis` (`global.pitch`) et le reste de
+// l'inclinaison est partagé entre le bas du dos (`trunk`) et le thorax
+// (`thorax`) : dos arrondi si `pelvis` < `lean`; les hanches
+// fléchissent d'autant pour ramener les jambes. Les angles `lean`
+// (inclinaison du tronc) et `leg` (flexion de la cuisse par rapport à la
+// verticale) sont donc ceux vus à l'écran. Pieds à plat : cheville = genou -
+// `leg`.
+#let pose(lean, leg, knee, head: -20deg, pelvis: none) = (
+  global: (pitch: if pelvis == none { lean } else { pelvis }),
+  trunk: if pelvis == none { 0deg } else { (lean - pelvis) / 2 },
+  thorax: if pelvis == none { 0deg } else { (lean - pelvis) / 2 },
   head: head,
   shoulder-r: lean, // bras pendants, verticaux
   shoulder-l: lean,
-  hip-r: lean + leg,
-  hip-l: lean + leg,
+  hip-r: (if pelvis == none { lean } else { pelvis }) + leg,
+  hip-l: (if pelvis == none { lean } else { pelvis }) + leg,
   knee-r: knee,
   knee-l: knee,
   ankle-r: knee - leg,
@@ -62,12 +77,14 @@
 #let techniques = (
   stoop: (
     title: [Technique « stoop »],
-    subtitle: [genoux tendus, tronc fléchi],
-    pose: pose(75deg, 0deg, 5deg),
+    subtitle: [genoux tendus, dos arrondi],
+    pose: pose(78deg, 0deg, 5deg, pelvis: 20deg), // bassin moins incliné que le tronc
+    flexion: 16deg, // flexion entre les deux vertèbres de la loupe
   ),
   squat: (
     title: [Technique « squat »],
-    subtitle: [genoux fléchis, tronc redressé, charge proche],
+    subtitle: [genoux fléchis, dos droit, charge proche],
+    flexion: 0deg,
     // Centre de masse (corps et charge) au-dessus des pieds, à environ un
     // tiers de la longueur du pied depuis le talon ; caisse à la même
     // hauteur que pour la technique « stoop »
@@ -85,8 +102,17 @@
   let at(q) = add(flat(q), shift)
 
   let pelvis = at(p.pelvis)
-  let axis = unit(sub(at(p.neck), pelvis)) // axe du tronc (vers le haut)
-  let l5 = add(pelvis, mul(axis, 0.03 * size)) // L5/S1, juste au-dessus du bassin
+  let axis = unit(sub(at(p.waist), pelvis)) // axe du rachis lombaire (vers le haut)
+  // Rachis lombaire, à la jonction visible du bassin et du tronc : à `along`
+  // (fraction) du segment hanche → taille, décalé de `back` (fraction de la
+  // taille du mannequin) vers le dos. Repère propre au tronc : le point est
+  // au même endroit du corps pour les deux techniques.
+  let (along, back) = (0.65, 0.015)
+  let dorsal = (-axis.at(1), axis.at(0)) // perpendiculaire à l'axe, vers le dos
+  let l5 = add(add(pelvis, mul(sub(at(p.waist), pelvis), along)), mul(
+    dorsal,
+    back * size,
+  ))
 
   // Charge : une caisse tenue sous les mains
   let hand = mul(add(at(p.hand-r), at(p.wrist-r)), 0.5)
@@ -155,71 +181,186 @@
     line(..vertebra-body.map(at), close: true, fill: bone.fill, stroke: outline)
   }
 
+  // Échelle de F_m : 1.6 unité (≈ 2 R) pour le bras de levier de la technique
+  // « stoop » (en réalité ≈ 8 R)
+  let muscle-scale = {
+    let g = geometry(techniques.stoop, x-stoop)
+    1.6 / calc.abs(g.box-center.at(0) - g.l5.at(0))
+  }
+
   let panel(t, x0, inset-offset, title-x) = {
     let g = geometry(t, x0)
-    mannequin(size: size, origin: g.shift, view: (azimuth: -90deg), pose: t.pose, color: body-color)
+    mannequin(
+      size: size,
+      origin: g.shift,
+      view: (azimuth: -90deg),
+      pose: t.pose,
+      color: body-color,
+    )
 
     // Caisse
     let (bw, bh) = g.box-size
     let c = g.box-center
-    rect(sub(c, (bw / 2, bh / 2)), add(c, (bw / 2, bh / 2)), fill: load.fill, stroke: 1.2pt + load.line, radius: 2pt)
+    rect(
+      sub(c, (bw / 2, bh / 2)),
+      add(c, (bw / 2, bh / 2)),
+      fill: load.fill,
+      stroke: 1.2pt + load.line,
+      radius: 2pt,
+    )
 
-    // Bras de levier de la charge par rapport à L5/S1
+    // Bras de levier de la charge par rapport au rachis lombaire
     let l5 = g.l5
     line(l5, (c.at(0), l5.at(1)), stroke: 2pt + lever.line)
-    line((c.at(0), l5.at(1)), c, stroke: (paint: lever.line, thickness: 0.7pt, dash: "dashed"))
-    content(((l5.at(0) + c.at(0)) / 2, l5.at(1)), anchor: "south", padding: 0.1, tag(paint: lever.text)[$d$])
+    line((c.at(0), l5.at(1)), c, stroke: (
+      paint: lever.line,
+      thickness: 0.7pt,
+      dash: "dashed",
+    ))
+    content(
+      ((l5.at(0) + c.at(0)) / 2, l5.at(1)),
+      anchor: "south",
+      padding: 0.1,
+      tag(paint: lever.text)[$d$],
+    )
 
     // Loupe sur deux vertèbres lombaires
     let r-spot = 0.3
-    let r-inset = 2.2
+    let r-inset = 2.4
     let center = add(l5, inset-offset)
     let w = unit(sub(center, l5))
     circle(l5, radius: r-spot, stroke: 1pt + palette.neutral.text)
-    line(add(l5, mul(w, r-spot)), sub(center, mul(w, r-inset)), stroke: 0.8pt + palette.neutral.text)
-    circle(center, radius: r-inset, fill: white, stroke: 1.2pt + palette.neutral.text)
+    line(
+      add(l5, mul(w, r-spot)),
+      sub(center, mul(w, r-inset)),
+      stroke: 0.8pt + palette.neutral.text,
+    )
+    circle(
+      center,
+      radius: r-inset,
+      fill: white,
+      stroke: 1.2pt + palette.neutral.text,
+    )
     circle(l5, radius: 0.06, fill: white, stroke: 1.2pt + palette.dark.fill)
 
-    // Deux vertèbres parallèles, perpendiculaires à l'axe du tronc, centrées
-    // sur le disque
-    let k = 0.85
+    // Deux vertèbres perpendiculaires à l'axe du tronc, centrées sur le
+    // disque. En « stoop », la vertèbre du haut bascule vers l'avant
+    // (flexion) autour de l'avant du disque : le disque prend une forme de
+    // coin, pincé à l'avant et ouvert à l'arrière.
+    let k = 1.15
     let disc = 0.2
     let up = g.axis
     let front = (up.at(1), -up.at(0))
-    let o-low = sub(center, add(mul(front, 0.5 * k), mul(up, (0.55 + disc / 2) * k)))
-    let o-high = add(o-low, mul(up, (0.55 + disc) * k))
+    let o-low = sub(center, add(mul(front, 0.5 * k), mul(
+      up,
+      (0.55 + disc / 2) * k,
+    )))
     let at-low((p, q)) = add(o-low, add(mul(front, p * k), mul(up, q * k)))
-    let at-high((p, q)) = add(o-high, add(mul(front, p * k), mul(up, q * k)))
-    line(at-low((0.08, 0.55)), at-low((0.92, 0.55)), at-high((0.92, 0)), at-high((0.08, 0)), close: true, fill: palette.neutral.line.lighten(55%), stroke: 0.8pt + bone.text)
+    let f = t.flexion
+    let up2 = (
+      up.at(0) * calc.cos(f) + up.at(1) * calc.sin(f),
+      -up.at(0) * calc.sin(f) + up.at(1) * calc.cos(f),
+    )
+    let front2 = (up2.at(1), -up2.at(0))
+    let front-gap = if f == 0deg { disc } else { 0.06 } // épaisseur du disque à l'avant
+    let anchor-front = add(at-low((0.92, 0.55)), mul(up, front-gap * k))
+    let o-high = sub(anchor-front, mul(front2, 0.92 * k))
+    let at-high((p, q)) = add(o-high, add(mul(front2, p * k), mul(up2, q * k)))
+    line(
+      at-low((0.08, 0.55)),
+      at-low((0.92, 0.55)),
+      at-high((0.92, 0)),
+      at-high((0.08, 0)),
+      close: true,
+      fill: palette.neutral.line.lighten(55%),
+      stroke: 0.8pt + bone.text,
+    )
+    // Noyau gélatineux : centré si le disque est parallèle, poussé vers
+    // l'arrière (côté ouvert) si le disque est pincé à l'avant
+    let mid(p) = mul(add(at-low((p, 0.55)), at-high((p, 0))), 0.5)
+    let n-center = mid(if f == 0deg { 0.5 } else { 0.24 })
+    let n-height = (
+      norm(sub(at-high((if f == 0deg { 0.5 } else { 0.24 }, 0)), at-low((
+        if f == 0deg { 0.5 } else { 0.24 },
+        0.55,
+      ))))
+        * 0.38
+    )
+    let ellipse = range(0, 32).map(i => {
+      let a = i * 360deg / 32
+      add(n-center, add(mul(front, 0.17 * k * calc.cos(a)), mul(
+        up,
+        n-height * calc.sin(a),
+      )))
+    })
+    line(
+      ..ellipse,
+      close: true,
+      fill: nucleus.fill.darken(10%),
+      stroke: 0.8pt + nucleus.line,
+    )
+    if f != 0deg {
+      // Le noyau est poussé vers l'arrière
+      let from = add(mid(0.42), mul(front, 0.0))
+      line(
+        from,
+        add(n-center, mul(front, -0.46 * k)),
+        stroke: 1.6pt + nucleus.line,
+        mark: (end: "stealth", fill: nucleus.line, scale: 0.7),
+      )
+    }
     vertebra(o-low, front, up, k)
-    vertebra(o-high, front, up, k)
+    vertebra(o-high, front2, up2, k)
 
-    // Poids W⃗ au centre du disque, décomposé selon le plan du disque
-    let origin = center
-    let weight = (0, -1.7) // même poids pour les deux techniques
+    // Poids de la charge R⃗ et compression, tracés sous la vertèbre du bas pour laisser
+    // voir le disque; seule la composante du poids selon l'axe du rachis
+    // (R cos θ) s'ajoute à la compression
+    let origin = at-low((0.5, -0.05))
+    let weight = (0, -0.6) // même poids pour les deux techniques
     let w-n = mul(up, dot(weight, up))
-    let w-t = mul(front, dot(weight, front))
-    let tip(v) = add(origin, v)
-    let thin = (paint: palette.neutral.text, thickness: 0.8pt, dash: "dashed")
-    line(tip(w-n), tip(weight), stroke: thin)
-    line(tip(w-t), tip(weight), stroke: thin)
-    let force-arrow(v, paint, thickness) = line(origin, tip(v), stroke: thickness + paint, mark: (
+    // Force des érecteurs du rachis : proportionnelle au bras de levier d
+    // (échelle réduite), tirant la vertèbre du haut vers le bas selon l'axe
+    let d = calc.abs(c.at(0) - l5.at(0))
+    let f-m = mul(up, -muscle-scale * d)
+    // Appliquée sur l'apophyse épineuse, un peu en arrière de l'os, et dirigée
+    // vers le bassin (le muscle tire la vertèbre vers le bas)
+    let spine-tip = add(at-high((-0.96, 0.28)), mul(front, -0.25))
+    line(spine-tip, add(spine-tip, f-m), stroke: 3pt + muscle.line, mark: (
       end: "stealth",
-      fill: paint,
-      scale: 1.2,
+      fill: muscle.line,
+      scale: 1.1,
     ))
+    circle(spine-tip, radius: 0.06, fill: muscle.line, stroke: none)
+    content(add(add(spine-tip, mul(f-m, 0.5)), mul(front, -0.4)), tag(
+      paint: muscle.text,
+    )[$arrow(F)_m$])
+    // Compression totale du disque : R cos θ + F_m
+    let comp = add(w-n, f-m)
+    let tip(v) = add(origin, v)
+    let force-arrow(v, paint, thickness) = line(
+      origin,
+      tip(v),
+      stroke: thickness + paint,
+      mark: (
+        end: "stealth",
+        fill: paint,
+        scale: 1.2,
+      ),
+    )
     force-arrow(weight, palette.dark.fill, 2.4pt)
-    force-arrow(w-n, compression.line, 4pt)
-    force-arrow(w-t, shear.line, 4pt)
+    force-arrow(comp, compression.line, 4pt)
     circle(origin, radius: 0.08, fill: palette.dark.fill, stroke: none)
 
-    content(tip(weight), anchor: "north", padding: 0.06, tag[$arrow(W)$])
+    content(tip(weight), anchor: "north", padding: 0.06, tag[$arrow(R)$])
 
-    content((x0 + title-x, -0.35), anchor: "north", text(weight: "semibold", t.title))
+    content((x0 + title-x, -0.35), anchor: "north", text(
+      weight: "semibold",
+      t.title,
+    ))
     content((x0 + title-x, -0.85), anchor: "north", text(size: 9pt, t.subtitle))
   }
 
-  panel(techniques.stoop, x-stoop, (0.9, 3.7), 1.3)
+  panel(techniques.stoop, x-stoop, (0.9, 3.6), 1.3)
   panel(techniques.squat, x-squat, (-0.6, 4.4), 0.2)
 
   // Légende (deux lignes)
@@ -227,9 +368,41 @@
     line((x, y), (x + 0.7, y), stroke: stroke, mark: mark)
     content((x + 0.85, y), anchor: "west", text(size: 9pt, body))
   }
-  let (x1, x2, y1, y2) = (-1.0, 5.6, -1.7, -2.2)
-  item(x1, y1, 2.4pt + palette.dark.fill, (end: "stealth", fill: palette.dark.fill), [Poids $arrow(W)$ (charge et haut du corps)])
-  item(x2, y1, 2pt + lever.line, none, [Bras de levier $d$ (L5/S1)])
-  item(x1, y2, 4pt + compression.line, (end: "stealth", fill: compression.line), [Compression (perpendiculaire au disque)])
-  item(x2, y2, 4pt + shear.line, (end: "stealth", fill: shear.line), [Cisaillement (parallèle au disque)])
+  let (x1, x2, y1, y2, y3) = (-1.0, 5.6, -1.7, -2.2, -2.7)
+  item(
+    x1,
+    y1,
+    2.4pt + palette.dark.fill,
+    (end: "stealth", fill: palette.dark.fill),
+    [Résistance $arrow(R)$ (poids de la charge)],
+  )
+  item(x2, y1, 2pt + lever.line, none, [Bras de levier $d$ (rachis lombaire)])
+  item(
+    x1,
+    y2,
+    3pt + muscle.line,
+    (end: "stealth", fill: muscle.line),
+    [Érecteurs du rachis $arrow(F)_m$ (échelle réduite)],
+  )
+  item(
+    x2,
+    y2,
+    4pt + compression.line,
+    (end: "stealth", fill: compression.line),
+    [Compression du disque ($R cos theta + F_m$)],
+  )
+  // Noyau du disque (petite ellipse)
+  let n-c = (x1 + 0.35, y3)
+  line(
+    ..range(0, 32).map(i => add(n-c, (
+      0.3 * calc.cos(i * 360deg / 32),
+      0.13 * calc.sin(i * 360deg / 32),
+    ))),
+    close: true,
+    fill: nucleus.fill.darken(10%),
+    stroke: 0.8pt + nucleus.line,
+  )
+  content((x1 + 0.85, y3), anchor: "west", text(
+    size: 9pt,
+  )[Noyau du disque (poussé vers l'arrière quand le dos est arrondi)])
 })

@@ -10,14 +10,12 @@
     Author("Mickaël Begon", affiliations: "Université de Montréal"),
     Author("Benjamin Michaud", affiliations: "Université de Sherbrooke"),
   ),
-  date: datetime(year: 2026, month: 11, day: 3),
+  date: datetime(year: 2026, month: 12, day: 1),
   watermark-text: config.watermark,
   chapter-on-same-page: config.chapter-on-same-page,
 )
 
 #todo[
-  - Valider les informations dans tous les chapitres
-  - Valider la correspondance entre les figures et le texte
   - Corriger le français de façon générale
 ]
 

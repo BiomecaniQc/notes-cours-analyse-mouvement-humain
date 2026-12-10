@@ -12,7 +12,7 @@ chapters/<nom>/media/    Images et autres médias du chapitre
 configs/default.toml     Ordre des chapitres par défaut (partagé)
 configs/<nom>.toml       Configurations personnelles (voir plus bas)
 common/                  Gabarit du livre et variables communes
-.vscode/                 Réglages VS Code par défaut
+.vscode/                 Réglages VS Code par défaut et tâches
 ```
 
 ## Première installation
@@ -80,6 +80,23 @@ typst compile main.typ --input config=configs/<nom>.local.toml
 
 Le PDF est produit à côté de `main.typ` (les PDF sont ignorés par Git).
 
+### Compilation rapide
+
+Le mannequin 3D est de loin l'élément le plus lent à compiler.
+Son rendu se règle avec `mannequin-render` dans la configuration :
+
+| Valeur    | Rendu                             | Usage                            |
+|-----------|-----------------------------------|----------------------------------|
+| `"3d"`    | Volumes ombrés (défaut)           | Version finale                   |
+| `"stick"` | En bâtons                         | Rédaction, aperçu dans VS Code   |
+| `"none"`  | Cadre pointillé de substitution   | Vérifications, compilation éclair |
+
+La valeur peut aussi être imposée ponctuellement sans modifier la configuration :
+
+```bash
+typst compile main.typ --input mannequin-render=none
+```
+
 Toujours compiler `main.typ` : les chapitres se référencent entre eux et ne peuvent pas être compilés seuls.
 Dans VS Code, épingler `main.typ` comme fichier principal (`Ctrl+Shift+P` → « Typst: Pin the Main file to the currently opened document » depuis `main.typ`) pour que l'aperçu reste sur le document complet pendant l'édition d'un chapitre.
 
@@ -104,3 +121,20 @@ Un nom de chapitre mal orthographié dans une configuration provoque une erreur 
 
 Retirer un chapitre d'une configuration casse les références (`@...`) qui pointent vers lui depuis les autres chapitres : la compilation échoue en indiquant l'étiquette introuvable.
 Il faut alors aussi retirer ou adapter ces références.
+
+## Automatisations GitHub
+
+Deux actions GitHub sont définies dans `.github/workflows/` (en anglais) :
+
+- **Link check** (`link-check.yml`) : à chaque PR et à chaque _push_ sur `main` qui modifie les sources, ainsi que tous les lundis (un lien peut mourir sans que le dépôt change).
+  Les adresses web sont extraites du document compilé pour chaque configuration versionnée (`typst eval`), puis vérifiées.
+  Les pages et documents sont testés par [lychee](https://github.com/lycheeverse/lychee); les vidéos YouTube, qui répondent « OK » même supprimées, sont testées à part (`.github/scripts/check-youtube.py`).
+  Les liens brisés sont listés dans le résumé de l'action.
+  Lors de la vérification hebdomadaire, ils sont aussi signalés dans une _issue_ « Broken links » (créée, ou complétée par un commentaire si elle est déjà ouverte), ce qui avertit toutes les personnes qui suivent le dépôt; l'_issue_ est fermée automatiquement dès que tous les liens fonctionnent de nouveau.
+  Pour faire la même vérification localement : dans VS Code, `Ctrl+Shift+P` → « Tasks: Run Task » → « Check links », ou en ligne de commande `.github/scripts/check-links.sh [configs/<nom>.toml | --vscode]` (`--vscode` : seulement la configuration de l'aperçu, lue dans `.vscode/settings.json`).
+  [lychee](https://lychee.cli.rs) est utilisé s'il est installé; sinon, une vérification simplifiée avec `curl` est faite.
+- **Compilation** (`compilation.yml`) : un PDF est compilé, en parallèle, pour chaque `configs/<nom>.toml` (sauf `default.toml` et `*.local.toml`).
+  À chaque PR et à chaque _push_ sur `main`, elle sert de test de compilation : les PDF se téléchargent dans la section **Artifacts** au bas de la page de l'exécution (un par configuration).
+  À la publication d'une version (« Release »), les PDF sont aussi ajoutés à la version sous le nom `notes-de-cours-<nom>.pdf`.
+
+Les deux peuvent être lancées à la main avec le bouton **Run workflow** de l'onglet « Actions ».

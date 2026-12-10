@@ -54,7 +54,9 @@
   line(right(-0.05), right(height + 0.05), stroke: tendon)
 
   // Angle de pennation α, entre l'axe du muscle et les fibres
-  let pennation = calc.atan2(rise, width) // angle depuis la verticale
+  // calc.atan2(x, y) : angle du vecteur (rise, width), soit l'angle des fibres
+  // (width, rise) mesuré depuis la verticale
+  let pennation = calc.atan2(rise, width)
   line(left(height), left(height + 1.1), stroke: 0.7pt + palette.neutral.text)
   arc(left(height), start: 90deg, stop: 90deg - pennation, radius: 0.6, anchor: "origin", stroke: 0.7pt + palette.neutral.text)
   content((x0 + 0.42, height + 0.75), anchor: "south-west", padding: 0.02)[$alpha$]

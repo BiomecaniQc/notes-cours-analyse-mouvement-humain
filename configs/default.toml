@@ -9,13 +9,14 @@
 # puis compiler avec :
 #   typst compile main.typ --input config=configs/<nom>.toml
 
-title = "Note de cours"
+title = "Notes de cours"
 lecture-code = ""
 lecture-title = ""
 chapter-on-same-page = true
 watermark = "Document de travail"
-# Mannequin en 3D (lent à compiler) ou en bâtons (rapide, pour le développement)
-render-3d-mannequin = true
+# Rendu du mannequin : "3d" (lent à compiler), "stick" (en bâtons, rapide,
+# pour le développement) ou "none" (cadre de substitution, le plus rapide)
+mannequin-render = "3d"
 
 chapters-to-include = [
   "informations-preliminaires",

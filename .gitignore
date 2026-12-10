@@ -1,5 +1,7 @@
 # General
-.vscode
+.vscode/*
+!.vscode/settings.json.default
+!.vscode/tasks.json
 .idea
 _things
 desktop.ini

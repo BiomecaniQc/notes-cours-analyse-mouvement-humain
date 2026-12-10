@@ -45,7 +45,13 @@
       let e = s * w * calc.sin(t * 180deg)
       add(lerp(a, b, t), (e * nx, e * ny))
     })
-    line(..side(1), ..side(-1).rev(), close: true, fill: muscle.fill, stroke: 0.8pt + muscle.line)
+    line(
+      ..side(1),
+      ..side(-1).rev(),
+      close: true,
+      fill: muscle.fill,
+      stroke: 0.8pt + muscle.line,
+    )
     // quelques fibres
     for k in (-0.5, 0, 0.5) {
       line(..side(k), stroke: 0.5pt + muscle.line)
@@ -59,19 +65,35 @@
       // Os
       line(hip, knee, stroke: bone)
       line(knee, ankle, stroke: bone)
-      line(ankle, heel, toe, ankle, close: true, fill: palette.neutral.line.lighten(35%), stroke: (
-        paint: palette.neutral.line.lighten(35%),
-        thickness: 3pt,
-        join: "round",
-      ))
+      line(
+        ankle,
+        heel,
+        toe,
+        ankle,
+        close: true,
+        fill: palette.neutral.line.lighten(35%),
+        stroke: (
+          paint: palette.neutral.line.lighten(35%),
+          thickness: 3pt,
+          join: "round",
+        ),
+      )
 
       // Muscle et tendons
       let (origin, a, b) = if kind == "mono" {
         // Soléaire : de la face postérieure du tibia au calcanéum
-        (behind(knee, ankle, 0.12, 0.12), behind(knee, ankle, 0.22, 0.36), behind(knee, ankle, 0.7, 0.36))
+        (
+          behind(knee, ankle, 0.12, 0.12),
+          behind(knee, ankle, 0.22, 0.36),
+          behind(knee, ankle, 0.7, 0.36),
+        )
       } else {
         // Gastrocnémien : des condyles fémoraux au calcanéum
-        (behind(knee, hip, 0.14, 0.14), behind(knee, ankle, -0.02, 0.5), behind(knee, ankle, 0.55, 0.5))
+        (
+          behind(knee, hip, 0.14, 0.14),
+          behind(knee, ankle, -0.02, 0.5),
+          behind(knee, ankle, 0.55, 0.5),
+        )
       }
       line(origin, a, stroke: tendon)
       line(b, heel, stroke: tendon)
@@ -81,9 +103,19 @@
       let crosses = if kind == "mono" { ("ankle",) } else { ("knee", "ankle") }
       for (name, p) in (("hip", hip), ("knee", knee), ("ankle", ankle)) {
         if name in crosses {
-          circle(p, radius: 0.2, fill: crossed.fill, stroke: 1.4pt + crossed.line)
+          circle(
+            p,
+            radius: 0.2,
+            fill: crossed.fill,
+            stroke: 1.4pt + crossed.line,
+          )
         } else {
-          circle(p, radius: 0.14, fill: white, stroke: 1pt + palette.neutral.line)
+          circle(
+            p,
+            radius: 0.14,
+            fill: white,
+            stroke: 1pt + palette.neutral.line,
+          )
         }
       }
 
@@ -93,7 +125,9 @@
         line((at.at(0) + 0.05, y), target, stroke: 0.6pt + palette.neutral.text)
         content(at, anchor: "east", padding: 0.08, text(size: 9pt, body))
       }
-      label(lerp(a, b, 0.5), lerp(a, b, 0.5).at(1) + 0.15, text(fill: muscle.text)[Muscle])
+      label(lerp(a, b, 0.5), lerp(a, b, 0.5).at(1) + 0.15, text(
+        fill: muscle.text,
+      )[Muscle])
       label(lerp(b, heel, 0.5), 0.75, [Tendon])
 
       content((0.2, -0.35), anchor: "north", text(weight: "semibold", title))
@@ -101,13 +135,27 @@
     })
   }
 
-  panel(0, "mono", [Mono-articulaire], [Soléaire (cheville)])
-  panel(5, "bi", [Bi-articulaire], [Gastrocnémien (genou et cheville)])
+  panel(0, "mono", [Monoarticulaire], [Soléaire (cheville)])
+  panel(5, "bi", [Biarticulaire], [Gastrocnémien (genou et cheville)])
 
   // Légende
   let (lx, ly) = (1.4, -1.75)
-  circle((lx, ly), radius: 0.2, fill: crossed.fill, stroke: 1.4pt + crossed.line)
-  content((lx + 0.35, ly), anchor: "west", text(size: 9pt)[Articulation croisée par le muscle])
-  circle((lx, ly - 0.55), radius: 0.14, fill: white, stroke: 1pt + palette.neutral.line)
-  content((lx + 0.35, ly - 0.55), anchor: "west", text(size: 9pt)[Articulation non croisée])
+  circle(
+    (lx, ly),
+    radius: 0.2,
+    fill: crossed.fill,
+    stroke: 1.4pt + crossed.line,
+  )
+  content((lx + 0.35, ly), anchor: "west", text(
+    size: 9pt,
+  )[Articulation croisée par le muscle])
+  circle(
+    (lx, ly - 0.55),
+    radius: 0.14,
+    fill: white,
+    stroke: 1pt + palette.neutral.line,
+  )
+  content((lx + 0.35, ly - 0.55), anchor: "west", text(
+    size: 9pt,
+  )[Articulation non croisée])
 })

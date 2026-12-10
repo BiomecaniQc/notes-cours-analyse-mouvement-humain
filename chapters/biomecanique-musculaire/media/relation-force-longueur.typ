@@ -91,7 +91,7 @@
     p((h-opt-start + h-opt-end) / 2, 0),
     anchor: "north",
     padding: 0.12,
-  )[$L_"opt"$]
+  )[$L_0$]
 
   // Sarcomères représentatifs sous chaque zone
   let samples = (

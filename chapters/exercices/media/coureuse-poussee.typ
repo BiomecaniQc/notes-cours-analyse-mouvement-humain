@@ -6,7 +6,7 @@
 // Coureuse en phase d'accélération, vue de profil (vers la gauche, comme la
 // figure d'origine) : tronc penché vers l'avant, jambe d'appui tendue derrière
 // le corps (pied au sol), jambe avant fléchie et levée, bras opposés aux
-// jambes. La poussée verticale au sol (1000 N) part de la pointe du pied
+// jambes. La réaction verticale du sol (1000 N) part de la pointe du pied
 // d'appui. Force normale verticale (donnée de l'énoncé, le long de l'axe y) :
 // vecteur en vert.
 

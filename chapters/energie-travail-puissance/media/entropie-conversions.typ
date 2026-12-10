@@ -21,18 +21,19 @@
   // Chaleur en rouge, comme la « perte en chaleur » de la figure suivante
   let heat = palette.red
 
-  // Toutes les formes d'énergie en bleu, de plus en plus estompé au fil des
-  // conversions (l'énergie disponible diminue)
-  let faded(amount) = (
-    fill: palette.blue.fill.lighten(amount),
-    line: palette.blue.line.lighten(amount),
-    text: palette.blue.text.lighten(amount * 0.6),
+  // Une couleur par forme d'énergie (Énergie 1 en bleu, Énergie 2 en violet),
+  // de plus en plus estompée au fil des conversions (l'énergie disponible
+  // diminue) : la reconversion en Énergie 1 reprend le bleu du départ
+  let faded(shade, amount) = (
+    fill: shade.fill.lighten(amount),
+    line: shade.line.lighten(amount),
+    text: shade.text.lighten(amount * 0.6),
   )
   // Blocs successifs : (nom, couleur, énergie relative)
   let blocks = (
-    ([Énergie 1], faded(0%), 1.0),
-    ([Énergie 2], faded(35%), efficiency),
-    ([Énergie 1], faded(60%), efficiency * efficiency),
+    ([Énergie 1], faded(palette.blue, 0%), 1.0),
+    ([Énergie 2], faded(palette.purple, 25%), efficiency),
+    ([Énergie 1], faded(palette.blue, 50%), efficiency * efficiency),
   )
   let x-of(i) = i * (box-w + gap)
 

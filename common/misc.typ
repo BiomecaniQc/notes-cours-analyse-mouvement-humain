@@ -35,7 +35,7 @@
         #set list(marker: e => if e == 0 {} else {
           [#h(0.6em) ---]
         })
-        *Exemple de questions dans:*
+        *Exemples de questions dans:*
         #body
       ],
     ),

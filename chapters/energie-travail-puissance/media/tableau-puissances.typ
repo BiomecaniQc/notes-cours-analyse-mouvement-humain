@@ -56,9 +56,9 @@
   let sum-p = range(n).map(i => p-shoulder.at(i) + p-elbow.at(i))
   let abs-sum = sum-p.map(calc.abs)
   let sum-abs = range(n).map(i => calc.abs(p-shoulder.at(i)) + calc.abs(p-elbow.at(i)))
-  // Aire (trapèze) entre l'instant précédent et l'instant courant
-  let area(values, i) = if i == 0 { none } else { (values.at(i - 1) + values.at(i)) / 2 * dt }
-  let total(values) = range(1, n).map(i => area(values, i)).sum()
+  // Aire (trapèze) entre l'instant courant et l'instant suivant
+  let area(values, i) = if i == n - 1 { none } else { (values.at(i) + values.at(i + 1)) / 2 * dt }
+  let total(values) = range(0, n - 1).map(i => area(values, i)).sum()
 
   // Réponse en filigrane (même gris que dans le chapitre de cinétique), vide
   // ou écrite normalement

@@ -1,9 +1,9 @@
 #import "../../common/lib.typ": *
 
-= Des pages-web intéressantes
+= Des pages Web intéressantes
 <sec:interesting-web-pages>
 
-Les termes relatifs à la biomécanique sont classés par ordre alphabétique
+Les termes relatifs à la biomécanique sont classés par ordre alphabétique.
 
 #table(
   columns: 2,
@@ -39,7 +39,7 @@ Les termes relatifs à la biomécanique sont classés par ordre alphabétique
   [Ergomètre], [ https://fr.wikipedia.org/wiki/Ergom%C3%A8tre],
   [Force],
   [ https://fr.wikipedia.org/wiki/Force_%28physique%29],
-  [Joule (Unité)], [ https://fr.wikipedia.org/wiki/Joule],
+  [Joule (unité)], [ https://fr.wikipedia.org/wiki/Joule],
   [Leviers],
   [ https://fr.wikipedia.org/wiki/Levier_(m%C3%A9canique)],
   [Loi de Coulomb],
@@ -51,7 +51,7 @@ Les termes relatifs à la biomécanique sont classés par ordre alphabétique
   [ https://fr.wikipedia.org/wiki/Moment_(m%C3%A9canique)],
   [Newton (lois du mouvement)],
   [ https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton],
-  [Newton (Unité)],
+  [Newton (unité)],
   [ https://fr.wikipedia.org/wiki/Newton_%28unit%C3%A9%29],
   [Parallaxe], [ https://fr.wikipedia.org/wiki/Parallaxe],
   [Poids],
@@ -78,13 +78,13 @@ Les termes relatifs à la biomécanique sont classés par ordre alphabétique
   [Symboles mathématiques],
   [ https://fr.wikipedia.org/wiki/Table_des_symboles_math%C3%A9matiques],
   [Système international],
-  [ https://www.ichv.ch/default.asp?contentID=646],
+  [ https://fr.wikipedia.org/wiki/Syst%C3%A8me_international_d%27unit%C3%A9s],
   [Temps de pose],
   [ https://fr.wikipedia.org/wiki/Temps_de_pose],
   [Thalès (théorème)],
   [ https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Thal%C3%A8s],
   [Théorème #moment-cinetique.du],
-  [ https://fr.wikipedia.org/wiki/Theoreme_du_moment_cinetique],
+  [ https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_du_moment_cin%C3%A9tique],
   [Thermodynamique], [ https://fr.wikipedia.org/wiki/Thermodynamique],
   [Travail d'une force],
   [ https://fr.wikipedia.org/wiki/Travail_d%27une_force],
@@ -92,5 +92,5 @@ Les termes relatifs à la biomécanique sont classés par ordre alphabétique
   [Vitesse relative],
   [ https://fr.wikipedia.org/wiki/Vitesse_relative],
   [Vitesse], [ https://fr.wikipedia.org/wiki/Vitesse],
-  [Watt (Unité)], [ https://fr.wikipedia.org/wiki/Watt],
+  [Watt (unité)], [ https://fr.wikipedia.org/wiki/Watt],
 )
