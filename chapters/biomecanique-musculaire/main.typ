@@ -29,7 +29,7 @@ Le biomécanicien a recours à un modèle pour estimer les coordinations muscula
 === Rôle et fonction des muscles
 Tous les muscles ne nous intéressent pas dans l'analyse du mouvement.
 Le système musculaire se divise en trois catégories: le muscle cardiaque, les muscles lisses, qui forment la paroi de certains organes internes, et les muscles squelettiques, reliés aux os pour permettre la mise en mouvement du squelette.
-Le muscle cardiaque et les muscles squelettiques, appelés également muscles de la vie de relation, sont striés.
+Les muscles squelettiques (appelés également muscles de la vie de relation) et le muscle cardiaque sont striés.
 Toutefois, le cœur est à contraction involontaire pour la survie de tous.
 Les muscles squelettiques, au nombre de plus de 600, représentent entre $40$ et $45%$ de la masse corporelle.
 Lors de la contraction musculaire, le muscle produit une force qui tend à mettre des segments en rotation autour des articulations, selon ses origines et ses terminaisons.
@@ -48,8 +48,8 @@ Les fibres peuvent être parallèles à l'axe longitudinal du muscle ou être ob
 
 La force musculaire maximale dépend principalement du nombre de fibres en parallèle que l'on définit également comme la surface de section physiologique du muscle.
 Cette surface s'obtient en coupant le muscle perpendiculairement à l'orientation de ses fibres.
-La vitesse de contraction maximale tout comme l'amplitude de raccourcissement dépend, quant à elle, du nombre de fibres musculaires placées en série, c'est-à-dire selon la direction de contraction du muscle.
-Lorsque les fibres sont parallèles à l'axe longitudinal du muscle, il y a beaucoup de fibres en série et peu en parallèle.
+La vitesse de contraction maximale tout comme l'amplitude de raccourcissement dépend, quant à elle, de la longueur des fibres musculaires, c'est-à-dire du nombre de sarcomères placés en série selon la direction de contraction du muscle.
+Lorsque les fibres sont parallèles à l'axe longitudinal du muscle, elles sont généralement longues (plusieurs sarcomères en série) et peu nombreuses en parallèle.
 Un tel muscle peut donc se raccourcir sur une grande amplitude, mais il ne produira pas beaucoup de force.
 Au contraire, les muscles pennés ou bipennés peuvent produire plus de force mais ont une amplitude de raccourcissement plus faible.
 
@@ -67,18 +67,18 @@ Pour un volume égal, un muscle penniforme peut produire une force plus grande, 
     align: horizon,
 
     [Configuration], [Représentation], [Exemples],
-    [Parallèle], muscle-icon("parallele"), [Sartorius, rhomboïdes, grand rond],
-    [Fusiforme], muscle-icon("fusiforme"), [Biceps, brachial antérieur],
-    [Circulaire], muscle-icon("circulaire"), [Orbiculaire],
+    [Parallèle], muscle-icon("parallele"), [Sartorius, droit de l'abdomen],
+    [Fusiforme], muscle-icon("fusiforme"), [Biceps brachial],
+    [Circulaire],
+    muscle-icon("circulaire"),
+    [Orbiculaires de la bouche\ et de l'œil],
 
     [Penniforme ou\ semi-penniforme],
     muscle-icon("penniforme"),
-    [Semi-membraneux, psoas-iliaque,\ gastrocnémiens],
+    [Long extenseur des orteils,\ semi-membraneux],
 
-    [Bipenniforme], muscle-icon("bipenniforme"), [Deltoïde, grand fessier],
-    [En éventail],
-    muscle-icon("eventail"),
-    [Grand pectoral, moyen et\ petit fessiers],
+    [Bipenniforme], muscle-icon("bipenniforme"), [Droit fémoral],
+    [En éventail], muscle-icon("eventail"), [Grand pectoral, temporal],
   )
 ])
 
@@ -126,7 +126,7 @@ On commence progressivement à dissocier les composants du muscle (tendons, fasc
 )
 
 === Relation force-longueur
-Le muscle produit une force maximale en fonction de son état, c'est-à-dire de son étirement (longueur par rapport à la longueur de repos) et de sa vitesse de raccourcissement.
+Le muscle produit une force maximale en fonction de son état, c'est-à-dire de son étirement (longueur par rapport à la longueur optimale $L_0$) et de sa vitesse de raccourcissement.
 On parle alors des relations force-longueur ($f_l$) et force-vitesse ($f_v$).
 
 La relation force-longueur, qui a grossièrement la forme d'un U inversé, s'explique par le nombre de ponts actomyosine au moment de la contraction.
@@ -157,7 +157,7 @@ Avec l'allongement du muscle et, par conséquent, des tissus non contractiles, l
 
 On connait cette sensation, par exemple lors des étirements passifs des ischiojambiers.
 Nous disposons d'une grande amplitude de mouvement avant d'arriver à une sensation de "tiraillement" due à l'étirement des tissus conjonctifs; il ne reste alors que quelques degrés de flexion de la cuisse par rapport au bassin avant d'atteindre l'amplitude maximale et de sentir une très forte tension dans le muscle.
-L'amplitude articulaire n'est pas toujours limitée par les tissus conjonctifs des muscles (#eg, flexion de la hanche, flexion plantaire, extension de l'épaule) mais peut aussi provenir d'un contact os--os (#eg, extension du coude ou du poignet) ou de structures tendineuses ou ligamentaires (#eg, abduction/adduction du genou).
+L'amplitude articulaire n'est pas toujours limitée par les tissus conjonctifs des muscles (#eg, flexion de la hanche, flexion plantaire, extension de l'épaule) mais peut aussi provenir d'un contact os--os (#eg, extension du coude) ou de structures tendineuses ou ligamentaires (#eg, abduction/adduction du genou).
 
 Lorsqu'on s'intéresse au muscle non plus isolé, mais dans une condition anatomique réelle où il a pour objectif de mettre en rotation les segments corporels, la compréhension devient plus complexe, car il faut prendre en compte les insertions des muscles pour déterminer leurs leviers, qui peuvent être plus ou moins avantageux.
 Prenons l'exemple des tractions ou _chin-up_: la phase la plus difficile est de passer des coudes tendus à une légère flexion.

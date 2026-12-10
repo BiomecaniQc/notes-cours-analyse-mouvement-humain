@@ -125,5 +125,5 @@ Comme cette action de flexion plantaire se produit à la fois lors des mouvement
 
 Quand la vitesse de marche augmente, la période de double appui se réduit de plus en plus jusqu'à devenir inexistante.
 À cet instant, on court.
-La course se caractérise par une succession de simples appuis ($70-80%$ du temps d'un cycle) et de phases aériennes ($20-30%$).
+La course se caractérise par une succession de simples appuis ($70-80%$ du temps d'un cycle) et de phases aériennes ($20-30%$).#todo[Proposition à vérifier : la transition marche-course est brusque (vers #qty[2][m/s]) plutôt que progressive; les pourcentages $70-80%$ / $20-30%$ valent pour une course lente, alors qu'en sprint l'appui descend sous $50%$ du cycle (ils dépendent donc de la vitesse).]
 Le simple appui se divise en une période de réception suivie d'une période de poussée; vient ensuite la phase d'oscillation.
