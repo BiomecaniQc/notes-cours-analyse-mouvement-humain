@@ -139,13 +139,14 @@
     let obj-center = in-bag((ob + ot / 2, oh + oz / 2))
     line(obj-center, sub(obj-center, (0, 1.2)), stroke: 2.4pt + palette.dark.fill, mark: (end: "stealth", fill: palette.dark.fill))
     circle(obj-center, radius: 0.06, fill: palette.dark.fill, stroke: none)
-    content(sub(obj-center, (0, 1.2)), anchor: "north", padding: 0.06, tag[$arrow(W)$])
 
     // Bras de levier du poids par rapport à L5/S1
     line(l5, (obj-center.at(0), l5.at(1)), stroke: 2.4pt + lever.line)
     line((obj-center.at(0), l5.at(1)), obj-center, stroke: (paint: lever.line, thickness: 0.7pt, dash: "dashed"))
     content(((l5.at(0) + obj-center.at(0)) / 2, l5.at(1)), anchor: "north", padding: 0.12, tag(paint: lever.text)[$d$])
     circle(l5, radius: 0.07, fill: white, stroke: 1.2pt + palette.dark.fill)
+    // Étiquette du poids, dessinée en dernier, à gauche de la flèche
+    content(sub(obj-center, (0, 1.2)), anchor: "north-east", padding: 0.06, tag[$arrow(R)$])
 
     content((x0 - 0.3, -0.35), anchor: "north", align(center, text(weight: "semibold", fill: c.shade.text, c.title)))
   }
@@ -156,7 +157,7 @@
   // Légende
   let ly = -2.0
   line((-1.6, ly), (-0.9, ly), stroke: 2.4pt + palette.dark.fill, mark: (end: "stealth", fill: palette.dark.fill))
-  content((-0.75, ly), anchor: "west", text(size: 9pt)[Poids $arrow(W)$ de l'objet lourd])
-  line((3.4, ly), (4.1, ly), stroke: 2.4pt + lever.line)
-  content((4.25, ly), anchor: "west", text(size: 9pt)[Bras de levier $d$ (L5/S1)])
+  content((-0.75, ly), anchor: "west", text(size: 9pt)[Résistance $arrow(R)$ (poids de l'objet lourd)])
+  line((4.4, ly), (5.1, ly), stroke: 2.4pt + lever.line)
+  content((5.25, ly), anchor: "west", text(size: 9pt)[Bras de levier $d$ (L5/S1)])
 })

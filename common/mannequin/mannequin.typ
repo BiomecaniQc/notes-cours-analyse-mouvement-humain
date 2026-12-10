@@ -163,6 +163,10 @@
 // Cinématique directe : renvoie les repères et les points 3D du squelette
 // ---------------------------------------------------------------------------
 
+// Hauteur de l'articulation du thorax sur le tronc (taille), au-dessus des
+// hanches, en fraction de la taille
+#let _waist-height = 0.12
+
 #let _skeleton(pose, size, sex) = {
   let d = (:)
   for (k, v) in _dims.at(sex) { d.insert(k, v * size) }
@@ -193,22 +197,31 @@
     _rot-x(_angle(pose, "trunk", "lateral")),
     _rot-z(_angle(pose, "trunk", "rotation")),
   ))
-  let head = child(trunk, (0, 0, d.neck-height), _chain(
+  // Thorax : articulé sur le tronc à la taille (rachis lombaire), pour
+  // arrondir le dos; aligné avec le tronc par défaut
+  let waist = _waist-height * size
+  let thorax = child(trunk, (0, 0, waist), _chain(
+    _rot-y(_angle(pose, "thorax", "flexion")),
+    _rot-x(_angle(pose, "thorax", "lateral")),
+    _rot-z(_angle(pose, "thorax", "rotation")),
+  ))
+  let head = child(thorax, (0, 0, d.neck-height - waist), _chain(
     _rot-y(_angle(pose, "head", "flexion")),
     _rot-x(_angle(pose, "head", "lateral")),
     _rot-z(_angle(pose, "head", "rotation")),
   ))
 
-  let frames = (root: root, trunk: trunk, head: head)
+  let frames = (root: root, trunk: trunk, thorax: thorax, head: head)
   let points = (
     pelvis: root.origin,
+    waist: thorax.origin,
     neck: head.origin,
   )
 
   // Membres (les segments pendent vers le bas, -z)
   for (side, s) in (("r", -1), ("l", 1)) {
     // Bras
-    let shoulder = child(trunk, (0, s * d.shoulder-half-width, d.shoulder-height), _chain(
+    let shoulder = child(thorax, (0, s * d.shoulder-half-width, d.shoulder-height - waist), _chain(
       _rot-y(-_angle(pose, "shoulder-" + side, "flexion")),
       _rot-x(s * _angle(pose, "shoulder-" + side, "abduction")),
       _rot-z(s * _angle(pose, "shoulder-" + side, "rotation")),
@@ -280,7 +293,7 @@
   let data = segment-data.at(sex)
   let vertex = _at(head, (0, 0, d.head-top))
   let head-com = _at(head, (0, 0, d.head-top - data.head.com * data.head.length * size))
-  let suprasternale = _at(trunk, (0, 0, data.trunk.length * size))
+  let suprasternale = _at(thorax, (0, 0, data.trunk.length * size - waist))
   let trunk-com = _add(
     _scale(suprasternale, 1 - data.trunk.com),
     _scale(root.origin, data.trunk.com),
@@ -326,13 +339,13 @@
     chest: (
       ("trunk", (0, -0.028, 0.12), 0.042), // taille
       ("trunk", (0, 0.028, 0.12), 0.042),
-      ("trunk", (0.006, -0.046, 0.215), 0.046), // poitrine
-      ("trunk", (0.006, 0.046, 0.215), 0.046),
-      ("trunk", (-0.004, -0.03, 0.272), 0.03), // trapèzes
-      ("trunk", (-0.004, 0.03, 0.272), 0.03),
+      ("thorax", (0.006, -0.046, 0.215), 0.046), // poitrine
+      ("thorax", (0.006, 0.046, 0.215), 0.046),
+      ("thorax", (-0.004, -0.03, 0.272), 0.03), // trapèzes
+      ("thorax", (-0.004, 0.03, 0.272), 0.03),
     ),
     neck: (
-      ("trunk", (0, 0, 0.29), 0.025),
+      ("thorax", (0, 0, 0.29), 0.025),
       ("head", (0.004, 0, 0.02), 0.023),
     ),
     head: (
@@ -364,15 +377,15 @@
     chest: (
       ("trunk", (-0.004, -0.02, 0.135), 0.036), // taille
       ("trunk", (-0.004, 0.02, 0.135), 0.036),
-      ("trunk", (0.002, -0.038, 0.225), 0.04), // cage thoracique
-      ("trunk", (0.002, 0.038, 0.225), 0.04),
-      ("trunk", (0.03, -0.034, 0.222), 0.036), // seins
-      ("trunk", (0.03, 0.034, 0.222), 0.036),
-      ("trunk", (-0.006, -0.028, 0.28), 0.027), // trapèzes
-      ("trunk", (-0.006, 0.028, 0.28), 0.027),
+      ("thorax", (0.002, -0.038, 0.225), 0.04), // cage thoracique
+      ("thorax", (0.002, 0.038, 0.225), 0.04),
+      ("thorax", (0.03, -0.034, 0.222), 0.036), // seins
+      ("thorax", (0.03, 0.034, 0.222), 0.036),
+      ("thorax", (-0.006, -0.028, 0.28), 0.027), // trapèzes
+      ("thorax", (-0.006, 0.028, 0.28), 0.027),
     ),
     neck: (
-      ("trunk", (0, 0, 0.3), 0.021),
+      ("thorax", (0, 0, 0.3), 0.021),
       ("head", (0.004, 0, 0.02), 0.019),
     ),
     head: (
@@ -401,9 +414,11 @@
   let r = shape.limbs
   let sphere(frame, v, radius) = (_at(frame, _scale(v, size)), radius * size)
   let ball(point, radius) = (point, radius * size)
+  // Les sphères du thorax sont données par rapport aux hanches, comme celles
+  // du tronc
   let volume(key) = shape.at(key).map(((frame, v, radius)) => sphere(
     f.at(frame),
-    v,
+    if frame == "thorax" { _add(v, (0, 0, -_waist-height)) } else { v },
     radius,
   ))
 
@@ -528,7 +543,8 @@
 
 /// Dessine le mannequin dans un canevas CeTZ.
 ///
-/// - pose (dictionary): angles articulaires. Clés : `trunk`, `head`
+/// - pose (dictionary): angles articulaires. Clés : `trunk` (sur le bassin),
+///   `thorax` (sur le tronc, à la taille : dos arrondi), `head`
 ///   (flexion, lateral, rotation), `shoulder-r/l` et `hip-r/l` (flexion,
 ///   abduction, rotation), `elbow-r/l`, `knee-r/l`, `ankle-r/l` (flexion),
 ///   `wrist-r/l` (flexion, deviation), et `global` (position, yaw, pitch,
@@ -573,7 +589,7 @@
   }
   // Tronc et ceintures
   line(to-screen(pts.at("hip-r")), to-screen(pts.at("hip-l")), stroke: stroke(false))
-  line(to-screen(hips), to-screen(neck), stroke: stroke(false))
+  line(to-screen(hips), to-screen(pts.waist), to-screen(neck), stroke: stroke(false))
   line(to-screen(pts.at("shoulder-r")), to-screen(pts.at("shoulder-l")), stroke: stroke(false))
   for (i, side) in sides.enumerate() {
     limb(side, ("shoulder", "elbow", "wrist", "hand"), i == 0)

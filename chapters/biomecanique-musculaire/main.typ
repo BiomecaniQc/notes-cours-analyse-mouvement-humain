@@ -181,7 +181,7 @@ Il est enfin possible, par soustraction, d'obtenir la force produite par les él
 === Relation force-vitesse
 En ce qui concerne la relation force-vitesse, le muscle n'est pas non plus capable de produire une force égale quelle que soit sa vitesse de raccourcissement (pour une contraction concentrique) ou d'allongement (lors d'une contraction excentrique).
 
-La relation force-vitesse décrit deux hyperboles selon que la vitesse est positive (#ie, contraction concentrique) ou négative (#ie, contraction excentrique).
+La relation force-vitesse dépend du sens de la vitesse : en contraction concentrique (vitesse positive), elle suit une hyperbole (relation de Hill); en contraction excentrique (vitesse négative), la force augmente au-delà de la force isométrique puis plafonne.
 
 
 #figure(

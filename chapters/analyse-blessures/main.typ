@@ -45,6 +45,7 @@ Avec les répétitions, le comportement viscoélastique, c'est-à-dire la résis
 Les étirements interviennent sur trois facteurs favorisant la contraction musculaire: l'augmentation de chaleur dans le muscle, l'élasticité du complexe muscle-tendon et la longueur du muscle.
 Avant l'exercice, ils vont augmenter l'élasticité du collagène et, après l'exercice, ils aideraient à retrouver l'amplitude articulaire.
 Toutefois, les étirements ne diminuent pas le risque de courbatures.
+De plus, pratiqués seuls, ils n'ont pas d'effet préventif clairement démontré sur les blessures : c'est un échauffement actif et complet (#eg, programme FIFA 11+ en soccer) qui réduit le risque de blessure.
 
 Dans les activités techniques, la mise en charge cyclique des tissus est importante pour assurer un bon contrôle du mouvement et éviter des erreurs techniques à cause d'un échauffement trop court.
 L'échauffement a aussi pour objectif d'augmenter la température à l'intérieur du muscle.
@@ -86,7 +87,7 @@ Selon les tissus qui limitent normalement le mouvement, cet excès va entrainer 
 
 Les ligaments ont une certaine élasticité avec un comportement quasi linéaire.
 Toutefois, une déformation trop importante va causer des microdéchirures, jusqu'à la rupture.
-Par exemple, le ligament croisé antérieur du genou est lésé pour un étirement de #qty[4][mm].
+Par exemple, le ligament croisé antérieur du genou est lésé lorsqu'il s'allonge d'environ $10$ à $20%$ de sa longueur, soit quelques millimètres seulement.
 Après une telle blessure, la récupération est longue.
 Même après 40 semaines, voire une année, le ligament ne possède pas ses caractéristiques structurelles et fonctionnelles initiales.
 
@@ -102,18 +103,22 @@ Dès que le haut du dos s'arrondit vers l'avant (en position debout ou assise), 
 Par contre, une position assise, dos arrondi et penché vers l'arrière, réduit cette force de compression.
 
 Selon un autre aspect, l'action de soulever une charge#footnote[N'hésitez pas à visiter ce site de l'IRSST #link("https://www.irsst.qc.ca/manutention/fr/accueil.html")] (#eg, un sac d'école, une boite de papier) peut entrainer des contraintes plus ou moins importantes sur le rachis lombaire en fonction de la technique utilisée.
-Une fois de plus, les techniques où le haut du tronc est arrondi occasionnent de fortes contraintes, surtout lorsque les genoux restent tendus.
-Dans cette technique dite "stoop", la flexion intervertébrale nécessaire pour obtenir la courbure du rachis est importante, ce qui entraine davantage de forces de cisaillement entre les vertèbres.
+Dans la technique dite « stoop » (@fig:stoop-technique), les genoux restent tendus et le dos s'arrondit; deux phénomènes s'additionnent alors.
+D'une part, la charge est loin du rachis (grand bras de levier $d$) : pour équilibrer son moment, les muscles érecteurs du rachis, dont le bras de levier est très court (environ #qty[5][cm]), doivent produire une force très importante, qui comprime fortement les disques intervertébraux.
+D'autre part, la flexion des vertèbres lombaires pince l'avant des disques : leur noyau, de consistance gélatineuse, est poussé vers l'arrière et étire la partie postérieure du disque.
+Répétée sous une forte compression, cette situation peut fissurer le disque jusqu'à la hernie discale.
+
+Ces contraintes sont réduites avec la technique « squat » : la personne fléchit les genoux, garde le dos droit et la charge le plus près possible de son corps.
+Le bras de levier $d$ diminue, et avec lui la force des érecteurs du rachis et la compression des disques; les vertèbres restent parallèles et le noyau reste centré.
+Les extenseurs des genoux sont alors davantage mis à contribution.
 
 // https://anatomywarehouse.com/lifting-demonstration-figure-model-a-100312
 
 #figure(
   scaled-include(path("media/levage-stoop-squat.typ"), width: 100%),
-  caption: [Soulever une charge : bras de levier $d$ de la charge par rapport au rachis lombaire (L5/S1) et forces de compression et de cisaillement sur une vertèbre lombaire, selon la technique.],
-)
+  caption: [Soulever une charge : bras de levier $d$ de la charge par rapport au rachis lombaire et, dans la loupe, forces sur le disque entre deux vertèbres lombaires. En « stoop », le grand bras de levier impose une grande force aux érecteurs du rachis ($arrow(F)_m$, échelle réduite), donc une forte compression du disque; la flexion pince l'avant du disque et pousse son noyau vers l'arrière. En « squat », la compression est plus faible et le disque reste parallèle.],
+)<fig:stoop-technique>
 
-Cette contrainte peut être réduite si la personne garde son buste droit, fléchit les genoux et garde la charge le plus près possible de son corps, soit la méthode "squat".
-Les extenseurs des genoux sont mis davantage à contribution et les vertèbres sont sollicitées principalement en compression.
 
 En ergonomie, l'organisation du poste de travail permet de réduire considérablement les #link("https://fr.wikipedia.org/wiki/Troubles_musculosquelettiques")[troubles musculosquelettiques].
 Prenons l'exemple d'un poste de travail de bureautique (travail devant un ordinateur).
@@ -138,7 +143,7 @@ L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de
 - une courroie à la taille, à la poitrine;
 - des courroies latérales pour stabiliser les objets.
 
-De plus, il est conseillé de mettre les objets lourds près du dos et au bas du sac pour limiter le moment de leur poids et permettre un bon appui sur le bassin.
+De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin.
 Les objets pointus doivent être dirigés vers l'extérieur pour éviter les points de pression.
 
 #figure(
