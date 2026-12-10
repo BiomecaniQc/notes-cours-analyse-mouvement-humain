@@ -24,7 +24,8 @@ La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la c
 
 
 #interesting-note[
-  Par exemple, sur une piste d'athlétisme un élève court du point $A$ au point $B$. Sa distance parcourue est estimée à #qty[220][m].
+  Par exemple, sur une piste d'athlétisme un élève court du point $A$ au point $B$.
+  Sa distance parcourue est estimée à #qty[220][m].
   Son déplacement peut se calculer en connaissant les positions de $A$ et $B$:
   $ A = vec(60, 10) "et" B = vec(80, 80). $
 
@@ -150,7 +151,10 @@ La vitesse instantanée fait appel à la notion de dérivée.
       inset: 6pt,
       [primitive], [fonction], [dérivée],
       [$display(1/2) x^2$], [$x$], [$1$],
-      [$display(x^(n+1) / (n+1))$ #h(0.3em) ($n != -1$)], [$x^n$], [$n x^(n-1)$],
+      [$display(x^(n+1) / (n+1))$ #h(0.3em) ($n != -1$)],
+      [$x^n$],
+      [$n x^(n-1)$],
+
       [$k x$], [$k$], [$0$],
     )
   ],

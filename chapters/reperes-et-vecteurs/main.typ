@@ -128,7 +128,8 @@ Ce vecteur $arrow(A B)$ est défini par:
 - son sens: de $A$ vers $B$
 - sa norme, longueur ou intensité (distance entre $A$ et $B$)
 
-Les positions $A$ et $B$ peuvent s'écrire en utilisant les vecteurs unitaires $arrow(i)$ et $arrow(j)$ comme: $arrow(O A) = x_A arrow(i) + y_A arrow(j)$ et $arrow(O B) = x_B arrow(i) + y_B arrow(j)$. Ainsi, le vecteur $arrow(A B)$ peut se définir par :
+Les positions $A$ et $B$ peuvent s'écrire en utilisant les vecteurs unitaires $arrow(i)$ et $arrow(j)$ comme: $arrow(O A) = x_A arrow(i) + y_A arrow(j)$ et $arrow(O B) = x_B arrow(i) + y_B arrow(j)$.
+Ainsi, le vecteur $arrow(A B)$ peut se définir par :
 $ arrow(A B) = (x_B - x_A) arrow(i) + (y_B - y_A) arrow(j) $
 
 L'écriture vectorielle est plus simple, car elle évite d'exprimer les vecteurs unitaires ($arrow(i)$, $arrow(j)$ dans ce cas):

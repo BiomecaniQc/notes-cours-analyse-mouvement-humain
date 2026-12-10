@@ -258,7 +258,8 @@ Un sportif peut partir avec les genoux très fléchis et réaliser une extension
   Deux sportifs réalisent un saut vertical.
   Ils partent avec une vitesse nulle et pèsent #qty[70][kg].
   Le premier athlète exerce sur le sol une force verticale moyenne de #qty[1336][N] sur une durée d'impulsion de #qty[300][ms] (#qty[0.300][s]).
-  Le second athlète a une impulsion plus brève (#qty[130][ms]) mais applique une force moyenne de #qty[2186][N]. Quelles sont les vitesses verticales d'éjection des deux sportifs? (prendre $g = #qty[9.8][m / s^2]$)
+  Le second athlète a une impulsion plus brève (#qty[130][ms]) mais applique une force moyenne de #qty[2186][N].
+  Quelles sont les vitesses verticales d'éjection des deux sportifs? (prendre $g = #qty[9.8][m / s^2]$)
 
   Pour connaitre la variation de vitesse du centre de masse au moment du décollage, il faut considérer l'impulsion de la somme des forces extérieures.
   Les forces extérieures appliquées au système sont le poids ($arrow(W)$) du sujet \[force verticale dirigée vers le bas (négative) d'intensité $arrow(W) = m arrow(g) = 70 times 9.8 = #qty[686][N]$\] et la force de réaction du sol sur l'athlète \[force verticale dirigée vers le haut (positive) d'intensité moyenne #qty[1336][N] ou #qty[2186][N]\].
@@ -428,7 +429,10 @@ Le mouvement choisi sollicite uniquement les bras dans un mouvement d'abduction 
     #show figure: set block(breakable: true)
 
     #figure(
-      caption: [Tableau de calcul pour l'exercice sur l'abduction des bras. La colonne $"CM"_"MS"_y$ représente une mesure faite à partir d'une caméra],
+      caption: [
+        Tableau de calcul pour l'exercice sur l'abduction des bras.
+        La colonne $"CM"_"MS"_y$ représente une mesure faite à partir d'une caméra
+      ],
       align(center)[#block(fill: white, table(
           columns: 6,
           fill: (x, y) => if x <= 2 or y == 0 { table-header-color },

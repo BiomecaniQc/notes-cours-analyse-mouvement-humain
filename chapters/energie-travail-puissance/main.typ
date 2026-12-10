@@ -22,7 +22,10 @@ L'énergie est la capacité d'un système à produire un travail entrainant un m
 
 #figure(
   scaled-include(path("media/entropie-conversions.typ"), width: 80%),
-  caption: [Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur. Même en reconvertissant l'énergie dans sa forme initiale (retour à la forme _Énergie 1_), on ne retrouve pas la quantité de départ.],
+  caption: [
+    Phénomène d'entropie : la conversion d'une forme d'énergie en une autre s'accompagne toujours de pertes sous forme de chaleur.
+    Même en reconvertissant l'énergie dans sa forme initiale (retour à la forme _Énergie 1_), on ne retrouve pas la quantité de départ.
+  ],
 )
 
 L'unité la plus commune dans la vie de tous les jours pour parler d'énergie est la #link("https://fr.wikipedia.org/wiki/Calorie")[calorie].
@@ -282,7 +285,11 @@ Le travail élémentaire peut être positif, négatif ou nul selon les intervall
 
 #figure(
   scaled-include(path("media/travaux-elementaires.typ"), width: 85%),
-  caption: [Travaux élémentaires de la force $arrow(F)$ entre $A$ et $B$. Le chemin est ici découpé en quatre déplacements, mais ce découpage est arbitraire : plus les déplacements sont petits, plus le calcul est précis. Sur chacun, le travail élémentaire peut être positif ou négatif.],
+  caption: [
+    Travaux élémentaires de la force $arrow(F)$ entre $A$ et $B$.
+    Le chemin est ici découpé en quatre déplacements, mais ce découpage est arbitraire : plus les déplacements sont petits, plus le calcul est précis.
+    Sur chacun, le travail élémentaire peut être positif ou négatif.
+  ],
 )
 
 
@@ -439,7 +446,10 @@ Nous allons tout d'abord présenter un exemple graphique pour bien comprendre le
 #figure(
   placement: top,
   scaled-include(path("media/travail-puissances.typ"), width: 90%),
-  caption: [Calcul du travail à partir des puissances articulaires de l'épaule ($P_e$) et du coude ($P_c$). Méthode 2a : intégrale de la valeur absolue de la somme des puissances; méthode 2b : intégrale de la somme des valeurs absolues des puissances.],
+  caption: [
+    Calcul du travail à partir des puissances articulaires de l'épaule ($P_e$) et du coude ($P_c$).
+    Méthode 2a : intégrale de la valeur absolue de la somme des puissances; méthode 2b : intégrale de la somme des valeurs absolues des puissances.
+  ],
 )<fig:power-work>
 
 Premièrement, en utilisant la première formulation ($W_(2a)$), la puissance au cours du temps de deux articulations a été calculée à partir de la vitesse angulaire et du couple articulaire (@fig:power-work A).

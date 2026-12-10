@@ -89,7 +89,10 @@ L'utilisation d'une caméra vidéo permet de faire de premiers calculs, car nous
 
   #figure(
     scaled-include(path("media/salto-sequence.typ"), width: 100%),
-    caption: [Séquence d'un quadruple salto arrière avec une image toutes les #qty[0.1][s]. La vitesse en $k = 7$ se calcule à partir des images $k - 1$ et $k + 1$.],
+    caption: [
+      Séquence d'un quadruple salto arrière avec une image toutes les #qty[0.1][s].
+      La vitesse en $k = 7$ se calcule à partir des images $k - 1$ et $k + 1$.
+    ],
   )
 ]
 
@@ -125,7 +128,8 @@ Comme il faut une image avant et une image après, on ne peut pas calculer la vi
 == Cinématique angulaire --- cinématique linéaire
 #see-handbook[Chapitre 7.5]
 
-Il existe une relation entre la cinématique angulaire et la cinématique linéaire, qui provient de l'expression de la circonférence d'un cercle en fonction de son rayon: $l = 2 pi r$. En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par
+Il existe une relation entre la cinématique angulaire et la cinématique linéaire, qui provient de l'expression de la circonférence d'un cercle en fonction de son rayon: $l = 2 pi r$.
+En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par
 $Delta d = r Delta theta$, où la rotation est exprimée en radians.
 Au lieu de prendre $2 pi$, qui correspond à un tour complet, on introduit dans la formule uniquement l'arc de cercle du déplacement angulaire.
 En connaissant le temps mis pour effectuer la rotation ou décrire l'arc de cercle, les vitesses angulaire et linéaire peuvent être calculées:
@@ -196,7 +200,10 @@ L'aire de réception correspond à un secteur de #to-degree(34.92).
 
   #figure(
     scaled-include(path("media/eolienne-sequence.typ"), width: 100%),
-    caption: [Séquence d'images d'une éolienne à Cap-Chat (rotation dans le sens direct). Le point rouge marque le bout d'une pale.],
+    caption: [
+      Séquence d'images d'une éolienne à Cap-Chat (rotation dans le sens direct).
+      Le point rouge marque le bout d'une pale.
+    ],
   )
 ]
 

@@ -100,7 +100,8 @@ Selon la définition du produit vectoriel, le moment d'une force est soit positi
 
 #interesting-note[
   Par exemple, dans la figure ci-dessous, il suffit d'imaginer dans quel sens tournerait l'objet autour du point $O$ si une force $arrow(F)$ était appliquée.
-  Le sens positif faisant tourner de $x$ vers $y$, les moments de force $F_5$ et $F_6$ sont positifs alors que ceux de $F_1$, $F_2$ et $F_4$ sont négatifs. Le moment de $F_3$ est nul, car sa droite d'action passe par $O$.
+  Le sens positif faisant tourner de $x$ vers $y$, les moments de force $F_5$ et $F_6$ sont positifs alors que ceux de $F_1$, $F_2$ et $F_4$ sont négatifs.
+  Le moment de $F_3$ est nul, car sa droite d'action passe par $O$.
 
   #figure(
     scaled-include(path("media/signe-moments.typ"), width: 80%),
@@ -193,7 +194,9 @@ On comprend aisément comment des différences interindividuelles sur les insert
   $
   Ceci équivaut à un poids de $norm(arrow(W)_"cube") = 3.058 times 9.81 = #qty[30][N]$.
   Le moment du poids s'écrit donc:
-  $ M_"cube" = norm(arrow(W)_"cube") times d_"cube" = 30 times 0.3 = #qty[9][N m]. $
+  $
+    M_"cube" = norm(arrow(W)_"cube") times d_"cube" = 30 times 0.3 = #qty[9][N m].
+  $
   On sait que $M_"cube"$ est égal à $M_"muscle"$ qui est le produit de la force musculaire $F_"muscle"$ par le bras de levier ($d_"muscle"$) soit :
   $
     "Pour le sujet 1:" M_1 = F_"muscle" times 0.024 = 9\

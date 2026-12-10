@@ -82,7 +82,8 @@ En d'autres mots, comme la gravité est verticale, dirigée vers le bas et de no
 Il est alors possible, en connaissant l'accélération au cours du mouvement et les conditions initiales, de calculer les vitesses et les positions horizontales et verticales de l'objet à tout instant.
 On se retrouve dans le cas d'un mouvement linéaire à l'horizontale et d'un mouvement linéairement accéléré à la verticale.
 
-*Selon l'axe $O_x$* (horizontal), l'accélération est nulle: $a_x (t) = 0$. Ainsi, la vitesse à tout instant $t$ est égale à la vitesse de décollage $v_x (t) = v_x_i$.
+*Selon l'axe $O_x$* (horizontal), l'accélération est nulle: $a_x (t) = 0$.
+Ainsi, la vitesse à tout instant $t$ est égale à la vitesse de décollage $v_x (t) = v_x_i$.
 La position horizontale est donc une fonction linéaire de la vitesse et du temps.
 Il faut également ajouter la position initiale qui n'est pas toujours #qty[0][m]: $x(t) & =v_x_i t + x_i$.
 
@@ -181,7 +182,10 @@ L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâc
 
 #figure(
   scaled-include(path("media/lancer-vitesse-angle.typ"), width: 100%),
-  caption: [Effet de la vitesse et de l'angle de lâcher sur la performance au lancer du poids (même lancer de référence). Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de 10 à 30 cm.],
+  caption: [
+    Effet de la vitesse et de l'angle de lâcher sur la performance au lancer du poids (même lancer de référence).
+    Un écart de #qty[1][m / s] change la performance de plus de #qty[2][m], alors qu'un écart de 5° autour de 40° ne la change que de 10 à 30 cm.
+  ],
 )
 
 #video-figure(

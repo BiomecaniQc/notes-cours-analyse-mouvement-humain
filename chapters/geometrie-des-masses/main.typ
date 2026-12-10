@@ -166,7 +166,11 @@ En utilisant la table de Winter et un modèle à trois segments (membres supéri
     trampoliniste-jambe(height: 1.7in), trampoliniste-exemple(height: 1.7in),
     [A)], [B)],
   ),
-  caption: [Estimation du centre de masse de la trampoliniste (#qty[1.61][m], #qty[55][kg]). A) Placement du centre de masse de la jambe. B) Centres de masse segmentaires du modèle à trois segments (MI, TT, MS) et centre de masse du corps ($G$).],
+  caption: [
+    Estimation du centre de masse de la trampoliniste (#qty[1.61][m], #qty[55][kg]).
+    A) Placement du centre de masse de la jambe.
+    B) Centres de masse segmentaires du modèle à trois segments (MI, TT, MS) et centre de masse du corps ($G$).
+  ],
 )<fig:center-of-mass>
 
 
@@ -305,7 +309,11 @@ Garder les bras le long du corps permet d'atteindre plus haut avec la tête; aba
 
 #figure(
   scaled-include(path("media/bras-leves.typ"), width: 85%),
-  caption: [Avantage de jouer avec la position des segments pour aller plus haut avec sa main ou sa tête lors d'un saut. A) Au sol, lever les bras élève le centre de masse. B) Centres de masse alignés : hauteur atteinte par la tête et par la main.],
+  caption: [
+    Avantage de jouer avec la position des segments pour aller plus haut avec sa main ou sa tête lors d'un saut.
+    A) Au sol, lever les bras élève le centre de masse.
+    B) Centres de masse alignés : hauteur atteinte par la tête et par la main.
+  ],
 )
 
 == Moment d'inertie
@@ -354,5 +362,9 @@ L'Homme est en général plus large qu'épais!
 
 #figure(
   scaled-include(path("media/moments-inertie-postures.typ"), width: 75%),
-  caption: [Moments d'inertie calculés par rapport au centre de masse pour diverses postures. En haut : axe transversal (droit, carpé, groupé). En bas : axe longitudinal (bras le long du corps, bras écartés) et axe antéropostérieur.],
+  caption: [
+    Moments d'inertie calculés par rapport au centre de masse pour diverses postures.
+    En haut : axe transversal (droit, carpé, groupé).
+    En bas : axe longitudinal (bras le long du corps, bras écartés) et axe antéropostérieur.
+  ],
 )<fig:inertia-moment-of-human>

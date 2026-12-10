@@ -11,7 +11,8 @@
 == Introduction
 Cette motricité si banale fait l'objet, partout dans le monde et depuis de nombreuses années, d'une part très importante des publications scientifiques et des analyses cliniques.
 Notre environnement est bâti en considérant la marche comme un prérequis pour se mouvoir.
-Notre environnement standardisé laisse peu de place aux personnes à mobilité réduite. Un des objectifs des cliniques de marche, qui regroupent des biomécaniciens, des physiothérapeutes, des orthopédistes et bien d'autres professionnels du secteur de la santé, voire de la robotique humanoïde, est de redonner de l'autonomie aux personnes par la posture debout et la marche.
+Notre environnement standardisé laisse peu de place aux personnes à mobilité réduite.
+Un des objectifs des cliniques de marche, qui regroupent des biomécaniciens, des physiothérapeutes, des orthopédistes et bien d'autres professionnels du secteur de la santé, voire de la robotique humanoïde, est de redonner de l'autonomie aux personnes par la posture debout et la marche.
 Le handicap des personnes à mobilité réduite provient de notre environnement: les lieux publics sont parfois accessibles, mais les équipements ne sont pas à la bonne hauteur ou les espaces ne sont pas suffisamment grands, etc.
 Moins la locomotion sera assistée ou éloignée de la marche, plus la personne augmentera son autonomie et, par conséquent, diminuera son handicap.
 L'accidenté de la route, avec l'aide du corps médical, mettra tout en œuvre pour retrouver la marche, en passant par des étapes de locomotion avec déambulateur pour répartir les forces de contact avec le sol entre les membres supérieurs et inférieurs.
@@ -62,10 +63,16 @@ Le cycle de marche se divise ainsi en deux phases, elles-mêmes découpées en p
     inset: 6pt,
     fill: (x, y) => if y == 0 { table-header-color },
     [*Phase*], [*Période*], [*% du cycle*], [*Évènement initial*],
-    table.cell(rowspan: 3)[Support], [Réception], [$0$ à $15$], [Contact initial],
+    table.cell(rowspan: 3)[Support],
+    [Réception],
+    [$0$ à $15$],
+    [Contact initial],
     [Appui intermédiaire], [$15$ à $40$], [Flexion du genou],
     [Poussée], [$40$ à $60$], [Le talon quitte le sol],
-    table.cell(rowspan: 2)[Oscillation], [Envol], [$60$ à $80$], [Le pied quitte le sol],
+    table.cell(rowspan: 2)[Oscillation],
+    [Envol],
+    [$60$ à $80$],
+    [Le pied quitte le sol],
     [Atteinte], [$80$ à $100$], [Le pied passe devant l'autre jambe],
   ),
 )<tab:gait-phases>
@@ -106,7 +113,11 @@ La seconde aire, positive, correspond à la propulsion, de la fin de l'appui int
 Comme la variation de vitesse est globalement nulle lors d'un cycle, la somme des impulsions est égale à zéro.
 
 #figure(
-  caption: [Au cours d'un cycle de marche (d'un contact initial au suivant) : force de réaction antéropostérieure (A), force de réaction verticale (B) et angle de flexion du genou (C). Les forces ne s'exercent que pendant la phase de support. Courbes typiques d'un adulte, exprimées par kilogramme de masse corporelle.],
+  caption: [
+    Au cours d'un cycle de marche (d'un contact initial au suivant) : force de réaction antéropostérieure (A), force de réaction verticale (B) et angle de flexion du genou (C).
+    Les forces ne s'exercent que pendant la phase de support.
+    Courbes typiques d'un adulte, exprimées par kilogramme de masse corporelle.
+  ],
   scaled-include(path("media/cycle-marche-courbes.typ"), width: 85%),
 )<fig:gait-curves>
 

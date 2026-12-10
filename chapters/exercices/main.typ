@@ -70,7 +70,10 @@
 )
 
 #multiple-choice(
-  [Un joueur de rugby court à #qty[6][m/s] et lance le ballon à une vitesse de #qty[-5][m/s] par rapport à lui. Quelle est la vitesse du ballon?],
+  [
+    Un joueur de rugby court à #qty[6][m/s] et lance le ballon à une vitesse de #qty[-5][m/s] par rapport à lui.
+    Quelle est la vitesse du ballon?
+  ],
   (
     MultipleChoiceAnswer([#qty[1][km/h]]),
     MultipleChoiceAnswer([#qty[-1][m/s]]),
@@ -130,7 +133,8 @@
 
 #multiple-choice(
   [
-    Un vélo se déplace de $A$ à $B$. Quelle est sa _vitesse_?
+    Un vélo se déplace de $A$ à $B$.
+    Quelle est sa _vitesse_?
     #align(center, scaled-include(path("media/velo-a-b.typ"), width: 70%))
   ],
   (
@@ -472,7 +476,10 @@
 
 #written-question(
   [Pourquoi une contraction isométrique ne produit-elle pas de travail?],
-  [parce qu’il n’y a pas de déplacement. Seule une force dont le point d’application se déplace travaille],
+  [
+    parce qu’il n’y a pas de déplacement.
+    Seule une force dont le point d’application se déplace travaille
+  ],
   show-answer: show-answers,
 )
 
@@ -821,7 +828,9 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Le cycle de marche comprend deux phases : la phase de #blank (de 0 à 60 % du cycle) et la phase d'oscillation. La première se divise en trois périodes : la réception, l'#blank et la #blank. La seconde se divise en deux périodes : l'#blank et l'atteinte.
+    \[_compléter le texte_\] Le cycle de marche comprend deux phases : la phase de #blank (de 0 à 60 % du cycle) et la phase d'oscillation.
+    La première se divise en trois périodes : la réception, l'#blank et la #blank.
+    La seconde se divise en deux périodes : l'#blank et l'atteinte.
   ],
   [
     #set enum(numbering: "(a)")
@@ -830,7 +839,9 @@
     + poussée
     + envol
   ],
-  extra-content-to-answer: emph[Le cycle de marche comprend deux phases : la phase de _support_ (de 0 à 60 % du cycle) et la phase d'oscillation. La première se divise en trois périodes : la réception, l'_appui intermédiaire_ et la _poussée_. La seconde se divise en deux périodes : l'_envol_ et l'atteinte.],
+  extra-content-to-answer: emph[Le cycle de marche comprend deux phases : la phase de _support_ (de 0 à 60 % du cycle) et la phase d'oscillation.
+    La première se divise en trois périodes : la réception, l'_appui intermédiaire_ et la _poussée_.
+    La seconde se divise en deux périodes : l'_envol_ et l'atteinte.],
   show-answer: show-answers,
 )
 

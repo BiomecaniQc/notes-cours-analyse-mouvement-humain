@@ -52,7 +52,7 @@ Une façon rapide d'augmenter #moment-cinetique.le est de courir plus vite pour 
 Une autre raison est l'absence de repère visuel à la réception, ce qui oblige à faire de nombreuses répétitions avant de réussir à se réceptionner sur les pieds.
 
 #video-figure(
-  caption: [Exemple d'éducatifs pour l'enseignement du _saut de main_.],
+  caption: [Exemple d'éducatifs pour le _saut de main_, une rotation avant qui prépare au salto avant.],
   url: "https://www.youtube.com/watch?v=96WU_77oRiM",
 )
 
@@ -107,7 +107,7 @@ On pourrait trouver d'autres exemples dans les sports acrobatiques lors de mouve
 En anticipant que les élèves vont se fier à leurs sensations et en sachant que la vitesse est tangente à la trajectoire, on peut proposer des exercices, des consignes et des organisations matérielles sécuritaires et plus performantes.
 
 == La rotation crée une force centrifuge
-Toujours dans les mouvements de rotation, si on s'intéresse cette fois à l'accélération centrifuge, on remarque qu'elle dépend du carré de la vitesse.
+Toujours dans les mouvements de rotation, si on s'intéresse cette fois à l'accélération centripète ($a_R = r omega^2$), on remarque qu'elle dépend du carré de la vitesse angulaire.
 Quand la vitesse double, l'accélération et, par conséquent, la force augmentent d'un facteur 4.
 D'un point de vue pédagogique, il est préférable de commencer certains gestes techniques à faible vitesse, puis d'augmenter celle-ci progressivement, pour prendre conscience de la tendance de l'objet à fuir vers l'extérieur et de la force que l'on doit appliquer pour le retenir.
 Les exemples les plus simples sont les lancers du marteau et du disque, qui demandent une modification de la posture et de la force de préhension à mesure que la vitesse de rotation augmente.
@@ -120,7 +120,9 @@ C'est un ensemble de solides liés par des articulations.
 Son étude en est plus complexe, mais sa performance en est accrue.
 Cette déformation va permettre de déplacer le centre de masse et, selon la vitesse et l'accélération des segments, de générer du mouvement.
 Tous les segments peuvent contribuer à la performance.
-Lors d'un saut, par exemple un entre-deux au basketball, le fait de ramener un bras contre le corps va abaisser le centre de masse, ce qui permet d'atteindre plus haut avec la main placée au-dessus de la tête pour attraper le ballon.
+Lors d'un saut, par exemple un entre-deux au basketball, le fait de ramener un bras contre le corps va tenter d'abaisser le centre de masse.
+Or, la trajectoire du centre de masse est fixée dès l'envol.
+Conséquemment, le reste du corps, dont la main placée au-dessus de la tête, monte d'autant, ce qui permet d'atteindre plus haut pour attraper le ballon.
 
 D'autres exemples en athlétisme illustrent parfaitement cette capacité à améliorer la performance en modifiant sa posture en phase aérienne.
 C'est le cas de la technique du _fosbury flop_ pour franchir une barre plus haute sans modifier la trajectoire de son centre de masse.
@@ -167,7 +169,7 @@ Il faut alors apprendre aux élèves à utiliser ces segments en leur donnant un
 == La capacité d'une force à modifier un mouvement de rotation dépend de son intensité, de sa direction et de sa distance au centre de rotation
 Les entités en rotation sont toujours plus complexes que celles en translation.
 Concernant le moment de force, qui a pour effet de mettre un objet en rotation, plusieurs facteurs se combinent pour atteindre une bonne efficacité.
-Il faut à la fois une force intense, un point d'appui éloigné et que la force soit le plus possible perpendiculaire au bras de levier.
+Il faut à la fois une force intense, un point d'application éloigné du centre de rotation et que la force soit le plus possible perpendiculaire au bras de levier.
 
 En sports de combat, si l'on veut faire tomber quelqu'un par un mouvement de rotation, il faudra créer un point fixe (#eg, bloquer les jambes) le plus bas possible et appliquer une force le plus haut possible pour maximiser le moment de force en jouant sur le bras de levier.
 

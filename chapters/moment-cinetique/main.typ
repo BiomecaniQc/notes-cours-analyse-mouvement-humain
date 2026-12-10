@@ -71,7 +71,10 @@ Lors d'un salto avant à l'arrêt, que l'on peut comparer à celui avec élan, o
 
 #figure(
   scaled-include(path("media/kinogramme-salto-sans-elan.typ"), width: 100%),
-  caption: [Lors d'un salto avant sans élan, #moment-cinetique.le provient surtout de la mise en rotation active des segments. Il faut aussi créer une grande vitesse avec les segments distaux.],
+  caption: [
+    Lors d'un salto avant sans élan, #moment-cinetique.le provient surtout de la mise en rotation active des segments.
+    Il faut aussi créer une grande vitesse avec les segments distaux.
+  ],
 )
 
 #video-figure(

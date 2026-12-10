@@ -105,7 +105,10 @@ Les têtes des filaments de myosine forment un pont avec l'actine lors de la con
 Plus le nombre de ponts actomyosine sera important, plus la force générée sera grande.
 #figure(
   scaled-include(path("media/sarcomere-actine-myosine.typ"), width: 90%),
-  caption: [Sarcomère relâché et contracté : les filaments d'actine glissent le long des filaments de myosine grâce aux ponts actomyosine. Les filaments ne changent pas de longueur, seul leur chevauchement augmente.],
+  caption: [
+    Sarcomère relâché et contracté : les filaments d'actine glissent le long des filaments de myosine grâce aux ponts actomyosine.
+    Les filaments ne changent pas de longueur, seul leur chevauchement augmente.
+  ],
 )
 
 == Modèles musculaires
@@ -137,7 +140,10 @@ Cette relation force-longueur explique pourquoi on est plus faible dans certaine
 
 #figure(
   scaled-include(path("media/relation-force-longueur.typ"), width: 100%),
-  caption: [Relation force-longueur active d'un sarcomère. La force dépend du nombre de ponts actomyosine possibles : elle augmente jusqu'à la longueur optimale, y reste maximale, puis diminue lorsque le sarcomère est étiré.],
+  caption: [
+    Relation force-longueur active d'un sarcomère.
+    La force dépend du nombre de ponts actomyosine possibles : elle augmente jusqu'à la longueur optimale, y reste maximale, puis diminue lorsque le sarcomère est étiré.
+  ],
 )
 
 #interesting-note[

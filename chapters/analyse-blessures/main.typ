@@ -116,7 +116,11 @@ Les extenseurs des genoux sont alors davantage mis à contribution.
 
 #figure(
   scaled-include(path("media/levage-stoop-squat.typ"), width: 100%),
-  caption: [Soulever une charge : bras de levier $d$ de la charge par rapport au rachis lombaire et, dans la loupe, forces sur le disque entre deux vertèbres lombaires. En « stoop », le grand bras de levier impose une grande force aux érecteurs du rachis ($arrow(F)_m$, échelle réduite), donc une forte compression du disque; la flexion pince l'avant du disque et pousse son noyau vers l'arrière. En « squat », la compression est plus faible et le disque reste parallèle.],
+  caption: [
+    Soulever une charge : bras de levier $d$ de la charge par rapport au rachis lombaire et, dans la loupe, forces sur le disque entre deux vertèbres lombaires.
+    En « stoop », le grand bras de levier impose une grande force aux érecteurs du rachis ($arrow(F)_m$, échelle réduite), donc une forte compression du disque; la flexion pince l'avant du disque et pousse son noyau vers l'arrière.
+    En « squat », la compression est plus faible et le disque reste parallèle.
+  ],
 )<fig:stoop-technique>
 
 
@@ -159,12 +163,12 @@ Le sac ne doit pas ballotter et doit s'appuyer le long du dos pour répartir les
 
 === Alignement du pied
 Le dernier aspect de ce chapitre concerne l'alignement du pied.
-Comme le pied est le segment en contact avec le sol, un mauvais alignement du pied (#eg, pied en inversion ou éversion) peut avoir des répercussions notables sur le genou, la hanche et le dos, voire expliquer certains maux de tête.
+Comme le pied est le segment en contact avec le sol, un mauvais alignement du pied (#eg, pied en inversion ou éversion) peut avoir des répercussions notables sur le genou, la hanche et le dos.
 Si l'enseignant d'éducation physique ne peut remplacer le podiatre ou l'orthésiste, il doit néanmoins, lors des séances, repérer les troubles musculosquelettiques et en informer l'enfant et les parents.
 Concernant le pied, l'enseignant peut observer l'alignement entre l'arrière-pied et la jambe en se plaçant derrière l'élève lors de la marche ou de la course.
 Il est alors possible de voir des éversions (pronation : le talon bascule vers l'extérieur et l'arche s'affaisse) ou des inversions (supination : le talon bascule vers l'intérieur).
 Lors de la posture en position neutre, l'arrière-pied et la jambe (ligne du tendon calcanéen entre les malléoles vers le milieu des gastrocnémiens) sont alignés.
-Lors de la course, il est normal que le pied change légèrement d'orientation au cours de l'appui: avec une légère pronation à l'appui du talon, puis une faible supination en fin de poussée.
+Lors de la course, il est normal que le pied change légèrement d'orientation au cours de l'appui : il attaque le sol en légère supination, se met en pronation pendant la réception (mise en charge), puis revient en supination lors de la poussée.
 Une pronation ou supination excessive peut être dommageable surtout lors du pic passif de la course.
 Une force verticale importante crée un moment élevé à la cheville alors que le système nerveux n'a pas le temps de réagir.
 

@@ -66,7 +66,10 @@ Si le coefficient de frottement augmente, le cône devient plus évasé et inver
 Le tableau suivant présente quelques valeurs de coefficients de frottement.
 
 #figure(
-  caption: [La réaction du sol reste dans le cône de frottement, dont l'ouverture dépend du coefficient de frottement ($tan theta = mu$). Si la réaction touche les bords du cône, il y a glissement.],
+  caption: [
+    La réaction du sol reste dans le cône de frottement, dont l'ouverture dépend du coefficient de frottement ($tan theta = mu$).
+    Si la réaction touche les bords du cône, il y a glissement.
+  ],
   scaled-include(path("media/cone-frottement.typ"), width: 50%),
 )
 
@@ -231,7 +234,10 @@ C'est cet aspect qui permet de qualifier un objet de forme plus ou moins aérody
 
 
 #figure(
-  caption: [La forme de l'objet a une grande influence sur la résistance aérodynamique ou hydrodynamique. Pour une même surface frontale, la trainée de forme d'une goutte d'eau n'est que de $5%$ de celle d'un cube.],
+  caption: [
+    La forme de l'objet a une grande influence sur la résistance aérodynamique ou hydrodynamique.
+    Pour une même surface frontale, la trainée de forme d'une goutte d'eau n'est que de $5%$ de celle d'un cube.
+  ],
   scaled-include(path("media/trainee-forme.typ"), width: 85%),
 )
 
@@ -240,7 +246,9 @@ Il faut que le disque se déplace à plat dans l'écoulement pour réduire la fo
 
 ==== La posture en cyclisme
 Le produit $C_x S$ en cyclisme est fortement modifié par la posture du cycliste sur le vélo.
-Pour une position traditionnelle, avec les bras tendus, le produit est d'environ $0.4$. Si on applique l'équation de la force de trainée à une vitesse de #qty[10][m/s] (attention à exprimer la vitesse en unités du Système international), on obtient alors $R = 1/2 times 1.204 times 0.4 times 10^2 = #qty[24.08][N]$. Lorsque le tronc se courbe vers l'avant et que les bras fléchissent, le produit descend à $0.35$ voire $0.3$ si les coudes sont posés en avant du guidon.
+Pour une position traditionnelle, avec les bras tendus, le produit est d'environ $0.4$.
+Si on applique l'équation de la force de trainée à une vitesse de #qty[10][m/s] (attention à exprimer la vitesse en unités du Système international), on obtient alors $R = 1/2 times 1.204 times 0.4 times 10^2 = #qty[24.08][N]$.
+Lorsque le tronc se courbe vers l'avant et que les bras fléchissent, le produit descend à $0.35$ voire $0.3$ si les coudes sont posés en avant du guidon.
 À l'extrême, en position de contre-la-montre avec un casque profilé, le $C_x S$ prend une valeur proche de $0.25$.
 
 #figure(
@@ -280,7 +288,10 @@ Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_M
 
 
 #figure(
-  caption: [L'effet Magnus permet de modifier la trajectoire d'un ballon. Frappé avec une rotation, le ballon part presque en ligne droite (étape turbulente) puis sa trajectoire s'incurve en fin de course (étape laminaire), ce qui lui permet de contourner le mur.],
+  caption: [
+    L'effet Magnus permet de modifier la trajectoire d'un ballon.
+    Frappé avec une rotation, le ballon part presque en ligne droite (étape turbulente) puis sa trajectoire s'incurve en fin de course (étape laminaire), ce qui lui permet de contourner le mur.
+  ],
   scaled-include(path("media/effet-magnus-soccer.typ"), width: 50%),
 )
 #video-figure(
@@ -312,7 +323,10 @@ Cet aspect ne dépend pas des forces aérodynamiques, mais de la force de frotte
 Ces changements de trajectoire sont illustrés par la figure suivante:
 
 #figure(
-  caption: [Lors de la phase de contact, la rotation d'une balle sur elle-même entraine des changements de direction. Le rebond sans rotation est en pointillé.],
+  caption: [
+    Lors de la phase de contact, la rotation d'une balle sur elle-même entraine des changements de direction.
+    Le rebond sans rotation est en pointillé.
+  ],
   scaled-include(path("media/rebond-rotation.typ"), width: 75%),
 )
 
@@ -394,7 +408,11 @@ Selon son poids (seconde force externe), chaque cube va avoir une accélération
 C'est ce qui se produit lorsqu'on cherche à enfoncer une planche de natation sous l'eau pour s'assoir dessus: de très faible densité, celle-ci produit une poussée d'Archimède assez importante pour vous propulser et revenir en équilibre à la surface de l'eau.
 
 #figure(
-  caption: [Quatre cubes de bois de même volume mais de masses volumiques différentes (A). Posés à la surface de l'eau, ils s'enfoncent jusqu'à ce que la poussée d'Archimède compense leur poids, sauf le dernier qui coule (B). Plongés dans l'eau, ils subissent tous la même poussée d'Archimède; selon leur poids, ils remontent, restent en place ou coulent (C).],
+  caption: [
+    Quatre cubes de bois de même volume mais de masses volumiques différentes (A).
+    Posés à la surface de l'eau, ils s'enfoncent jusqu'à ce que la poussée d'Archimède compense leur poids, sauf le dernier qui coule (B).
+    Plongés dans l'eau, ils subissent tous la même poussée d'Archimède; selon leur poids, ils remontent, restent en place ou coulent (C).
+  ],
   scaled-include(path("media/cubes-archimede.typ"), width: 100%),
 )<fig:archimedes-cubes>
 
@@ -452,7 +470,8 @@ $
   R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2
 $
 avec $rho_"eau"$ représentant la masse volumique de l'eau, $S$ la surface de référence, qui est en fait la surface mouillée#footnote[#link("https://guillemot-kayaks.com/kayak-design-terms") pour des détails sur la terminologie.] et $C_V$ le coefficient de viscosité.
-Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons. Vérifier la source ou préciser l'unité de $C_W$.]
+Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons.
+  Vérifier la source ou préciser l'unité de $C_W$.]
 
 De ce fait, plus la surface mouillée est grande, plus la trainée est importante, ce qui explique pourquoi les bateaux rapides se soulèvent à grande vitesse pour limiter cette surface de contact.
 Pour réduire la résistance de vagues, il faut utiliser un bateau long.
@@ -483,7 +502,11 @@ La pale est proche de la verticale, ce qui est efficace en matière de surface p
 Le kayakiste doit alors sortir la pale de l'eau et enchainer avec le coup de pagaie du côté opposé.
 
 #figure(
-  caption: [Kayak vu de dessus. La pale plate (à gauche) ne produit une force propulsive (sa trainée) qu'en reculant le long de la coque. La pale creuse (à droite) peut aussi s'écarter de la coque : sa trainée et sa portance se combinent en une force propulsive dirigée vers l'avant.],
+  caption: [
+    Kayak vu de dessus.
+    La pale plate (à gauche) ne produit une force propulsive (sa trainée) qu'en reculant le long de la coque.
+    La pale creuse (à droite) peut aussi s'écarter de la coque : sa trainée et sa portance se combinent en une force propulsive dirigée vers l'avant.
+  ],
   scaled-include(path("media/pales-kayak.typ"), width: 60%),
 )
 
