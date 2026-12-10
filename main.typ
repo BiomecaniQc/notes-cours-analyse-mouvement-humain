@@ -16,8 +16,6 @@
 )
 
 #todo[
-  - Valider les informations dans tous les chapitres
-  - Valider la correspondance entre les figures et le texte
   - Corriger le français de façon générale
 ]
 
