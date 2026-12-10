@@ -120,6 +120,9 @@ Quelques années plus tard, un nouvel élément élastique, qui correspond aux p
 En 1938, Hill $["D"]$ introduit un élément important de la contraction musculaire: l'élément contractile.
 Ce dernier peut créer de la force sans être préalablement étiré.
 D'expérience en expérience sur la fibre isolée, Hill propose un nouveau modèle composé d'un élément contractile en série avec un élément élastique et, en parallèle de ceux-ci, d'un autre élément élastique ($["E"]$ Hill, 1950).
+Dans ce modèle à trois composantes, la composante contractile représente la production de force par les ponts actomyosine.
+La composante élastique série représente l'élasticité placée en série avec la composante contractile : le tendon et l'aponévrose (partie passive), ainsi que l'élasticité propre des ponts actomyosine (partie active).
+La composante élastique parallèle représente les tissus qui s'étirent en même temps que les fibres : les tissus conjonctifs qui les entourent (épimysium, périmysium et endomysium) et des protéines élastiques comme la titine.
 On commence progressivement à dissocier les composants du muscle (tendons, fascia, myofilaments, etc.).
 
 

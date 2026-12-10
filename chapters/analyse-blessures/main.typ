@@ -169,7 +169,7 @@ Concernant le pied, l'enseignant peut observer l'alignement entre l'arrière-pie
 Il est alors possible de voir des éversions (pronation : le talon bascule vers l'extérieur et l'arche s'affaisse) ou des inversions (supination : le talon bascule vers l'intérieur).
 Lors de la posture en position neutre, l'arrière-pied et la jambe (ligne du tendon calcanéen entre les malléoles vers le milieu des gastrocnémiens) sont alignés.
 Lors de la course, il est normal que le pied change légèrement d'orientation au cours de l'appui : il attaque le sol en légère supination, se met en pronation pendant la réception (mise en charge), puis revient en supination lors de la poussée.
-Une pronation ou supination excessive peut être dommageable surtout lors du pic passif de la course.
+Une pronation ou supination excessive peut être dommageable surtout lors du pic passif de la course, qui atteint environ deux fois le poids du corps lors d'une attaque par le talon.
 Une force verticale importante crée un moment élevé à la cheville alors que le système nerveux n'a pas le temps de réagir.
 
 Outre l'observation de la posture et de la locomotion, celle de l'usure des chaussures apporte une première information pour connaitre les zones de pression et de frottement.

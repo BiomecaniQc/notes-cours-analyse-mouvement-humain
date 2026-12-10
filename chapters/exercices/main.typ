@@ -41,7 +41,7 @@
 )
 
 #true-or-false(
-  [_Principe d'inertie_: si un corps change de vitesse au cours du temps selon une direction, c'est qu'une force extérieure a été appliquée au système dans cette direction],
+  [_Principe d'inertie_: si un corps change de vitesse au cours du temps selon une direction, c'est que la somme des forces extérieures appliquées au système est non nulle dans cette direction],
   true,
   extra-content-to-answer: [Dans un référentiel galiléen.],
   answer-in-bold: show-answers,
@@ -80,7 +80,8 @@
     MultipleChoiceAnswer([#qty[11][m/s]]),
     MultipleChoiceAnswer([#qty[1][m/s]], is-right: true),
   ),
-  extra-content-to-answer: [Le ballon avance et il y aura une faute.],
+  extra-content-to-answer: [Le ballon avance et il y aura une faute.#todo[Vérifier la faute : selon la loi 11.7 de World Rugby, c'est la direction du ballon à la sortie des mains qui compte (passe vers l'arrière par rapport au joueur).
+      Le ballon peut donc avancer par rapport au sol sans qu'il y ait faute.]],
   answer-in-bold: show-answers,
 )
 
@@ -174,7 +175,7 @@
   ],
   (
     MultipleChoiceAnswer(
-      [deux objets de masse différente suivent la même trajectoire],
+      [deux objets de masse différente suivent la même trajectoire s'ils ont les mêmes conditions initiales],
       is-right: true,
     ),
     MultipleChoiceAnswer(
@@ -485,7 +486,7 @@
 
 #multiple-choice(
   [
-    Quel est le travail d'une force de #qty[35][N] sur #qty[2][m] selon un angle de #to-degree(60)?],
+    Quel est le travail d'une force de #qty[35][N] sur #qty[2][m] selon un angle de #to-degree(60) avec la direction du déplacement?],
   (
     MultipleChoiceAnswer([$35 times 2 = #qty[70][J]$]),
     MultipleChoiceAnswer([$35 times 2 times 60 = #qty[4200][J]$]),
@@ -695,12 +696,12 @@
 
 #written-question(
   [
-    Quel volume du _pull-boy_ doit être immergé pour produire une poussée d'Archimède de #qty[100][N], sachant que sa masse volumique est de #qty[33][kg/m^3]?
+    Quel volume du _pull-boy_ doit être immergé pour produire une poussée d'Archimède de #qty[15][N], sachant que sa masse volumique est de #qty[51][kg/m^3]?
   ],
   [
     $
-      R = 100 = rho_"eau" times V_"objet" times g\
-      V_"objet" = 100 / 1000 / 9.81 = #qty[0.01][m^3]
+      norm(arrow(P)_A) = 15 = rho_"eau" times V_I times g\
+      V_I = 15 / (1000 times 9.81) = #qty[0.0015][m^3]
     $
   ],
   show-answer: show-answers,
@@ -875,7 +876,8 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.
+    \[_compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.#todo[Question à revoir ou à retirer : les notes ne traitent pas des actions musculaires.
+      Au genou, ce sont surtout les extenseurs (quadriceps) qui travaillent lors de la réception; « flexion » est discutable.]
   ],
   [
     #set enum(numbering: "(a)")
@@ -902,14 +904,14 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] La force verticale lors de la marche correspond à #blank$%$ du poids alors que le pic passif lors de la course peut représenter #blank fois le poids du sujet.
+    \[_compléter le texte_\] Les pics de force verticale lors de la marche atteignent environ #blank$%$ du poids alors que le pic passif lors de la course peut représenter #blank fois le poids du sujet.
   ],
   [
     #set enum(numbering: "(a)")
-    + $110$
-    + trois
+    + $115$
+    + deux
   ],
-  extra-content-to-answer: emph[La force verticale lors de la marche correspond à $110%$ du poids alors que le pic passif lors de la course peut représenter _trois_ fois le poids du sujet.],
+  extra-content-to-answer: emph[Les pics de force verticale lors de la marche atteignent environ $115%$ du poids alors que le pic passif lors de la course peut représenter _deux_ fois le poids du sujet.],
   show-answer: show-answers,
 )
 
@@ -978,23 +980,24 @@
 )
 
 #multiple-choice(
-  [Dans l'évolution du modèle de Hill],
+  [\[_Sélectionner tous les énoncés justes_\] Dans le modèle musculaire de Hill à trois composantes],
   (
-    MultipleChoiceAnswer([la composante contractile correspond à la titine]),
     MultipleChoiceAnswer(
-      [le tendon fait partie de la composante élastique parallèle],
-    ),
-    MultipleChoiceAnswer(
-      [la composante élastique série correspond aux ponts actomyosine],
-    ),
-    MultipleChoiceAnswer(
-      [la partie élastique des têtes de myosine est modélisée dans la composante élastique série.],
+      [la composante contractile représente la production de force par les ponts actomyosine],
       is-right: true,
     ),
+    MultipleChoiceAnswer([le tendon fait partie de la composante élastique parallèle]),
+    MultipleChoiceAnswer([la titine fait partie de la composante élastique série]),
+    MultipleChoiceAnswer(
+      [les tissus conjonctifs qui entourent les fibres (épimysium, périmysium, endomysium) sont représentés par la composante élastique parallèle],
+      is-right: true,
+    ),
+    MultipleChoiceAnswer([la composante élastique série ne représente que le tendon]),
   ),
   extra-content-to-answer: [
-    - (a) c'est le pont actomyosine;
-    - (b) composante élastique série.
+    - (b) le tendon est en série avec la composante contractile : il fait partie de la composante élastique série;
+    - (c) la titine s'étire en même temps que les fibres : elle fait partie de la composante élastique parallèle;
+    - (e) la composante élastique série comprend aussi l'élasticité propre des ponts actomyosine (partie active), en plus du tendon et de l'aponévrose (partie passive).
   ],
   answer-in-bold: show-answers,
 )
