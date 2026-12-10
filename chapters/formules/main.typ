@@ -141,7 +141,7 @@
     span(4)[*Hydro- et aérodynamique*],
     rspan(2)[Résistance de trainée (aérodynamique)],
     lspan(2)[$R = 1/2 times rho times C_x times S times v^2$],
-    rspan(2)[Résistance de portance (aérodynamique)],
+    rspan(2)[Force de portance (aérodynamique)],
     lspan(2)[$R = 1/2 times rho times C_z times S times v^2$],
 
     rspan(2)[Résistance visqueuse (hydrodynamique)],
@@ -186,8 +186,9 @@
   // Mass and force
   let pounds = simple([livre], [lb], newline: false)
   let kilograms = simple([kilogramme], [kg], newline: false)
-  let kg = simple([kilogramme], [kg], newline: false)
-  let newtons = simple([newton], [N], newline: false)
+  // Masse ⇒ poids : relation W = m g (sur Terre), pas une conversion d'unités
+  let mass = simple([masse], [kg], newline: false)
+  let weight-earth = simple([poids sur Terre], [N])
   // Energy and power
   let kcal = simple([kilocalorie], [kcal], newline: false)
   let kj = simple([kilojoule], [kJ], newline: false)
@@ -250,7 +251,7 @@
 
     // Mass and force
     ..conversion(pounds, kilograms, x => $0.4536 times (#x)$, (100, 45.36)),
-    ..conversion(kg, newtons, x => $9.81 times (#x)$, (70, 686.7)),
+    ..conversion(mass, weight-earth, x => $9.81 times (#x)$, (70, 686.7)),
 
     // Energy and power
     ..conversion(kcal, kj, x => $4.184 times (#x)$, (100, 418.4)),

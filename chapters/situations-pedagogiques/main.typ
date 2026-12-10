@@ -218,7 +218,7 @@ Il faut apprendre aux élèves à la fois l'importance des équipements de prote
 == La force maximale d'un muscle dépend de sa longueur, de sa vitesse de contraction et du type de contraction
 En plus du système de levier complexe qui existe entre les muscles et les os, les muscles ne sont pas des actionneurs (#eg, producteurs de force) simples.
 Ils ne produisent pas la même force dans toutes les conditions et rarement celle que l'on voudrait.
-Un muscle produit une force maximale à sa longueur optimale lorsque toutes les têtes de myosine forment un pont avec l'actine.
+Un muscle produit une force maximale à sa longueur optimale lorsque le chevauchement de l'actine et de la myosine permet le plus grand nombre de ponts actomyosine.
 Dès qu'on s'éloigne de cette position, le muscle est moins performant.
 C'est pour cette raison, ainsi qu'en raison du changement du bras de levier des muscles en fonction de l'angle, que les machines de musculation ont parfois des cames plutôt que des poulies rondes.
 La came avec son rayon variable s'adapte à la physiologie humaine pour que le muscle puisse développer sa force maximale quel que soit l'angle articulaire.
@@ -272,6 +272,6 @@ Le corps humain flotte plus ou moins bien en fonction de la répartition entre l
 En natation, on peut aider la flottaison avec des planches ou des _pull-boy_ qui sont faits en mousse rigide et très légère.
 Il est alors possible de travailler sur la technique de propulsion sans gérer la flottaison et l'équilibre.
 En effet, comme vu précédemment, le corps dans l'eau peut atteindre l'équilibre dans une posture verticale, ce qui n'est pas le plus efficace pour nager.
-Le _pull-boy_ notamment a pour objectif de redescendre le centre de flottaison pour être en position horizontale à l'équilibre.
+Le _pull-boy_ notamment a pour objectif de rapprocher le centre de poussée (de flottaison) du centre de masse, ce qui réduit le moment qui fait couler les jambes, pour être en position horizontale à l'équilibre.
 
 Comme la masse volumique de l'eau augmente avec la salinité, il est souvent plus facile de flotter dans la mer et, s'il n'y a pas de vagues, parfois plus simple d'apprendre à nager.
