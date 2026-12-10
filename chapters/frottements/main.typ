@@ -140,8 +140,8 @@ Pourquoi?
 
 Commençons par le pourquoi: le coefficient de frottement statique entre la semelle (caoutchouc) et le revêtement des chaussées et des trottoirs (bitume ou asphalte) est plus important que celui entre la semelle et la glace.
 De ce fait, les risques de glisser sont plus importants sur la glace, puisqu'on glisse lorsque la force antéropostérieure devient égale au produit du coefficient de frottement statique par la force d'action verticale du pied sur le sol.
-En d'autres termes, on glisse sur la glace dès lors qu'on cherche à produire trop de force vers l'avant (phase de contact du talon) ou vers l'arrière (phase de poussée) alors que l'appui n'est pas chargé, par exemple lorsque notre poids est encore sur l'autre pied.
-La technique consiste alors à faire de plus petits pas, pour réduire l'intensité de la force antéropostérieure, et à marcher les pieds à plat, pour limiter l'attaque du talon en grande enjambée et la poussée jusqu'au bout des orteils, phases où la force verticale serait trop faible pour éviter le glissement.
+En d'autres termes, on glisse sur la glace dès lors qu'on cherche à produire trop de force vers l'avant (période de réception) ou vers l'arrière (période de poussée) alors que l'appui n'est pas chargé, par exemple lorsque notre poids est encore sur l'autre pied.
+La technique consiste alors à faire de plus petits pas, pour réduire l'intensité de la force antéropostérieure, et à marcher les pieds à plat, pour limiter l'impact du talon en grande enjambée et la poussée jusqu'au bout des orteils, périodes où la force verticale serait trop faible pour éviter le glissement.
 
 #video-figure(
   caption: [Exemple de course et de course sur la glace.],
@@ -470,6 +470,7 @@ Ensuite, la main et l'avant-bras offrent un maitre-couple important s'ils sont o
 C'est pourquoi le nageur va entrer sa main, poignet fléchi, dans l'eau pour créer une résistance.
 Des mouvements en forme de spirale lors de la nage libre permettent de solliciter des masses d'eau qui sont moins en mouvement et ainsi d'obtenir une plus grande vitesse relative.
 Enfin, de par sa forme profilée, la main peut créer des forces de portance à l'image de l'aile d'avion.
+Ces deux idées (trajectoires en spirale et portance de la main, popularisées par Counsilman dans les années 1970) ont toutefois été nuancées depuis : les travaux actuels attribuent l'essentiel de la propulsion à la trainée de la main et de l'avant-bras, la portance ne jouant qu'un rôle secondaire.
 La natation est un geste très technique et à aucun moment le nageur ne "prend appui dans l'eau".
 Sa main va plus ou moins avancer ou reculer selon la force propulsive qu'il produit!
 

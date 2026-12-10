@@ -821,17 +821,16 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] Les évènements de la marche sont (1) #blank, (2) #blank, (3) appui unipodal, (4) #blank, (5) décollement du talon, (6) décollement #blank, (7) envol, (8) #blank, (9) préparation à l'attaque du talon.
+    \[_compléter le texte_\] Le cycle de marche comprend deux phases : la phase de #blank (de 0 à 60 % du cycle) et la phase d'oscillation. La première se divise en trois périodes : la réception, l'#blank et la #blank. La seconde se divise en deux périodes : l'#blank et l'atteinte.
   ],
   [
     #set enum(numbering: "(a)")
-    + contact du talon
-    + appui bipodal
+    + support
+    + appui intermédiaire
     + poussée
-    + des orteils
-    + oscillation
+    + envol
   ],
-  extra-content-to-answer: emph[Les évènements de la marche sont (1) _contact du talon_, (2) _appui bipodal_, (3) appui unipodal, (4) _poussée_, (5) décollement du talon, (6) décollement _des orteils_, (7) envol, (8) _oscillation_, (9) préparation à l'attaque du talon.],
+  extra-content-to-answer: emph[Le cycle de marche comprend deux phases : la phase de _support_ (de 0 à 60 % du cycle) et la phase d'oscillation. La première se divise en trois périodes : la réception, l'_appui intermédiaire_ et la _poussée_. La seconde se divise en deux périodes : l'_envol_ et l'atteinte.],
   show-answer: show-answers,
 )
 
@@ -851,15 +850,15 @@
 
 #written-question(
   [
-    \[_compléter le texte_\] La force #blank lors de la marche montre une succession de décélération puis #blank qui correspondent au #blank et à la phase de poussée.
+    \[_compléter le texte_\] La force #blank lors de la marche montre une succession de décélération puis #blank qui correspondent à la #blank et à la poussée.
   ],
   [
     #set enum(numbering: "(a)")
     + horizontale
     + accélération
-    + contact du talon
+    + réception
   ],
-  extra-content-to-answer: emph[La force _horizontale_ lors de la marche montre une succession de décélération puis _accélération_ qui correspondent au _contact du talon_ et à la phase de poussée.],
+  extra-content-to-answer: emph[La force _horizontale_ lors de la marche montre une succession de décélération puis _accélération_ qui correspondent à la _réception_ et à la poussée.],
   show-answer: show-answers,
 )
 

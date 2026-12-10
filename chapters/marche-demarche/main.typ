@@ -49,25 +49,28 @@ La marche est une progression du corps vers l'avant.
 Par des mouvements combinés de rotation, les articulations permettent cette translation vers l'avant, faite de pas alternés.
 Un cycle de marche se compose de deux pas successifs, le pas droit et le pas gauche par exemple.
 Chaque jambe a alors un rôle de support puis d'oscillation.
-À la différence de la course, la marche se caractérise par une phase de double appui: le pied droit et le pied gauche sont en contact avec le sol pendant une courte période avant qu'une jambe ne commence son oscillation.
-La phase d'appui dure en moyenne $60%$ du temps ($20%$ pour le double appui et $40%$ pour le simple appui) contre $40%$ pour la phase d'oscillation.
+À la différence de la course, la marche se caractérise par une période de double appui: le pied droit et le pied gauche sont en contact avec le sol pendant une courte période avant qu'une jambe ne commence son oscillation.
+La phase de support dure en moyenne $60%$ du temps ($20%$ pour le double appui et $40%$ pour le simple appui) contre $40%$ pour la phase d'oscillation.
 Les membres inférieurs ont donc comme rôle de supporter le corps et de le propulser vers l'avant.
-On peut distinguer neuf phases dans le déroulement du cycle de marche:
-#{
-  set enum(indent: 2em)
-  [
-    + le contact du talon
-    + l'appui bipodal
-    + l'appui unipodal
-    + la poussée
-    + le décollement du talon
-    + le décollement des orteils
-    + l'envol
-    + l'oscillation
-    + la préparation à l'attaque du talon
-  ]
-}
-À chacune des phases correspond un comportement normal, et selon l'écart à cette norme, il est possible de diagnostiquer des comportements pathologiques.
+Le cycle de marche se divise ainsi en deux phases, elles-mêmes découpées en périodes, chacune débutant par un évènement précis (@tab:gait-phases).
+
+#figure(
+  caption: [Phases et périodes du cycle de marche (en pourcentage du cycle, pour une jambe).],
+  table(
+    columns: 4,
+    align: (left, left, center, left),
+    inset: 6pt,
+    fill: (x, y) => if y == 0 { table-header-color },
+    [*Phase*], [*Période*], [*% du cycle*], [*Évènement initial*],
+    table.cell(rowspan: 3)[Support], [Réception], [$0$ à $15$], [Contact initial],
+    [Appui intermédiaire], [$15$ à $40$], [Flexion du genou],
+    [Poussée], [$40$ à $60$], [Le talon quitte le sol],
+    table.cell(rowspan: 2)[Oscillation], [Envol], [$60$ à $80$], [Le pied quitte le sol],
+    [Atteinte], [$80$ à $100$], [Le pied passe devant l'autre jambe],
+  ),
+)<tab:gait-phases>
+
+À chacune des périodes correspond un comportement normal, et selon l'écart à cette norme, il est possible de diagnostiquer des comportements pathologiques.
 La détection de ces évènements se fait à partir des mesures des forces, de la cinématique ou simplement visuellement.
 
 À partir de la cinématique de la marche, de nombreux paramètres spatio-temporels sont calculés.
@@ -83,7 +86,7 @@ La longueur des pas augmente tout au long de la croissance; elle passe de $15-#q
 Cette augmentation s'explique principalement par la longueur des membres inférieurs.
 La cadence, quant à elle, diminue, notamment entre la première et la troisième année, pour passer de #qty[180][pas/min] à $150$.
 À l'âge adulte, elle se stabilisera vers $110-#qty[120][pas / min]$.
-Il en résulte que la vitesse de marche augmente presque linéairement avec l'âge pour tripler entre l'enfance et l'âge adulte ($0.4$ à #qty[1.2][m / s]).
+Il en résulte que la vitesse de marche augmente presque linéairement avec l'âge pendant la croissance, pour doubler entre l'enfance et l'âge adulte ($0.6$ à #qty[1.2][m / s]).
 Comparativement à l'adulte et compte tenu de ses dimensions, l'enfant ne marche pas lentement.
 Il compense sa faible longueur de pas par une cadence élevée afin de pouvoir "suivre" l'adulte.
 
@@ -92,35 +95,35 @@ L'enfant reste environ $32%$ de son temps en simple appui alors que l'adulte app
 La stratégie de l'enfant de passer plus de temps en double appui est liée à la stabilité, tout comme sa largeur de pas.
 En effet, si l'on exprime le rapport entre la largeur du bassin et l'écartement des talons, on remarque que l'enfant diminue sa largeur de pas durant les premières années.
 Au début, ses pas sont aussi larges que son bassin; avec les années, ils se resserrent pour devenir de deux à deux fois et demie moins larges que le bassin.
-Le rapprochement des pieds vers l'axe médian traduit une meilleure stabilité.
+Le rapprochement des pieds vers l'axe médian traduit une meilleure maitrise de l'équilibre.
 
 == Dynamique de la marche
 Afin de tenir compte des différences de morphologie, les forces sont le plus souvent exprimées en newtons par kilogramme $[#unit[N / kg]]$.
 La force est en fait divisée par la masse corporelle de chaque individu afin de pouvoir comparer les individus entre eux.
 Le profil de force antéropostérieure lors d'une marche à vitesse constante est représenté à la @fig:gait-curves A.
-On observe tout d'abord une aire négative qui correspond à une phase de ralentissement depuis l'attaque du talon jusqu'au milieu de la phase d'appui.
-La seconde aire, positive, est la phase de poussée; le sujet récupère la vitesse perdue.
+On observe tout d'abord une aire négative qui correspond à une phase de ralentissement depuis le contact initial jusqu'au milieu de la phase de support (pendant l'appui intermédiaire).
+La seconde aire, positive, correspond à la propulsion, de la fin de l'appui intermédiaire jusqu'à la poussée; le sujet récupère la vitesse perdue.
 Comme la variation de vitesse est globalement nulle lors d'un cycle, la somme des impulsions est égale à zéro.
 
 #figure(
-  caption: [Au cours d'un cycle de marche (d'une attaque du talon à la suivante) : force de réaction antéropostérieure (A), force de réaction verticale (B) et angle de flexion du genou (C). Les forces ne s'exercent que pendant l'appui. Courbes typiques d'un adulte, exprimées par kilogramme de masse corporelle.],
+  caption: [Au cours d'un cycle de marche (d'un contact initial au suivant) : force de réaction antéropostérieure (A), force de réaction verticale (B) et angle de flexion du genou (C). Les forces ne s'exercent que pendant la phase de support. Courbes typiques d'un adulte, exprimées par kilogramme de masse corporelle.],
   scaled-include(path("media/cycle-marche-courbes.typ"), width: 85%),
 )<fig:gait-curves>
 
 La force verticale décrit quant à elle deux pics consécutifs (@fig:gait-curves B).
-Le premier pic correspond à la mise en charge: après l'attaque du talon, le poids du corps est transféré sur la jambe d'appui et le centre de masse, qui descendait, est freiné puis renvoyé vers le haut.
+Le premier pic correspond à la réception: après le contact initial, le poids du corps est transféré sur la jambe d'appui et le centre de masse, qui descendait, est freiné puis renvoyé vers le haut.
 Le second pic correspond à la poussée: les fléchisseurs plantaires de la cheville propulsent le corps vers le haut et vers l'avant avant que le pied ne quitte le sol.
 Entre les deux, la force descend sous le poids alors que le centre de masse passe au-dessus du pied d'appui et commence à redescendre.
 
 On remarque que l'angle du genou varie tout au long du cycle de marche (@fig:gait-curves C).
-Alors que le genou est tendu lors de l'attaque du talon, on remarque une première flexion lors de la prise d'appui, suivie d'une extension en milieu d'appui; la flexion reprend dès la phase de poussée.
+Alors que le genou est tendu lors du contact initial, on remarque une première flexion pendant la réception, suivie d'une extension pendant l'appui intermédiaire; la flexion reprend dès la poussée.
 Par la suite, une flexion importante se produit lors de l'oscillation pour que le pied puisse éviter le sol tout en conservant le bassin horizontal.
 
 En analysant les moments articulaires, on peut comprendre plus en profondeur les mécanismes de la marche.
 Par exemple, la cheville, qui effectue également des mouvements de flexion et d'extension lors du cycle de marche, a une activité musculaire quasi exclusivement de flexion plantaire.
 Comme cette action de flexion plantaire se produit à la fois lors des mouvements de flexion dorsale et plantaire, on peut déterminer si l'activité musculaire est concentrique ou excentrique.
 
-Quand la vitesse de marche augmente, la phase de double appui se réduit de plus en plus jusqu'à devenir inexistante.
+Quand la vitesse de marche augmente, la période de double appui se réduit de plus en plus jusqu'à devenir inexistante.
 À cet instant, on court.
 La course se caractérise par une succession de simples appuis ($70-80%$ du temps d'un cycle) et de phases aériennes ($20-30%$).
-Le simple appui se divise en une phase de réception suivie d'une phase de poussée; vient ensuite l'oscillation.
+Le simple appui se divise en une période de réception suivie d'une période de poussée; vient ensuite la phase d'oscillation.
