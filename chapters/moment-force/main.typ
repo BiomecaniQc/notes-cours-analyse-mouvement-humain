@@ -54,7 +54,7 @@ Si la force n'est pas perpendiculaire, seule une partie contribue au moment de f
 )<fig:wrench-moment-parameters>
 
 La norme du produit vectoriel se calcule comme le produit des normes des vecteurs par la valeur absolue du sinus de l'angle formé par les deux vecteurs.
-L'intensité peut se représenter comme la surface formée par les deux vecteurs (@fig:cross-product-area-angle); plus les vecteurs sont longs et forment un angle droit, plus la surface est importante.
+L'intensité peut se représenter comme l'aire du parallélogramme formé par les deux vecteurs (@fig:cross-product-area-angle); plus les vecteurs sont longs et forment un angle droit, plus l'aire est grande.
 Le sinus d'un angle de #to-degree(90) vaut $1$ et cette valeur tend vers $0$ lorsque l'angle se rapproche de #to-degree(0) ou de #to-degree(180) (vecteurs colinéaires).
 
 #figure(
@@ -163,7 +163,7 @@ Le rapport $frac(style: "horizontal", b, a)$ (@fig:wheelbarrow-lever) montre l'a
 
 === Levier intermoteur
 Dans ce type de levier, la force motrice est au milieu.
-Ils sont les plus nombreux dans l'appareil locomoteur.
+Ces leviers sont les plus nombreux dans l'appareil locomoteur.
 Le bras de résistance n'est pas favorable à une grande efficacité, mais le point d'application de la force, proche de l'axe, engendre des mouvements plus amples.
 Ils présentent un avantage cinématique.
 
@@ -184,9 +184,9 @@ On comprend aisément comment des différences interindividuelles sur les insert
 
   _Attention: il faut exprimer toutes les grandeurs en unités du Système international._
 
-  Le moment de force du cube est le produit de son poids (produit de la masse par la gravité) par le bras de levier.
+  Le moment de force du cube est le produit de son poids (produit de la masse par l'accélération gravitationnelle) par le bras de levier.
   La masse volumique ($rho$) est le rapport entre la masse ($m$) d'un objet et son volume ($V$), soit $rho = frac(style: "horizontal", m, V)$.
-  On trouve donc la masse en isolant m dans l'équation :
+  On trouve donc la masse en isolant $m$ dans l'équation :
   $
     V = 0.1 times 0.1 times 0.1 = #qty[0.001][m^3] \
     m = rho V \
@@ -197,7 +197,7 @@ On comprend aisément comment des différences interindividuelles sur les insert
   $
     M_"cube" = norm(arrow(W)_"cube") times d_"cube" = 30 times 0.3 = #qty[9][N m].
   $
-  On sait que $M_"cube"$ est égal à $M_"muscle"$ qui est le produit de la force musculaire $F_"muscle"$ par le bras de levier ($d_"muscle"$) soit :
+  On sait que $M_"cube"$ est égal à $M_"muscle"$, qui est le produit de la force musculaire $F_"muscle"$ par le bras de levier ($d_"muscle"$), soit :
   $
     "Pour le sujet 1:" M_1 = F_"muscle" times 0.024 = 9\
     "Pour le sujet 2:" M_2 = F_"muscle" times 0.044 = 9

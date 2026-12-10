@@ -1,7 +1,7 @@
 #import "../../common/lib.typ": *
 
 = Informations préliminaires
-Ces notes de cours viennent compléter l'ouvrage de Paul Allard, Georges Dalleau, Mickaël Begon et Jean-Pierre Blanchi _Analyse du mouvement humain par la biomécanique_, troisième édition, 2011 (Fidès Éducation), ouvrage qui sert de notes de cours aux étudiants en kinésiologie.
+Ces notes de cours viennent compléter l'ouvrage de Paul Allard, Georges Dalleau, Mickaël Begon et Jean-Pierre Blanchi _Analyse du mouvement humain par la biomécanique_, troisième édition, 2011 (Fides Éducation), ouvrage qui sert de notes de cours aux étudiants en kinésiologie.
 L'étudiant pourra trouver dans cet ouvrage de plus amples détails sur des notions de biomécanique ainsi que des exercices.
 Par souci de simplicité, les références à cet ouvrage seront données tout au long des notes de cours sous la forme "le #Livre" (en italique avec un L majuscule).
 

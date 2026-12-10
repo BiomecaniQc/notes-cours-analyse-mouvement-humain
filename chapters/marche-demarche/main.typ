@@ -11,7 +11,7 @@
 == Introduction
 Cette motricité si banale fait l'objet, partout dans le monde et depuis de nombreuses années, d'une part très importante des publications scientifiques et des analyses cliniques.
 Notre environnement est bâti en considérant la marche comme un prérequis pour se mouvoir.
-Notre environnement standardisé laisse peu de place aux personnes à mobilité réduite.
+Cet environnement standardisé laisse peu de place aux personnes à mobilité réduite.
 Un des objectifs des cliniques de marche, qui regroupent des biomécaniciens, des physiothérapeutes, des orthopédistes et bien d'autres professionnels du secteur de la santé, voire de la robotique humanoïde, est de redonner de l'autonomie aux personnes par la posture debout et la marche.
 Le handicap des personnes à mobilité réduite provient de notre environnement: les lieux publics sont parfois accessibles, mais les équipements ne sont pas à la bonne hauteur ou les espaces ne sont pas suffisamment grands, etc.
 Moins la locomotion sera assistée ou éloignée de la marche, plus la personne augmentera son autonomie et, par conséquent, diminuera son handicap.
@@ -22,7 +22,7 @@ Dans ce cas, le handicap devient lourd, avec une perte des contacts humains et u
 #interesting-note[
   *Le saviez-vous?*
 
-  On nomme handicap la limitation des possibilités d'interaction d'un individu causée par une déficience qui provoque une incapacité, permanente ou présumée définitive, et qui elle-même mène à un handicap moral, intellectuel, social ou (et) physique.
+  On nomme handicap la limitation des possibilités d'interaction d'un individu causée par une déficience qui provoque une incapacité, permanente ou présumée définitive, et qui elle-même mène à un handicap moral, intellectuel, social ou physique.
 ]
 
 La marche est à la fois naturelle et un défi.
@@ -39,7 +39,7 @@ Il faut pouvoir coordonner l'ensemble des muscles des membres inférieurs et, da
 La variété des situations motrices de marche (#eg, changement de direction, de hauteur, évitement d'obstacle, changement de vitesse) et des tâches associées à la locomotion (#eg, prises d'informations visuelles, déplacement d'objet, pointage) va permettre de créer des anticipations motrices et de définir une gamme des possibles.
 
 Enfin, la marche est une expression sociale, une signature motrice.
-En voyant quelqu'un marcher de dos ou au loin, il est possible de le reconnaitre avec une forte probabilité.
+Lorsqu'on voit quelqu'un marcher de dos ou au loin, on peut le reconnaitre avec une forte probabilité.
 Il n'est pas toujours possible d'expliquer les caractéristiques propres à la démarche d'une personne, mais cet ensemble de paramètres peut être très personnel.
 De même, il est possible d'avoir une idée de l'état de fatigue, de l'humeur, etc. de la personne en observant sa démarche.
 

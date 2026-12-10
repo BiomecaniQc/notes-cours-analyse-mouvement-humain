@@ -30,7 +30,7 @@ Le biomécanicien a recours à un modèle pour estimer les coordinations muscula
 Tous les muscles ne nous intéressent pas dans l'analyse du mouvement.
 Le système musculaire se divise en trois catégories: le muscle cardiaque, les muscles lisses, qui forment la paroi de certains organes internes, et les muscles squelettiques, reliés aux os pour permettre la mise en mouvement du squelette.
 Les muscles squelettiques (appelés également muscles de la vie de relation) et le muscle cardiaque sont striés.
-Toutefois, le cœur est à contraction involontaire pour la survie de tous.
+Toutefois, la contraction du cœur est involontaire, ce qui est vital.
 Les muscles squelettiques, au nombre de plus de 600, représentent entre $40$ et $45%$ de la masse corporelle.
 Lors de la contraction musculaire, le muscle produit une force qui tend à mettre des segments en rotation autour des articulations, selon ses origines et ses terminaisons.
 En plus de cette production de force pour mettre en mouvement le squelette, les muscles servent aussi à protéger le squelette et certains organes internes.
@@ -48,7 +48,7 @@ Les fibres peuvent être parallèles à l'axe longitudinal du muscle ou être ob
 
 La force musculaire maximale dépend principalement du nombre de fibres en parallèle que l'on définit également comme la surface de section physiologique du muscle.
 Cette surface s'obtient en coupant le muscle perpendiculairement à l'orientation de ses fibres.
-La vitesse de contraction maximale tout comme l'amplitude de raccourcissement dépend, quant à elle, de la longueur des fibres musculaires, c'est-à-dire du nombre de sarcomères placés en série selon la direction de contraction du muscle.
+La vitesse de contraction maximale, tout comme l'amplitude de raccourcissement, dépend de la longueur des fibres musculaires, c'est-à-dire du nombre de sarcomères placés en série selon la direction de contraction du muscle.
 Lorsque les fibres sont parallèles à l'axe longitudinal du muscle, elles sont généralement longues (plusieurs sarcomères en série) et peu nombreuses en parallèle.
 Un tel muscle peut donc se raccourcir sur une grande amplitude, mais il ne produira pas beaucoup de force.
 Au contraire, les muscles pennés ou bipennés peuvent produire plus de force mais ont une amplitude de raccourcissement plus faible (@fig:muscle-fiber-orientation).

@@ -158,7 +158,7 @@
 
         #if (date != none) {
           if (lang == "fr") { "Version du " } else { "Version of " }
-          long-date-display(date: date, capitalize: true, lang: lang)
+          long-date-display(date: date, capitalize: false, lang: lang)
         }
 
       ])

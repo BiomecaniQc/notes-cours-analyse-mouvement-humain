@@ -63,7 +63,7 @@ Il ne possède pas initialement de quantité de mouvement horizontale, car il do
 Il doit donc mettre ses segments en rotation et accélérer les segments éloignés des pieds (membres supérieurs et tronc) lors de la phase de contact.
 
 #video-figure(
-  caption: [Rotation mise en rotation des segments.],
+  caption: [Rotation par mise en rotation des segments.],
   url: "https://www.youtube.com/watch?v=QAfBj9kAU6I",
 )<vid:trampoline-segment-rotation>
 
@@ -121,7 +121,7 @@ Si le moment d'inertie augmente, la vitesse angulaire diminue, et inversement.
 Dans la simulation ci-dessous (@vid:weightless-tuck-rotation-speed), le personnage est placé en état d'apesanteur, c'est-à-dire dans un environnement sans gravité perçue.
 De ce fait, il ne chute pas.
 Le personnage a #moment-cinetique.un initial#moment-cinetique.e qu'il va conserver tout au long du mouvement (et indéfiniment si aucune force extérieure ne vient l'arrêter).
-En adoptant une posture groupée, sa vitesse de rotation augmente dans la même proportion que diminue le moment d'inertie.
+Lorsque le personnage adopte une posture groupée, sa vitesse de rotation augmente dans la même proportion que diminue le moment d'inertie.
 
 #video-figure(
   caption: [Effet du changement de moment d'inertie sur la vitesse de rotation.],
@@ -166,7 +166,7 @@ Pour éviter que le tronc tourne vers l'avant, il faut que les segments éloign�
 
 #interesting-note[
   Prenons un exemple numérique; #moment-cinetique.le au décollage est de $30$~unités $[#unit[kg m^2 / s]]$.
-  #if moment-cinetique.feminine [Cette] else [Ce] #moment-cinetique.name total#moment-cinetique.e est une somme; on peut alors avoir la répartition suivante: $15$ pour les membres supérieurs, $15$ pour les membres inférieurs et 0 pour le tronc.
+  #if moment-cinetique.feminine [Cette] else [Ce] #moment-cinetique.name total#moment-cinetique.e est une somme; on peut alors avoir la répartition suivante: $15$ pour les membres supérieurs, $15$ pour les membres inférieurs et $0$ pour le tronc.
   Dans ce cas, le tronc ne tournera pas vers l'avant.
   L'animation suivante (@vid:arm-rotation-angular-momentum) montre comment la rotation des bras vers l'avant entraine la rotation du reste du corps vers l'arrière.
   Dans cet exemple, #moment-cinetique.le initial#moment-cinetique.e et durant tout le mouvement est #if moment-cinetique.feminine [nulle] else [nul] ; ainsi, la somme #moment-cinetique.des des membres supérieurs (MS) et du reste du corps (RC) est nulle:

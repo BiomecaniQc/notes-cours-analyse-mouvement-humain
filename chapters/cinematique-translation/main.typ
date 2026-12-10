@@ -20,7 +20,7 @@ Le déplacement ne tient pas compte de ce qui s'est passé entre les deux points
 La *distance parcourue* est la mesure du trajet total à partir du point de départ jusqu'à l'arrivée.
 Elle est toujours plus longue que le déplacement, ou égale à celui-ci.
 La distance parcourue est une notion théorique car il n'est pas possible d'en connaitre avec certitude la valeur.
-La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la course, car on n'a aucune certitude que l'élève ou l'athlète a suivi exactement la trajectoire prévue.
+La distance parcourue n'est pas, par exemple, la longueur de la piste ou de la course, car on n'a aucune certitude que l'élève ou l'athlète ait suivi exactement la trajectoire prévue.
 
 
 #interesting-note[
@@ -57,7 +57,7 @@ Comment peut-on mesurer la vitesse?
 Dans de nombreuses activités sportives, la vitesse est un paramètre de performance et plusieurs technologies existent pour la mesurer.
 En athlétisme, la vitesse peut se calculer à partir de la distance de la course et du temps mis par les athlètes; le temps est obtenu par chronométrage manuel ou électronique.
 En tennis, la vitesse maximale de la balle au service est mesurée par des radars.
-Le compteur d'une voiture ou d'un vélo mesure la vitesse à partir d'un compteur d'impulsions; chaque tour de roue génère une impulsion.
+Le compteur de vitesse d'une voiture ou d'un vélo mesure la vitesse à partir d'un capteur d'impulsions; chaque tour de roue génère une impulsion.
 Connaissant le nombre d'impulsions pour un temps donné et la circonférence de la roue, on en déduit la vitesse.
 
 En cinématique, la *vitesse* ($arrow(v)$) est une grandeur vectorielle qui mesure, pour un mouvement, le rapport du déplacement au temps.
@@ -70,8 +70,8 @@ $
 La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne calculée entre deux instants, l'instant initial et l'instant final.
 
 #interesting-note[
-  Par exemple, calculons la vitesse moyenne sur #qty[100][m] pour $t_i = #qty[0][s]$ et $t_f = #qty[10][s]$, où $t_i$ dénote le temps au début de la mesure et $t_f$ dénote le temps à la fin de la mesure.
-  Les paramètres étant exprimés dans les unités internationales, il suffit d'appliquer la formule précédente:
+  Par exemple, calculons la vitesse moyenne sur #qty[100][m] pour $t_i = #qty[0][s]$ et $t_f = #qty[10][s]$, où $t_i$ désigne le temps au début de la mesure et $t_f$ désigne le temps à la fin de la mesure.
+  Les paramètres étant exprimés en unités du Système international, il suffit d'appliquer la formule précédente:
   $
     overline(V) = (x_f - x_i)/(t_f - t_i) = (100 - 0)/(10 - 0) = #qty[10][m / s]
   $
@@ -84,7 +84,7 @@ La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne 
     show table.cell: it => {
       if it.x == 0 or it.x == 3 { strong(it) } else { it }
     }
-    [#figure(caption: [Course d'Usain Bolt (2009)], align(
+    [#figure(caption: [Course d'Usain Bolt (2009).], align(
       center,
     )[#block(fill: white, table(
         columns: 7,
@@ -128,7 +128,7 @@ La notation avec la barre au-dessus du $V$ indique que c'est une valeur moyenne 
     overline(V_1) = (d_2 - d_1)/(t_2 - t_1) = (40 - 20) / (4.64 - 2.89) approx #qty[11.43][m / s].
   $
   Il est enfin possible d'exprimer en #unit[km / h] cette vitesse, qui est en #unit[m / s]: #qty[1000][m] représente #qty[1][km] et #qty[1][h] représente #qty[3600][s].
-  De ce fait #qty[6.92][m / s] représente $6.92 times 3600 / 1000 = #qty[24.912][km/h]$.
+  De ce fait, #qty[6.92][m / s] représente $6.92 times 3600 / 1000 = #qty[24.912][km/h]$.
   Il est possible, en cours d'éducation physique, d'avoir plusieurs temps intermédiaires pour évaluer comment la vitesse varie selon les parties de la course et ainsi déterminer les points forts et les points faibles des élèves.
 ]
 
@@ -144,7 +144,7 @@ La vitesse instantanée fait appel à la notion de dérivée (@fig:position-velo
 )<fig:position-velocity-acceleration-derivation>
 
 #figure(
-  caption: [Fonctions, dérivées et primitives utiles en biomécanique],
+  caption: [Fonctions, dérivées et primitives utiles en biomécanique.],
   align(center)[#table(
       columns: 3,
       align: center + horizon,
@@ -221,14 +221,14 @@ Si la vitesse est nulle tout au long du mouvement, il n'y a pas d'accélération
 
 === Vitesse constante: mouvement rectiligne uniforme
 Un mouvement rectiligne uniforme est un mouvement sans accélération.
-La vitesse à tout moment est égale à la vitesse initiale: si $a(t) = #qty[0][m / s^2]$ alors $v(t) = v_i$.
+La vitesse à tout moment est égale à la vitesse initiale: si $a(t) = #qty[0][m / s^2]$, alors $v(t) = v_i$.
 Le déplacement sera linéaire en fonction du temps: $x(t) = v_i t + x_i$.
 Lorsque l'on intègre l'accélération pour obtenir la vitesse puis la vitesse pour avoir la position au cours du temps, il ne faut pas oublier d'ajouter la condition initiale, c'est-à-dire la vitesse et la position initiales.
 Prenons un exemple: un élève court à une vitesse constante de #qty[5][m / s] pendant #qty[12][s] alors qu'il avait une position initiale de #qty[4][m].
 Quelle est sa position finale?
 En une seconde, il aura parcouru #qty[5][m]; en 2 secondes, deux fois plus, soit #qty[10][m]; et en 12 secondes, 12 fois plus, soit #qty[60][m].
 Sa position finale est $60 + 4 = #qty[64][m]$.
-C'est pourquoi lorsqu'on définit un système il est important de donner son état initial (position et vitesse).
+C'est pourquoi, lorsqu'on définit un système, il est important de donner son état initial (position et vitesse).
 
 === Accélération constante: mouvement rectiligne uniformément accéléré
 Dans ce dernier cas, l'accélération est constante: $a(t) = a$.

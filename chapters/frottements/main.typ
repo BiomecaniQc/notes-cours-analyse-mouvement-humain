@@ -18,10 +18,10 @@ Le frottement d'un objet posé sur le sol dépend du poids de l'objet et de la n
 Un tapis de réception pour la gymnastique ou l'escalade a toujours le même poids, mais, placé à l'endroit, il offre une grande résistance au déplacement, ce qui évite qu'il glisse à chaque réception.
 Au contraire, placé à l'envers (#ie, sur la surface destinée au contact avec l'élève), il peut glisser très facilement.
 Cela évite également que l'élève se blesse parce que ses pieds "accrochent" le tapis, ou qu'il se brule au contact de cette surface.
-On dit que la force de frottement est une force tangentielle (force dans la même direction que le déplacement) et de sens opposé au déplacement.
-Son intensité maximale est donnée d'une façon très simplifiée par la #link("https://fr.wikipedia.org/wiki/Loi_de_Coulomb_%28m%C3%A9canique%29")[loi de Coulomb]: $norm(arrow(F)_t) = mu norm(arrow(F)_n)$; elle est égale au produit du coefficient de frottement ($mu$) (également appelé coefficient d'adhérence ou de friction) par l'intensité de la force normale ($F_n$), c'est-à-dire la force perpendiculaire à la surface de contact.
+On dit que la force de frottement est une force tangentielle (parallèle à la surface de contact) et de sens opposé au déplacement.
+Son intensité maximale est donnée d'une façon très simplifiée par la #link("https://fr.wikipedia.org/wiki/Loi_de_Coulomb_%28m%C3%A9canique%29")[loi de Coulomb]: $norm(arrow(F)_t) = mu norm(arrow(F)_n)$; elle est égale au produit du coefficient de frottement ($mu$, également appelé coefficient d'adhérence ou de friction) par l'intensité de la force normale ($F_n$), c'est-à-dire la force perpendiculaire à la surface de contact.
 
-Dans le cas de l'objet posé sur le sol, le coefficient de frottement dépend des matériaux qui composent le revêtement du sol et la boite, et la force normale est la réaction du poids ($arrow(R)_arrow(W)$).
+Dans le cas de l'objet posé sur le sol, le coefficient de frottement dépend des matériaux qui composent le revêtement du sol et l'objet, et la force normale est la réaction du poids ($arrow(R)_arrow(W)$).
 Ainsi, pour un objet de poids $arrow(W)$ déposé au sol avec lequel il existe une friction de coefficient $mu$, il y a une force de friction causée par le poids ($arrow(R)_t_arrow(W)$, voir @fig:coulomb-friction-weight) :
 $
   norm(arrow(R)_t_arrow(W)) & = mu norm(arrow(R)_n_arrow(W)) \
@@ -37,7 +37,7 @@ C'est une valeur limite, et on parle dans ce cas de frottement statique ($mu_s$)
 Lorsque la force de traction (axe des $x$ de la @fig:friction-coefficients) augmente, la force de frottement augmente sans que l'objet bouge.
 Pour conserver l'équilibre, cette force de frottement est l'opposée de la force de traction (même direction, sens opposé et même intensité ou norme).
 Lorsque la force de traction dépasse l'intensité seuil (la valeur limite), $norm(arrow(F)) > mu_s norm(arrow(F)_n)$, la boite commence à bouger.
-D'après le Principe Fondamental de la Dynamique, l'accélération de l'objet dépendra de la différence entre la force de traction et la force de frottement ainsi que de la masse de l'objet trainé.
+D'après le principe fondamental de la dynamique, l'accélération de l'objet dépendra de la différence entre la force de traction et la force de frottement ainsi que de la masse de l'objet trainé.
 
 Une fois la boite mise en mouvement, quelle que soit la vitesse de déplacement, la force de frottement devient constante et dépend du coefficient de frottement #coefficient-cinetique.name ($mu_(#coefficient-cinetique.symbol)$).
 La force maximale de frottement lors de la phase de frottement statique est souvent plus importante que la force de frottement #coefficient-cinetique.name.
@@ -57,9 +57,9 @@ et $arrow(R)_t$ est toujours de sens opposé au déplacement (ou à la force de 
 )<fig:friction-coefficients>
 
 Il est possible de représenter la loi de Coulomb par un cône de frottement (@fig:friction-cone).
-Tant que le vecteur force de la réaction du sol est à l'intérieur du cône, l'objet ne bouge pas, c'est un frottement statique.
+Tant que le vecteur force de la réaction du sol est à l'intérieur du cône, l'objet ne bouge pas; c'est un frottement statique.
 Lorsque la résultante (vecteur vertical + vecteur horizontal) atteint le bord du cône, l'objet bouge.
-Pendant le glissement, le vecteur reste sur le bord d'un cône un peu plus étroit, car le coefficient de frottement cinétique est plus faible que le coefficient statique ($mu_c < mu_s$).
+Pendant le glissement, le vecteur reste sur le bord d'un cône un peu plus étroit, car le coefficient de frottement #coefficient-cinetique.name est plus faible que le coefficient statique ($mu_(#coefficient-cinetique.symbol) < mu_s$).
 L'évasement du cône représente le coefficient de friction.
 Par exemple, pour un coefficient de $1.0$, ce qui signifie que l'objet ne glissera pas tant que la force horizontale restera inférieure à la force verticale, le demi-angle du cône sera de #to-degree(45).
 Si le coefficient de frottement augmente, le cône devient plus évasé et inversement.
@@ -147,7 +147,7 @@ En d'autres termes, on glisse sur la glace dès lors qu'on cherche à produire t
 La technique consiste alors à faire de plus petits pas, pour réduire l'intensité de la force antéropostérieure, et à marcher les pieds à plat, pour limiter l'impact du talon en grande enjambée et la poussée jusqu'au bout des orteils, périodes où la force verticale serait trop faible pour éviter le glissement (@vid:running-on-ice).
 
 #video-figure(
-  caption: [Exemple de course et de course sur la glace.],
+  caption: [Exemple de course normale et de course sur la glace.],
   url: "https://www.youtube.com/watch?v=sFhoDQbWlk4",
 )<vid:running-on-ice>
 
@@ -156,7 +156,7 @@ Dans ces sections concernant la #link("https://fr.wikipedia.org/wiki/Dynamique_d
 La dynamique des fluides repose également sur des équations qui sont tirées de l'expérience.
 De nombreuses mesures sont indispensables dans cette branche de la mécanique pour avoir une idée précise des caractéristiques #link("https://fr.wikipedia.org/wiki/Aerodynamique")[aérodynamiques] ou hydrodynamiques d'un objet.
 Par exemple, des essais sont effectués en soufflerie pour mesurer l'aérodynamisme des nouvelles voitures, et en bassin de carènes pour les coques de bateau.
-En Formule 1, le règlement contraint le temps passé en soufflerie afin de ne pas avantager les grosses écuries qui bénéficieraient de plus d'informations pour optimiser la forme des voitures.
+En Formule 1, le règlement limite le temps passé en soufflerie afin de ne pas avantager les grosses écuries qui bénéficieraient de plus d'informations pour optimiser la forme des voitures.
 Depuis 2021, ce temps (ainsi que celui de simulation numérique) est même attribué selon le classement : les écuries les mieux classées en ont moins.
 
 L'aérodynamique est une branche de la dynamique des fluides qui porte sur la compréhension et l'analyse des écoulements d'air et de leurs effets sur les éléments solides qu'ils environnent.
@@ -262,7 +262,7 @@ Il est presque plus facile de simuler avec précision les écoulements autour d'
 À l'époque où la balle était lisse, les joueurs se sont rendu compte que les balles abimées allaient plus loin.
 Il existe aujourd'hui de nombreux brevets quant à la répartition, au nombre et à la forme des creux pour augmenter la performance en termes de distance parcourue.
 Les creux rendent turbulente la fine couche d'air qui frotte sur la balle (la couche limite); plus énergique, elle reste collée plus longtemps à la surface et ne se détache que plus loin vers l'arrière.
-Le sillage (zone de basse pression derrière la balle) est alors plus petit et la traînée diminue, ce qui favorise une plus longue trajectoire aérienne.
+Le sillage (zone de basse pression derrière la balle) est alors plus petit et la trainée diminue, ce qui favorise une plus longue trajectoire aérienne.
 
 ==== Dépense énergétique en course
 Dans d'autres activités où les vitesses sont moindres, la résistance aérodynamique ne doit pas être négligée.
@@ -279,7 +279,7 @@ L'épaisseur de fluide ralenti s'appelle la #link("https://fr.wikipedia.org/wiki
 Afin de réduire cette trainée de surface, les matériaux utilisés dans les équipements sportifs ont évolué, comme en patinage de vitesse, en ski de descente ou en natation, puisque cette trainée existe également dans l'eau.
 
 === L'effet Magnus
-Dans le chapitre sur la chute libre, nous avons montré, en partant du Principe Fondamental de la Dynamique, que la vitesse horizontale était constante.
+Dans le chapitre sur la chute libre, nous avons montré, en partant du principe fondamental de la dynamique, que la vitesse horizontale était constante.
 Le poids est la seule force appliquée sur le système et, comme sa direction est verticale, aucune force n'agit sur la composante horizontale; la vitesse horizontale reste donc inchangée jusqu'au contact avec le sol ou une autre partie de l'environnement.
 Dès lors que l'on considère les frottements aérodynamiques, les choses deviennent plus complexes, mais on peut alors expliquer pourquoi, en parachutisme, le sauteur atteint une vitesse limite: la résistance aérodynamique (force de trainée, car l'écoulement est vertical) s'oppose au poids, de telle sorte que la somme des forces extérieures devient nulle et que le sauteur conserve sa vitesse.
 En jouant sur sa posture, et donc en modifiant son $C_x S$, il peut modifier sa vitesse jusqu'à retrouver une vitesse stable.
@@ -299,12 +299,12 @@ Un autre phénomène observable est #link("https://fr.wikipedia.org/wiki/Effet_M
   url: "https://www.youtube.com/watch?v=2OSrvzNW9FE",
 )<vid:magnus-effect-demo>
 
-Ce changement de trajectoire implique une force et comme le ballon n'est en contact qu'avec l'air, c'est une force aérodynamique.
+Ce changement de trajectoire implique une force et, comme le ballon n'est en contact qu'avec l'air, c'est une force aérodynamique.
 L'explication est la suivante:
 le ballon décolle avec une rotation d'axe vertical dans le sens direct (sens inverse des aiguilles d'une montre) et un vecteur vitesse vers la droite pour éviter le mur formé par les joueurs adverses.
 Sans les forces dues à l'écoulement aérodynamique, le ballon passerait à côté du but.
 Dans une première phase, où la vitesse du ballon est très élevée, l'écoulement du fluide autour du ballon est #link("https://fr.wikipedia.org/wiki/Turbulence")[turbulent].
-À ce moment, le fluide ralentit le ballon mais il est trop instable et désordonné pour que la rotation du ballon sur lui-même puisse modifier sa trajectoire.
+À ce moment, le fluide ralentit le ballon, mais l'écoulement est trop instable et désordonné pour que la rotation du ballon sur lui-même puisse modifier sa trajectoire.
 Lorsque la vitesse du ballon diminue, la couche limite redevient #link("https://fr.wikipedia.org/wiki/%C3%89coulement_laminaire")[laminaire].
 
 Une différence de vitesse du fluide se crée alors entre le côté gauche et le côté droit du ballon (vue de dessus).
@@ -356,13 +356,13 @@ Divisons cette question en deux expériences: que se passe-t-il lorsque je pose 
 
 _Que se passe-t-il lorsque je pose ces cubes à la surface de l'eau?_ (@fig:archimedes-cubes A et B)
 Il faut calculer successivement le volume, la masse et le poids de chaque cube, puis déterminer l'intensité de la poussée d'Archimède nécessaire à l'équilibre.
-Le volume ($V$) se calcule comme le produit de la longueur par la largeur par la hauteur ou dans le cas précis du cube comme le côté à la puissance 3 (#ie, au cube): $V = 0.1^3 = #qty[0.001][m^3]$.
+Le volume ($V$) se calcule comme le produit de la longueur par la largeur par la hauteur ou, dans le cas précis du cube, comme le côté à la puissance 3 (#ie, au cube): $V = 0.1^3 = #qty[0.001][m^3]$.
 Le volume est le même pour les quatre cubes.
 
 Leur masse diffère, car ils n'ont pas la même masse volumique; elle est égale au produit de leur volume par leur masse volumique: $m = rho times V$.
 Nous obtenons des masses de $m_"balsa" = #qty[0.1][kg]$, $m_"sapin" = #qty[0.5][kg]$, $m_"olivier" = #qty[1.0][kg]$ et $m_"gaïac" = #qty[1.4][kg]$ pour les quatre cubes de bois différents.
 Il est alors facile de calculer l'intensité du poids en multipliant par l'accélération de gravité #qty[-9.81][m / s^2].
-Pour obtenir l'équilibre du cube dans l'eau, nous appliquons le Principe Fondamental de la Dynamique, selon lequel la somme des forces appliquées sur le cube, le poids $arrow(W)$ et la poussée d'Archimède ($arrow(P)_A$), est égale à la masse fois l'accélération soit un vecteur nul dans notre cas d'équilibre (#ie, sans accélération):
+Pour obtenir l'équilibre du cube dans l'eau, nous appliquons le principe fondamental de la dynamique, selon lequel la somme des forces appliquées sur le cube, le poids $arrow(W)$ et la poussée d'Archimède ($arrow(P)_A$), est égale à la masse fois l'accélération, soit un vecteur nul dans notre cas d'équilibre (#ie, sans accélération):
 $
   arrow(W) + arrow(P)_A = arrow(0) "ou" \
   arrow(W) = -arrow(P)_A.
@@ -371,7 +371,7 @@ En développant les expressions du poids et de la poussée d'Archimède
 $
   arrow(W) = m arrow(g) "et" arrow(P)_A = -rho_"eau" V_I arrow(g),
 $
-avec $m$ la masse de l'objet, $rho_"eau" = #qty[1000][kg / m^3]$ la masse volumique de l'eau (un mètre cube d'eau pèse 1 tonne) et $V_I$ le volume d'eau déplacé (en d'autres mots, le volume immergé) --- paramètre qui va nous mener à la solution --- l'expression devient:
+avec $m$ la masse de l'objet, $rho_"eau" = #qty[1000][kg / m^3]$ la masse volumique de l'eau (un mètre cube d'eau a une masse de 1 tonne) et $V_I$ le volume d'eau déplacé (en d'autres mots, le volume immergé) --- paramètre qui va nous mener à la solution --- l'expression devient:
 $
   m_"cube" arrow(g) & = rho_"eau" V_I arrow(g) \
            m_"cube" & = rho_"eau" V_I.
@@ -384,7 +384,7 @@ $
 Si le volume immergé ($V_I$) est plus grand que le volume de l'objet ($V_"cube"$), alors celui-ci coule.
 Au contraire, si le volume immergé est plus petit, l'objet flotte.
 
-Dans le premier cas (cube de balsa, bois très léger) nous avons:
+Dans le premier cas (cube de balsa, bois très léger), nous avons:
 $
   V_I = rho_"cube" / rho_"eau" V_"cube" = 100 / 1000 times 0.001\
   V_I = #qty[0.0001][m^3] "ou" V_I = 10% V_"cube".
@@ -405,12 +405,12 @@ $
 $
 Selon son poids (seconde force externe), chaque cube va avoir une accélération vers le haut (cubes 1 et 2, qui remontent à la surface, car $arrow(W) < P_A$), aucune accélération (cube 3, qui reste au milieu de l'eau, car $arrow(W) = P_A$) ou une accélération vers le fond (cube 4, qui retourne au contact du fond, où la force de réaction vient l'équilibrer, car $arrow(W) > P_A$).
 
-C'est ce qui se produit lorsqu'on cherche à enfoncer une planche de natation sous l'eau pour s'assoir dessus: de très faible densité, celle-ci produit une poussée d'Archimède assez importante pour vous propulser et revenir en équilibre à la surface de l'eau.
+C'est ce qui se produit lorsqu'on cherche à enfoncer une planche de natation sous l'eau pour s'assoir dessus: très peu dense, celle-ci a un poids bien inférieur à la poussée d'Archimède qu'elle subit une fois immergée, ce qui propulse la personne vers le haut avant que la planche revienne en équilibre à la surface de l'eau.
 
 #figure(
   caption: [
     Quatre cubes de bois de même volume mais de masses volumiques différentes (A).
-    Posés à la surface de l'eau, ils s'enfoncent jusqu'à ce que la poussée d'Archimède compense leur poids, sauf le dernier qui coule (B).
+    Posés à la surface de l'eau, ils s'enfoncent jusqu'à ce que la poussée d'Archimède compense leur poids, sauf le dernier, qui coule (B).
     Plongés dans l'eau, ils subissent tous la même poussée d'Archimède; selon leur poids, ils remontent, restent en place ou coulent (C).
   ],
   scaled-include(path("media/cubes-archimede.typ"), width: 100%),
@@ -426,13 +426,13 @@ Pourquoi le corps humain flotte-t-il plus ou moins bien?
 Il existe des facteurs intrinsèques au corps humain (#ie, la densité des tissus et également la respiration) et des facteurs extrinsèques (température et composition de l'eau).
 Voici un petit tableau (@tab:human-tissue-density) qui récapitule la densité des tissus humains:
 
-#figure(caption: [Exemple de densité des tissus humains], align(center)[#table(
+#figure(caption: [Exemples de densités des tissus humains.], align(center)[#table(
     columns: 2,
     [Tissu], [Densité],
-    [Graisse], [0,90 - 0,95],
-    [Muscle], [1,04 - 1,05],
-    [Os], [1,4 - 1,9],
-    [Eau], [1,0],
+    [Graisse], [$0.90$--$0.95$],
+    [Muscle], [$1.04$--$1.05$],
+    [Os], [$1.4$--$1.9$],
+    [Eau], [$1.0$],
   )
 ])<tab:human-tissue-density>
 
@@ -451,7 +451,7 @@ Au contraire, la densité monte à $1.025$ après une expiration forcée; de ce 
 
 Le plus souvent, le corps humain flotte.
 Toutefois, le volume immergé peut être très proche du volume total, ce qui ne permet pas de respirer facilement.
-Parfois, seul un petit volume reste hors de l'eau ce qui oblige à mettre la tête en arrière pour avoir le nez hors de l'eau.
+Parfois, seul un petit volume reste hors de l'eau, ce qui oblige à mettre la tête en arrière pour avoir le nez hors de l'eau.
 Selon la répartition des masses et des volumes, le corps va trouver une posture d'équilibre différente.
 En effet, le point d'application du poids (#ie, le centre de gravité) et celui de la poussée d'Archimède (#ie, le centre géométrique du volume immergé) peuvent ne pas être alignés.
 Cela entraine des moments de force qui font tourner le corps jusqu'à obtenir l'équilibre en rotation (@fig:floating-body-rotation).
@@ -464,7 +464,7 @@ Un bateau, bien que constitué d'un métal qui coulerait sous forme de plaque (#
 La résistance hydrodynamique est décrite par des équations proches de celles de la résistance aérodynamique, où la vitesse relative dans le fluide est élevée au carré.
 On distingue le plus souvent une résistance visqueuse $R_V$ ou trainée (somme des résistances de frottement et de forme) et une résistance de vagues $R_W$ si l'objet évolue près de la surface de l'eau (#eg, un bateau ou un nageur).
 C'est notamment pour cette raison que des lignes qui brisent les vagues séparent les concurrents en natation.
-Ces deux résistances s'approchent par les équations suivantes:
+Ces deux résistances s'estiment au moyen des équations suivantes:
 $
   R_V & = 1/2 times rho_"eau" times C_V times S times v^2 \
   R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2
@@ -480,7 +480,7 @@ Ces deux facteurs expliquent en grande partie la forme des coques des bateaux d'
 === En natation?
 Quelles sont les conséquences de ces résistances en natation?
 Tout d'abord, il faut avoir le corps allongé pour réduire au maximum le maitre-couple et augmenter la longueur à la flottaison.
-Les combinaisons en polyuréthane, interdites depuis 2010, ont permis d'améliorer les performances en offrant moins de viscosité que la peau, réduisant ainsi la valeur du coefficient de viscosité, qui dépend à la fois de la forme et de la nature de la surface en contact avec l'eau.
+Les combinaisons en polyuréthane, interdites depuis 2010, ont permis d'améliorer les performances en offrant moins de frottement que la peau, réduisant ainsi la valeur du coefficient de viscosité, qui dépend à la fois de la forme et de la nature de la surface en contact avec l'eau.
 
 Outre ces forces de résistance, le nageur peut avancer en produisant dans l'eau des forces qui sont des résistances visqueuses orientées dans son sens de déplacement.
 Comme le corps se déplace vers l'avant, par exemple à #qty[2][m / s], la main doit, par rapport au corps, se déplacer plus vite vers l'arrière, par exemple à #qty[-4][m / s], pour pouvoir créer une force hydrodynamique.
@@ -496,7 +496,7 @@ Sa main va plus ou moins avancer ou reculer selon la force propulsive qu'il prod
 === Évolution des pales en kayak
 La pale plate en canoë ou kayak produit une force propulsive uniquement lorsqu'elle se déplace d'avant en arrière dans l'eau.
 Son déplacement vers l'extérieur ne crée pas de résistance, puisque la pale n'offre alors pas de surface.
-En canoë cette forme est suffisante car le céiste peut produire de grandes amplitudes de mouvement en penchant son tronc vers le genou de la jambe avant, puis en se redressant.
+En canoë, cette forme est suffisante, car le céiste peut produire de grandes amplitudes de mouvement en penchant son tronc vers le genou de la jambe avant, puis en se redressant.
 Par contre, en kayak, cette forme impose une trajectoire très proche de la coque, et le kayakiste, qui tient sa pagaie à deux mains, se retrouve "coincé" dès lors que sa main dépasse sa hanche.
 La pale est proche de la verticale, ce qui est efficace en matière de surface propulsive, mais le kayakiste n'est pas capable de poursuivre son geste; la pale se retrouve sans vitesse et va créer plus de résistances que de force propulsive.
 Le kayakiste doit alors sortir la pale de l'eau et enchainer avec le coup de pagaie du côté opposé.
@@ -510,7 +510,7 @@ Le kayakiste doit alors sortir la pale de l'eau et enchainer avec le coup de pag
   scaled-include(path("media/pales-kayak.typ"), width: 60%),
 )<fig:kayak-flat-vs-curved-blade>
 
-La pale creuse qui reprend le principe de l'aile d'avion est plus efficace en kayak (@fig:kayak-flat-vs-curved-blade).
+La pale creuse, qui reprend le principe de l'aile d'avion, est plus efficace en kayak (@fig:kayak-flat-vs-curved-blade).
 La pale creuse permet de créer une force propulsive lors de ses déplacements vers l'arrière et vers l'extérieur.
 Lors de déplacements latéraux, les flux d'eau en avant et en arrière de la pale n'ont pas la même vitesse, ce qui crée une différence de pression propice à la création d'une force propulsive.
 Le kayakiste peut alors poursuivre son geste en déplaçant la pale vers l'extérieur.

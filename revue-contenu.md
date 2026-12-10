@@ -36,6 +36,7 @@ Les points marqués **✔ confirmé** ont été recoupés (deux réviseurs indé
 (La mémoire de Claude ne suit pas d'un ordinateur à l'autre : ces conventions font foi.)
 
 - *Français* : orthographe rectifiée 1990, usage québécois/OQLF ; corriger les fautes et les tournures maladroites sans restructurer. Ne pas toucher aux maths, étiquettes, `@ref`, URL, `#qty`, macros ni commentaires. L'espace fine avant « : ; ? ! » est ajoutée automatiquement par le gabarit : ne pas l'écrire à la main.
+- *Typographie (décidée le 2026-12-10)* : « c.-à-d. » / « p. ex. » via `#ie` / `#eg`; point final à toutes les légendes; pourcentages en mode math (`$10%$`); point décimal, nombres de tableaux en mode math (`[$0.90$]`); « fosbury » (OQLF, minuscule, sans italique); réponses d'exercices en minuscule dans les listes, majuscule aux réponses rédigées; libellés du formulaire avec majuscule initiale (noms d'unités en minuscule); indice 0 = repère global, indice i = instant initial. Guillemets : écrire `"…"` dans les sources, le gabarit les rend en « » (ne pas taper « » à la main).
 - *Couleurs* : axes spatiaux x rouge, y vert, z bleu (y compris repères locaux) ; axes de graphiques de données neutres (gris). Or = résultat, somme ou grandeur clé de la figure. Catégories : bleu, puis `palette.purple`, puis `palette.orange`. Rouge/vert avec un autre sens seulement dans les figures sans axes spatiaux. Forces musculaires toujours rouges. Pivots/points d'appui `palette.dark`. Lignes de projection de la couleur de la coordonnée lue. Tracés intermédiaires sur photos en orange. Si une légende ou le texte nomme une couleur, la changer avec la figure. Surveiller le contraste entre éléments voisins.
 - *Figures* : CeTZ 0.4.1, unités avec `#qty`/`#unit`, couleurs via `palette`. Brancher toute nouvelle figure dans `main.typ` tout de suite pour l'aperçu.
 - *Compilation* : `typst compile main.typ --input config=configs/EPS230.toml` (idem KIN2101). Pour quelques chapitres, copier la config en `configs/_x.local.toml` en réduisant `chapters-to-include`, puis la supprimer.
@@ -57,6 +58,51 @@ Phrases ajoutées (relues et confirmées par l'auteur le 2026-12-10) :
 - [x] geometrie-des-masses : « La @fig:trampolinist-blank-template fournit une image vierge de la trampoliniste pour refaire ce calcul. »
 - [x] newton-introduction : « La @vid:motion-conservation-microgravity illustre la conservation du mouvement en microgravité. »
 - [x] situations-pedagogiques : « Des éducatifs comme le saut de main, une rotation avant qui prépare au salto avant, permettent de travailler cette rotation (@vid:handspring-progressions). »
+
+## Seconde passe de français (2026-12-10)
+
+Dernier `#todo` de `main.typ` (« Corriger le français de façon générale »), seconde passe.
+Six relecteurs (sous-agents) ont relu tous les chapitres et le texte des figures : environ 160 corrections sûres appliquées directement (orthographe, accords, ponctuation, typographie, tournures maladroites évidentes); voir `git diff`.
+Note : l'espace tapée avant « : » est sans effet (la règle `show regex("\\s*\\:")` du gabarit l'absorbe).
+« traînée » ne subsiste que dans des commentaires de code (frottements/media).
+
+Points à trancher par l'auteur (sondage, tous traités le 2026-12-10) :
+
+*Conventions globales*
+- [x] F1. `#ie`/`#eg` affichent « _i.e._ »/« _e.g._ » ([common/variables.typ:4](common/variables.typ#L4)) : passer à « c.-à-d. »/« p. ex. » (préférence OQLF)? — fait : macros changées dans common/variables.typ.
+- [x] F2. Point final des légendes : certaines en ont, d'autres non (cinetique-translation, reperes-et-vecteurs, tableaux) : uniformiser avec ou sans? — fait : point final ajouté à 26 légendes.
+- [x] F3. Pourcentages : « 10% » en texte brut, « $10%$ », « 60 % » coexistent (geometrie-des-masses, analyse-blessures…) : quelle forme partout? — fait : forme $10%$ (geometrie-des-masses, exercices).
+- [x] F4. « fosbury flop » : _Fosbury flop_ (déjà corrigé dans situations-pedagogiques), _fosbury flop_ ([geometrie-des-masses:291](chapters/geometrie-des-masses/main.typ#L291), [introduction:87](chapters/introduction/main.typ#L87)), « Fosbury flop » (figure) : quelle forme? — fait : « fosbury » partout, sans italique; étiquette de figure « Fosbury ».
+- [x] F5. Séparateur décimal : « $1.0$ » vs « 0,90 - 0,95 » ([frottements:432](chapters/frottements/main.typ#L432)) : uniformiser? — fait : point décimal partout, nombres de tableaux en mode math (tableau des densités, tableau de la trampoliniste).
+- [x] F6. [formules:111](chapters/formules/main.typ#L111) : libellés en minuscule (« position », « vitesse ») puis avec majuscule (« Travail », « Puissance ») : uniformiser? — fait : majuscule initiale aux 20 libellés (noms d'unités des conversions laissés en minuscule).
+- [x] F7. Réponses des exercices : majuscule initiale ou non ([exercices:482](chapters/exercices/main.typ#L482) « parce qu'il n'y a pas… », listes « (b) Les deux sont striés »)? — fait : minuscule dans les listes de réponses, majuscule aux réponses rédigées hors liste.
+
+*Terminologie*
+- [x] F8. « football » → « soccer » (usage québécois) dans [chute-libre:162](chapters/chute-libre/main.typ#L162)? — rejeté : garder « football ».
+- [x] F9. « genoux valgus/varus » → « genu valgum/varum » dans [analyse-blessures:180](chapters/analyse-blessures/main.typ#L180)? — fait : « genu valgum » / « genu varum ».
+- [x] F10. « Fidès Éducation » ([informations-preliminaires:4](chapters/informations-preliminaires/main.typ#L4)) : l'éditeur s'écrit « Fides »? — fait : « Fides Éducation » (notice : Fides éducation, Anjou, 2011, ISBN 9782923989013).
+- [x] F11. « patrons de marche » ([frottements:141](chapters/frottements/main.typ#L141)) : garder (usuel au Québec) ou « schémas de marche »? — rejeté : garder « patrons de marche ».
+- [x] F12. « poteau » / « mât » pour le même objet ([situations-pedagogiques:193](chapters/situations-pedagogiques/main.typ#L193)) : lequel garder? — fait : « mât » aux deux endroits.
+- [x] F13. [exercices:866](chapters/exercices/main.typ#L866) « une succession de décélération puis #blank » → « de décélérations puis d'accélérations » (change la réponse attendue)? — fait par l'auteur.
+
+*Fond (physique ou logique)*
+- [x] F14. [la-biomecanique:132](chapters/la-biomecanique/main.typ#L132) : « Le poids est l'action qui s'exerce sur un corps immobile au voisinage de la Terre » : définition vague (→ « l'action de la pesanteur… »)? — fait : « l'action de la pesanteur (attraction terrestre) qui s'exerce sur un corps au voisinage de la Terre ».
+- [x] F15. [la-biomecanique:155](chapters/la-biomecanique/main.typ#L155) : « Cette équation montre que la gravité n'est pas la même… et qu'elle tourne sur elle-même » : $g = G M / R^2$ ne montre pas l'effet de la rotation. — fait : rotation déplacée dans une note de bas de page (diminue la gravité apparente).
+- [x] F16. [chute-libre:108](chapters/chute-libre/main.typ#L108) : « L'équation paramétrique… sans faire intervenir le temps » : c'est l'équation de la trajectoire (cartésienne). — fait : titre et phrase « Équation de la trajectoire ».
+- [x] F17. [chute-libre:109](chapters/chute-libre/main.typ#L109) : origine en $vec(x_0, y_0)$ alors qu'ailleurs la position initiale est $x_i, y_i$. — conservé : convention de l'auteur (indice 0 = repère global, indice i = instant initial), revérifiée le 2026-12-10 : aucun autre usage incohérent (L_0 = longueur optimale, d_0/t_0/V_0 = échantillons du tableau de Bolt).
+- [x] F18. [chute-libre:181](chapters/chute-libre/main.typ#L181) : « L'optimum théorique est proche de 40 à 42 degrés… » répète presque mot pour mot la ligne 151. — fait : ligne 181 raccourcie (« Comme nous l'avons vu, l'angle optimal… est inférieur à 45 degrés »).
+- [x] F19. [cinetique-translation:87](chapters/cinetique-translation/main.typ#L87) : « l'accélération a la même direction que la force appliquée » → « même direction et même sens que la résultante des forces »? — fait.
+- [x] F20. [frottements:21](chapters/frottements/main.typ#L21) : « force tangentielle (force dans la même direction que le déplacement) » → « (force parallèle à la surface de contact) »? — fait : « (parallèle à la surface de contact) ».
+- [x] F21. [frottements:408](chapters/frottements/main.typ#L408) : « de très faible densité, celle-ci produit une poussée d'Archimède assez importante » : la poussée dépend du volume immergé; c'est l'écart entre poussée et poids qui dépend de la densité. — fait.
+- [x] F22. [frottements:483](chapters/frottements/main.typ#L483) : combinaison « offrant moins de viscosité que la peau » → « moins de frottement »? — fait.
+- [x] F23. [energie-travail-puissance:18](chapters/energie-travail-puissance/main.typ#L18) : « Ce phénomène est appelé entropie » → « est lié à l'augmentation de l'entropie »? — fait.
+- [x] F24. [energie-travail-puissance:170](chapters/energie-travail-puissance/main.typ#L170) : « toutes les forces qui sont appliquées sur le système » → préciser « par l'environnement » (forces extérieures)? — fait.
+- [x] F25. [energie-travail-puissance:377](chapters/energie-travail-puissance/main.typ#L377) : « les fléchisseurs du bras » → « les fléchisseurs de l'épaule »? — fait.
+- [x] F26. [energie-travail-puissance:384](chapters/energie-travail-puissance/main.typ#L384) : « n'est pas suffisante… car la vitesse de l'avant-bras est négative » : lien causal inversé. — fait.
+- [x] F27. [introduction:31](chapters/introduction/main.typ#L31) : « En effet, l'enseignant ne pourra jamais départager… » ne découle pas de « rester en bonne santé ». — fait : « Par ailleurs, ».
+- [x] F28. [newton-introduction:47](chapters/newton-introduction/main.typ#L47) : « Soit un corps de masse $m$ constante, l'accélération subie… » : anacoluthe (si ce n'est pas une citation exacte). — conservé (citation).
+- [x] F29. [cinematique-rotation:169](chapters/cinematique-rotation/main.typ#L169) : « des repères visuels (#ie, de réception) » : sens peu clair. — fait.
+- [x] F30. [analyse-blessures:145](chapters/analyse-blessures/main.typ#L145) : « largeur du dos » (sac à dos) : peu clair (→ « dos suffisamment large »?). — fait.
 
 ## Points en suspens d'une revue précédente (2026-12-03, à confirmer s'ils sont réglés)
 

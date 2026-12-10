@@ -44,11 +44,11 @@ On peut représenter tous ces paramètres dans le repère $x O y$ par le schéma
 )<fig:shot-put-initial-conditions>
 
 
-Lorsque seule la norme de la vitesse et l'angle d'éjection sont donnés, il faut calculer les composantes du vecteur vitesse, c'est-à-dire calculer la vitesse verticale et la vitesse horizontale en utilisant les formules trigonométriques du triangle rectangle (@fig:right-triangle-trigonometry).
+Lorsque seuls la norme de la vitesse et l'angle d'éjection sont donnés, il faut calculer les composantes du vecteur vitesse, c'est-à-dire calculer la vitesse verticale et la vitesse horizontale en utilisant les formules trigonométriques du triangle rectangle (@fig:right-triangle-trigonometry).
 On peut utiliser le moyen mnémotechnique *CAH SOH TOA* pour "_casse-toi_": #strong[C]osinus = #strong[A]djacent sur #strong[H]ypoténuse; #strong[S]inus \= #strong[O]pposé sur #strong[H]ypoténuse; #strong[T]angente \= #strong[O]pposé sur #strong[A]djacent.
 Certaines personnes préfèrent *SOH CAH TOA*.
 
-#figure(caption: [Rappel de la trigonométrie dans le triangle rectangle])[
+#figure(caption: [Rappel de la trigonométrie dans le triangle rectangle.])[
   #grid(
     columns: (50%, 1fr),
     align: horizon,
@@ -80,7 +80,7 @@ $arrow(a) = vec(0, -9.81) #unit[m/s^2]$, où $0$ correspond à l'accélération 
 En d'autres mots, comme la gravité est verticale, dirigée vers le bas et de norme #qty[9.81][m / s^2], l'accélération horizontale est nulle et la composante verticale vaut $-9.81$ car le sens positif est orienté vers le haut.
 
 Il est alors possible, en connaissant l'accélération au cours du mouvement et les conditions initiales, de calculer les vitesses et les positions horizontales et verticales de l'objet à tout instant.
-On se retrouve dans le cas d'un mouvement linéaire à l'horizontale et d'un mouvement linéairement accéléré à la verticale.
+On se retrouve dans le cas d'un mouvement rectiligne uniforme à l'horizontale et d'un mouvement linéairement accéléré à la verticale.
 
 *Selon l'axe $O_x$* (horizontal), l'accélération est nulle: $a_x (t) = 0$.
 Ainsi, la vitesse à tout instant $t$ est égale à la vitesse de décollage $v_x (t) = v_x_i$.
@@ -104,8 +104,8 @@ Sa vitesse qui était positive puis nulle devient à présent négative; elle co
 L'expression de la vitesse verticale est $v_y (t) = v_y_i + (-9.81) t$.
 Comme le mouvement de chute libre selon l'axe vertical est uniformément accéléré, l'expression de la position dépend du temps au carré: $y(t) = y_i + v_y_i t + 1/2 (-9.81) t^2$.
 
-== Équation paramétrique
-L'équation paramétrique de la chute libre est une équation qui donne la position verticale en fonction de la position horizontale, sans faire intervenir le temps.
+== Équation de la trajectoire
+L'équation de la trajectoire de la chute libre est une équation qui donne la position verticale en fonction de la position horizontale, sans faire intervenir le temps.
 Pour simplifier le développement, nous allons placer l'origine du repère en $vec(x_0, y_0)$, soit à la position initiale, ce qui donne $x_i = 0$ et $y_i = 0$.
 Repartons des équations des positions horizontale et verticale en fonction du temps:
 $
@@ -137,7 +137,7 @@ En somme, il est important de retenir que la chute libre dépend de la position 
   Lorsqu'un système n'est soumis qu'à son poids (cas de la chute libre), son accélération est celle de la gravité, soit une accélération verticale, dirigée vers le bas (centre de la Terre) et de norme #qty[9.81][m / s^2].
 
   L'accélération de l'objet est indépendante de sa masse et de sa forme.
-  C'est un mouvement uniformément accéléré selon l'axe vertical et uniforme (vitesse constante) dans le plan horizontal.
+  C'est un mouvement uniformément accéléré selon l'axe vertical et uniforme (vitesse constante) selon l'axe horizontal.
   Enfin, si l'on connait les paramètres d'éjection, on peut calculer la position à tout instant; la trajectoire obtenue est parabolique.
 ]
 
@@ -178,7 +178,7 @@ Chaque centimètre gagné horizontalement s'ajoute tel quel à la portée; un ga
 La vitesse est le paramètre qui améliore le plus la performance (@fig:shot-put-speed-angle-effect); toutefois, il faut à la fois de la coordination et de la force pour pouvoir accélérer le poids à partir de l'arrêt.
 Comme le poids a la vitesse de la main, qui est la somme de la vitesse du tronc et de la vitesse de la main par rapport au tronc, il ne faut pas négliger la technique pour donner au corps une grande vitesse.
 L'angle d'éjection est également important.
-L'optimum théorique est proche de $40$ à $42$ degrés, mais les athlètes lâchent plutôt vers $35$ à $38$ degrés (@vid:shot-put-release-angle-animation).
+Comme nous l'avons vu, l'angle optimal pour le lancer du poids est inférieur à $45$ degrés (@vid:shot-put-release-angle-animation).
 
 #figure(
   scaled-include(path("media/lancer-vitesse-angle.typ"), width: 100%),

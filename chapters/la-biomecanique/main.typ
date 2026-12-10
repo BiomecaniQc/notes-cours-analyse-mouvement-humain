@@ -1,6 +1,6 @@
 #import "../../common/lib.typ": *
 
-= Biomécanique et Mécanique
+= Biomécanique et mécanique
 
 #learning-objectives((
   "Avoir un aperçu large de la biomécanique",
@@ -22,7 +22,7 @@ Ce cours se restreint aux applications sportives de la biomécanique et s'intér
 
 #figure(
   scaled-include(path("media/diversite-biomecanique.typ"), width: 85%),
-  caption: [Diagramme résumant la diversité de la biomécanique],
+  caption: [Diagramme résumant la diversité de la biomécanique.],
 )<fig:biomechanics-diversity-diagram>
 
 == Petit regard sur la mécanique
@@ -31,7 +31,7 @@ La mécanique se divise elle-même en plusieurs sous-disciplines que l'on peut �
 
 #figure(
   scaled-include(path("media/sous-disciplines-mecanique.typ"), width: 60%),
-  caption: [Sous-disciplines de la mécanique],
+  caption: [Sous-disciplines de la mécanique.],
 )<fig:mechanics-subdisciplines>
 
 La *cinématique* (on retrouve _cinéma_) est l'étude du mouvement des corps en faisant abstraction des causes de ce mouvement.
@@ -53,7 +53,7 @@ Qu'il s'agisse des forces développées par les muscles ou de la force de contac
 
 La description complète du mouvement et de ses causes, c'est-à-dire à la fois l'analyse du mouvement et des forces, s'appelle la dynamique.
 Des principes énoncés par Newton et Euler permettent de lier la cinétique aux forces.
-C'est pourquoi ces principes portent le nom de 2#super[e] loi de Newton (ou principe fondamental de la dynamique) et principe d'Euler (ou théorème #moment-cinetique.du).
+Ces principes portent le nom de 2#super[e] loi de Newton (ou principe fondamental de la dynamique) et principe d'Euler (ou théorème #moment-cinetique.du).
 
 == Quelques informations avant le mouvement
 Le langage mathématique peut sembler bien austère pour certains avec des #link("https://fr.wikipedia.org/wiki/Alphabet_grec#Les_principales_lettres")[lettres grecques], des scalaires, des vecteurs et autres entités qui ont chacune leurs règles de calcul.
@@ -93,7 +93,7 @@ On pourrait répéter cet exemple sur des entités comme la surface, le volume, 
 Un exemple plus complexe est la force.
 Selon la seconde loi de Newton, que nous détaillerons par la suite, la force est égale au produit de la masse $[#unit[kg]]$ par l'accélération $[#unit[m s^-2]]$.
 Plutôt que d'écrire ou de dire $[#unit[kg m s^-2]]$, on a appelé l'unité de la force le newton #unit[N], de sorte que, par définition, #qty[1][N] est égal à #qty[1][kg m s^-2].
-D'autres unités sont utiles à connaître et reprennent parfois le nom d'illustres scientifiques:
+D'autres unités sont utiles à connaitre et reprennent parfois le nom d'illustres scientifiques:
 
 
 #align(center, box(two-columns-table(
@@ -128,10 +128,10 @@ Le #Newton, le #Watt, le #Pascal, le #Joule et le #Hertz portent le nom de scien
 
 Bien qu'ils soient utilisés à tort et à travers dans le langage courant, ces termes ont un sens précis en biomécanique.
 La #link("https://fr.wikipedia.org/wiki/Masse")[*masse*] est une propriété fondamentale de la matière et s'exprime en kilogrammes (kg).
-Autrement dit, la masse ne change pas, quelle que soit notre position sur Terre ou sur la Lune.
-Le #link("https://www.techno-science.net/?onglet=glossaire&definition=1676")[*poids*] est l'action qui s'exerce sur un corps immobile au voisinage de la Terre.
+Ainsi, la masse ne change pas, quelle que soit notre position sur Terre ou sur la Lune.
+Le #link("https://www.techno-science.net/?onglet=glossaire&definition=1676")[*poids*] est l'action de la pesanteur (attraction terrestre) qui s'exerce sur un corps au voisinage de la Terre.
 Cette *force* s'applique au centre de gravité du corps; sa direction est verticale et son sens est dirigé vers le bas (@fig:weight-vector-representation).
-Le poids s'exprime en newton $["N"]$: c'est une force.
+Le poids s'exprime en newtons $["N"]$: c'est une force.
 Le poids $arrow(P)$ d'un objet est proportionnel à sa masse $m$:
 $ arrow(P)= m arrow(g) $
 
@@ -142,7 +142,7 @@ On retrouve le produit d'une masse par une accélération, qui donne une force.
 
 #figure(
   scaled-include(path("media/vecteur-poids.typ"), width: 50%),
-  caption: [Représentation du vecteur poids],
+  caption: [Représentation du vecteur poids.],
 )<fig:weight-vector-representation>
 
 L'intensité de la gravité $norm(arrow(g))$ (notez les doubles barres verticales qui désignent la norme, la longueur ou intensité d'un vecteur) dépend de la constante universelle de la gravitation ($G = #qty[6.674e-11][m^3 / (kg s^2)]$), de la masse de la Terre ($M = #qty[5.97e24][kg]$) et de la distance entre l'objet et le centre de masse de la Terre ($R$).
@@ -152,7 +152,7 @@ La norme du poids est égale au produit de la constante universelle de gravitati
 
 D'après la définition du vecteur poids ($arrow(P) = m arrow(g)$), il est possible d'écrire $norm(m arrow(g)) = (G M m) / R^2$ et ainsi, en divisant par la masse de l'objet des deux côtés de l'équation, on obtient: $norm(arrow(g)) = (G M) / R^2$.
 
-Cette équation montre que la gravité n'est pas la même en tout point de la Terre, car la Terre n'est pas parfaitement ronde, que certains points sont plus élevés que d'autres et qu'elle tourne sur elle-même.
+Cette équation montre que la gravité n'est pas la même en tout point de la Terre, car la Terre n'est pas parfaitement ronde et que certains points sont plus élevés que d'autres.
 De même, la gravité ne sera pas la même sur une autre planète, puisque sa masse et son rayon sont différents.
 
 #interesting-note[
@@ -164,7 +164,7 @@ La @fig:gravity-vs-latitude donne les valeurs réelles : elles sont un peu plus 
 
 #figure(
   scaled-include(path("media/gravite-latitude.typ"), width: 80%),
-  caption: [Intensité de la gravité selon la latitude],
+  caption: [Intensité de la gravité selon la latitude.],
 )<fig:gravity-vs-latitude>
 
 Dans la majorité des calculs, si l'intensité de la gravité n'est pas donnée, on prend #qty[9.8][m / s^2] ou #qty[9.81][m / s^2].
@@ -191,6 +191,5 @@ Pour d'autres planètes du Système solaire, la NASA donne les valeurs suivantes
   + La cinématique est l'étude du mouvement des corps en :
     + faisant abstraction des causes du mouvement
     + considérant les causes du mouvement
-
 ]
 

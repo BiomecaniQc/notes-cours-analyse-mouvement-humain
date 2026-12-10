@@ -47,7 +47,7 @@
       clearance: p => p.com-trunk.at(2) - 0.065 * size,
     ),
     (
-      label: [Fosbury flop],
+      label: [Fosbury],
       pose: (
         global: (pitch: -90deg),
         trunk: -25deg,

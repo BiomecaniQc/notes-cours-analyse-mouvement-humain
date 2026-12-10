@@ -97,7 +97,7 @@ L'utilisation d'une caméra vidéo permet de faire de premiers calculs, car nous
 ]
 
 L'avantage d'utiliser une caméra vidéo est de pouvoir calculer une vitesse moyenne pour chaque image en utilisant l'image d'avant (notée $k-1$) et l'image d'après (notée $k+1$).
-Par exemple, si on s'intéresse à l'image $k=7$, on utilisera les informations de position et de temps des images $6$ (soit, $7-1$) et $8$ (soit, $7+1$).
+Par exemple, si on s'intéresse à l'image $k=7$, on utilisera les informations de position et de temps des images $6$ (soit $7-1$) et $8$ (soit $7+1$).
 Il suffit alors de calculer les vitesses et accélérations en utilisant les formules présentées auparavant:
 
 $
@@ -129,8 +129,7 @@ Comme il faut une image avant et une image après, on ne peut pas calculer la vi
 #see-handbook[Chapitre 7.5]
 
 Il existe une relation entre la cinématique angulaire et la cinématique linéaire, qui provient de l'expression de la circonférence d'un cercle en fonction de son rayon: $l = 2 pi r$.
-En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par
-$Delta d = r Delta theta$, où la rotation est exprimée en radians.
+En fait, il est possible de calculer l'arc de cercle décrit par une rotation (#ie, une variation d'angle) par $Delta d = r Delta theta$, où la rotation est exprimée en radians.
 Au lieu de prendre $2 pi$, qui correspond à un tour complet, on introduit dans la formule uniquement l'arc de cercle du déplacement angulaire.
 En connaissant le temps mis pour effectuer la rotation ou décrire l'arc de cercle, les vitesses angulaire et linéaire peuvent être calculées:
 $
@@ -148,7 +147,7 @@ C'est pourquoi il faut avoir les bras tendus lors d'un lancer du disque pour avo
   caption: [Relation entre vitesse angulaire et vitesse linéaire.],
 )<fig:angular-linear-velocity-relation>
 
-La seconde information importante est que la vitesse linéaire est tangentielle à la rotation; ce vecteur vitesse est perpendiculaire au rayon.
+La seconde information importante est que la vitesse linéaire est tangente à la trajectoire; ce vecteur vitesse est perpendiculaire au rayon.
 Examinons les conséquences à travers le lancer du marteau.
 Dans tous les lancers en rotation, il faut connaitre le moment adéquat pour lâcher le projectile afin qu'il prenne la trajectoire désirée.
 Une fois lâché, le projectile suivra une trajectoire parabolique en fonction des paramètres d'éjection.
@@ -167,7 +166,7 @@ L'objet va donc partir dans une direction perpendiculaire au rayon.
 Au lancer du marteau (@vid:hammer-throw-rotation) ou du disque (@vid:discus-throw-rotation), il ne faut pas lâcher l'objet en 4 ou en 5, sinon le projectile terminera sa course dans la cage de sécurité ou très près d'un élève qui se trouverait à côté.
 Comme la représentation des concepts mécaniques est souvent erronée chez les élèves, il faut anticiper leur comportement.
 Les élèves peuvent avoir tendance à lâcher le disque trop tard et ainsi ne pas avoir la trajectoire voulue, ce qui pourrait être dangereux.
-Il est donc important de travailler la maitrise des trajectoires lors des mouvements de rotation, en donnant des repères visuels (#ie, de réception), avant de rechercher la performance.
+Il est donc important de travailler la maitrise des trajectoires lors des mouvements de rotation, en donnant des repères visuels (#eg, zone de chute visée), avant de rechercher la performance.
 Il ne faut pas oublier que plus le mouvement de rotation est rapide (pour augmenter la performance), plus une erreur sur l'instant du lâcher aura des conséquences sur la trajectoire.
 Il faut donc laisser suffisamment d'espace entre les lanceurs et les placer avec un léger décalage antéropostérieur les uns par rapport aux autres.
 
