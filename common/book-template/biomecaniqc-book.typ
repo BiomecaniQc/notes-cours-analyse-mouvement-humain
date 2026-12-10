@@ -202,10 +202,17 @@
 
     if (lang == "fr") {
       let narrow-space = sym.space.nobreak.narrow
-      show regex("\\s*\\:"): [#narrow-space:]
-      show regex("\\s*\\;"): [#narrow-space;;]
-      show regex("\\s*\\?"): [#narrow-space?]
-      show regex("\\s*\\!"): [#narrow-space!]
+      // Espace fine avant « : ; ? ! », sauf dans les adresses affichées telles
+      // quelles (« https://… »), passées en anglais par la règle `link` ci-dessous.
+      let french(sign) = it => context if text.lang == "fr" [#narrow-space#sign] else { it }
+      show regex("\\s*\\:"): french(":")
+      show regex("\\s*\\;"): french(";")
+      show regex("\\s*\\?"): french("?")
+      show regex("\\s*\\!"): french("!")
+      show link: it => if type(it.dest) == str and it.body == text(it.dest) {
+        set text(lang: "en")
+        it
+      } else { it }
       body
     } else {
       body
