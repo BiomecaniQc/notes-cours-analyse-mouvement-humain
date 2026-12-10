@@ -23,7 +23,7 @@ Ils reviendront tout au long du cours.
 
 == Principe d'inertie
 #quote[
-  Tout corps persévère dans l'état de repos ou de mouvement uniforme en ligne droite dans lequel il se trouve, à moins que quelque force n'agisse sur lui, et ne le contraigne à changer d'état.
+  Tout corps persévère dans l'état de repos ou de mouvement uniforme en ligne droite dans lequel il se trouve, à moins que quelque force n'agisse sur lui, et ne le contraigne à changer d'état.#footnote[Isaac Newton, _Principes mathématiques de la philosophie naturelle_, traduction d'Émilie du Châtelet, 1756.]
 ]
 
 Donnons des exemples.
@@ -44,7 +44,7 @@ La @vid:motion-conservation-microgravity illustre la conservation du mouvement e
 
 == Principe fondamental de la dynamique
 #quote[
-  Soit un corps de masse $m$ constante, l'accélération subie par ce corps dans un référentiel galiléen est proportionnelle à la résultante des forces qu'il subit, et inversement proportionnelle à sa masse.
+  Soit un corps de masse $m$ constante, l'accélération subie par ce corps dans un référentiel galiléen est proportionnelle à la résultante des forces qu'il subit, et inversement proportionnelle à sa masse.#footnote[#link("https://fr.wikipedia.org/wiki/Principe_fondamental_de_la_dynamique")[Wikipédia, "Principe fondamental de la dynamique"].]
 ]
 
 L'équation associée à ce principe est $sum_k arrow(F)_k = m arrow(a)$ qui se lit: la somme (#sym.sum) des forces extérieures $arrow(F)_k$ ("$k$", car il y a souvent plusieurs forces appliquées à un système) est égale au produit de la masse $m$ par l'accélération du centre de masse du système $arrow(a)$.
@@ -73,7 +73,7 @@ On peut décrire ce principe par des phrases plus compréhensibles:
 
 == Principe d'action-réaction
 #quote[
-  Tout corps $A$ exerçant une force sur un corps $B$ subit une force d'intensité égale, de même direction mais de sens opposé, exercée par le corps $B$.
+  Tout corps $A$ exerçant une force sur un corps $B$ subit une force d'intensité égale, de même direction mais de sens opposé, exercée par le corps $B$.#footnote[#link("https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton")[Wikipédia, "Lois du mouvement de Newton"].]
 ]
 
 Lorsque je m'adosse à un mur, j'exerce une force d'action contre le mur et le mur exerce la force opposée sur moi.

@@ -335,7 +335,7 @@ Avant d'aborder les résistances hydrodynamiques qui nous ralentissent dans nos 
 
 Selon le principe de la poussée d'#link("https://fr.wikipedia.org/wiki/Archim%C3%A8de")[Archimède]:
 #quote[
-  tout corps plongé dans un fluide au repos, entièrement mouillé par celui-ci ou traversant sa surface libre, subit une force verticale dirigée de bas en haut et opposée au poids du volume de fluide déplacé ($V$); cette force est appelée poussée d'Archimède ($arrow(P)_A$).]
+  tout corps plongé dans un fluide au repos, entièrement mouillé par celui-ci ou traversant sa surface libre, subit une force verticale dirigée de bas en haut et opposée au poids du volume de fluide déplacé ($V$); cette force est appelée poussée d'Archimède ($arrow(P)_A$).#footnote[#link("https://fr.wikipedia.org/wiki/Pouss%C3%A9e_d%27Archim%C3%A8de")[Wikipédia, "Poussée d'Archimède"].]]
 $
   arrow(P)_A = - rho V arrow(g).
 $
@@ -426,7 +426,9 @@ Pourquoi le corps humain flotte-t-il plus ou moins bien?
 Il existe des facteurs intrinsèques au corps humain (#ie, la densité des tissus et également la respiration) et des facteurs extrinsèques (température et composition de l'eau).
 Voici un petit tableau (@tab:human-tissue-density) qui récapitule la densité des tissus humains:
 
-#figure(caption: [Exemples de densités des tissus humains.], align(center)[#table(
+#figure(caption: [Exemples de densités des tissus humains.], align(
+  center,
+)[#table(
     columns: 2,
     [Tissu], [Densité],
     [Graisse], [$0.90$--$0.95$],
@@ -467,11 +469,10 @@ C'est notamment pour cette raison que des lignes qui brisent les vagues séparen
 Ces deux résistances s'estiment au moyen des équations suivantes:
 $
   R_V & = 1/2 times rho_"eau" times C_V times S times v^2 \
-  R_W & = 1/2 times rho_"eau" times C_W times sigma / L times v^2
+  R_W & = 1/2 times rho_"eau" times C_W times (sigma / L)^2 times v^2
 $
 avec $rho_"eau"$ représentant la masse volumique de l'eau, $S$ la surface de référence, qui est en fait la surface mouillée#footnote[#link("https://guillemot-kayaks.com/kayak-design-terms") pour des détails sur la terminologie.] et $C_V$ le coefficient de viscosité.
-Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.#todo[Vérifier la formule de $R_W$ : avec $C_W$ sans unité, $sigma slash L$ (en m) ne donne pas des newtons.
-  Vérifier la source ou préciser l'unité de $C_W$.]
+Pour la résistance de vagues, on fait intervenir le coefficient de vagues $C_W$ et le rapport entre la section transversale maximale $sigma$ ou maitre-couple et la longueur à la flottaison $L$.
 
 De ce fait, plus la surface mouillée est grande, plus la trainée est importante, ce qui explique pourquoi les bateaux rapides se soulèvent à grande vitesse pour limiter cette surface de contact.
 Pour réduire la résistance de vagues, il faut utiliser un bateau long.

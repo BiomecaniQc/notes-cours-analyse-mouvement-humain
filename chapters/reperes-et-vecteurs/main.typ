@@ -139,7 +139,7 @@ Il est possible à partir des composantes de $A$ et de $B$ de calculer le vecteu
 Il faut toujours utiliser la "formule" $"FIN" - "DÉBUT"$, dans ce cas $B-A$:
 $ arrow(A B) = vec(x_B - x_A, y_B - y_A) $
 
-Pour calculer la norme du vecteur, nous utilisons le théorème de Pythagore: #quote[Dans un triangle rectangle plan, le carré de la longueur de l'hypoténuse (côté opposé à l'angle droit) est égal à la somme des carrés des longueurs des côtés de l'angle droit.]
+Pour calculer la norme du vecteur, nous utilisons le théorème de Pythagore: #quote[Dans un triangle rectangle plan, le carré de la longueur de l'hypoténuse (côté opposé à l'angle droit) est égal à la somme des carrés des longueurs des côtés de l'angle droit.#footnote[#link("https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore")[Wikipédia, "Théorème de Pythagore"].]]
 
 Dans le plan, un vecteur est l'hypoténuse d'un triangle rectangle où les composantes en $x$ et $y$ sont les deux autres côtés:
 

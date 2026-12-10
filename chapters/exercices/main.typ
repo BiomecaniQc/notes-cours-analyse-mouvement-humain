@@ -877,15 +877,14 @@
 
 #written-question(
   [
-    \[_Compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.#todo[Question à revoir ou à retirer : les notes ne traitent pas des actions musculaires.
-      Au genou, ce sont surtout les extenseurs (quadriceps) qui travaillent lors de la réception; "flexion" est discutable.]
+    \[_Compléter le texte_\] Le genou et la cheville ont respectivement des actions musculaires principalement en #blank et #blank.
   ],
   [
     #set enum(numbering: "(a)")
-    + flexion
+    + extension
     + flexion plantaire
   ],
-  extra-content-to-answer: emph[Le genou et la cheville ont respectivement des actions musculaires principalement en _flexion_ et _flexion plantaire_.],
+  extra-content-to-answer: emph[Le genou et la cheville ont respectivement des actions musculaires principalement en _extension_ et _flexion plantaire_.],
   show-answer: show-answers,
 )
 

@@ -22,7 +22,7 @@ Dans ce cas, le handicap devient lourd, avec une perte des contacts humains et u
 #interesting-note[
   *Le saviez-vous?*
 
-  On nomme handicap la limitation des possibilités d'interaction d'un individu causée par une déficience qui provoque une incapacité, permanente ou présumée définitive, et qui elle-même mène à un handicap moral, intellectuel, social ou physique.
+  Le handicap désigne la réduction des possibilités d'interaction d'une personne avec son environnement, due à une déficience entrainant une incapacité durable, qu'elle soit physique, intellectuelle, sociale ou morale.
 ]
 
 La marche est à la fois naturelle et un défi.

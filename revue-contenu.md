@@ -104,6 +104,35 @@ Points à trancher par l'auteur (sondage, tous traités le 2026-12-10) :
 - [x] F29. [cinematique-rotation:169](chapters/cinematique-rotation/main.typ#L169) : « des repères visuels (#ie, de réception) » : sens peu clair. — fait.
 - [x] F30. [analyse-blessures:145](chapters/analyse-blessures/main.typ#L145) : « largeur du dos » (sac à dos) : peu clair (→ « dos suffisamment large »?). — fait.
 
+## Vérification de plagiat (2026-12-10)
+
+Méthode : provenance des 11 blocs `#quote` et recherche web de phrases distinctives (≈ 100 phrases, 4 à 7 par chapitre), avec comparaison aux pages liées.
+Limites : échantillon seulement (« aucune correspondance » ≠ preuve d'originalité); le manuel Allard, Dalleau, Begon et Blanchi (2011) n'est pas en ligne, donc les recoupements avec lui n'ont pas pu être vérifiés.
+Pour une vérification complète : outil institutionnel (Compilatio, Turnitin).
+Aucun long passage copié trouvé; les cas relevés sont des définitions courtes et des citations sans source.
+
+*Citations (`#quote`) sans source*
+- [x] P1. [newton-introduction:25](chapters/newton-introduction/main.typ#L25) 1re loi : texte de la traduction de Newton par Émilie du Châtelet (1756), via Wikipédia « Lois du mouvement de Newton ». — fait : source en note de bas de page.
+- [x] P2. [newton-introduction:46](chapters/newton-introduction/main.typ#L46) 2e loi : quasi mot pour mot de Wikipédia « Principe fondamental de la dynamique » (ancienne version). — fait : source en note de bas de page.
+- [x] P3. [newton-introduction:75](chapters/newton-introduction/main.typ#L75) 3e loi : mot pour mot de Wikipédia « Lois du mouvement de Newton » (énoncé moderne). — fait : source en note de bas de page.
+- [x] P4. [frottements:337](chapters/frottements/main.typ#L337) Archimède : quasi mot pour mot de Wikipédia « Poussée d'Archimède ». — fait : source en note de bas de page.
+- [x] P5. [reperes-et-vecteurs:142](chapters/reperes-et-vecteurs/main.typ#L142) Pythagore : quasi mot pour mot de Wikipédia « Théorème de Pythagore » (ancienne version). — fait : source en note de bas de page.
+- Les 6 autres citations (geometrie-des-masses, cinetique-translation, moment-cinetique, energie-travail-puissance) : aucune source trouvée en ligne.
+
+*Phrases de définition reprises sans guillemets*
+- [x] P6. [energie-travail-puissance:316](chapters/energie-travail-puissance/main.typ#L316) puissance = « produit d'une grandeur d'effort… par une grandeur de flux… » : quasi mot pour mot d'un document de l'académie de Versailles, mêmes exemples dans le même ordre, sans lien ni source. — fait : formulation conservée, source (académie de Versailles) en note de bas de page.
+- [x] P7. [marche-demarche:25](chapters/marche-demarche/main.typ#L25) définition du handicap : début mot pour mot de Wikipédia « Handicap », sans lien. — fait : reformulé.
+- [x] P8. [moment-force:10](chapters/moment-force/main.typ#L10) « l'aptitude d'une force à faire tourner un système mécanique autour d'un point donné qu'on nomme pivot » : mot pour mot de Wikipédia « Moment de force » (lien présent). — conservé : le lien vers l'article suffit.
+- [x] P9. [energie-travail-puissance:12](chapters/energie-travail-puissance/main.typ#L12) et [:14](chapters/energie-travail-puissance/main.typ#L14) définitions de la thermodynamique et de l'énergie : quasi mot pour mot de Wikipédia (lien présent pour la thermodynamique). — conservé (le lien suffit).
+- [x] P10. [frottements:162](chapters/frottements/main.typ#L162) définition de l'aérodynamique : quasi mot pour mot de Wikipédia « Aérodynamique » (lien l. 157). — conservé (le lien suffit).
+- [x] P11. [cinematique-translation:63](chapters/cinematique-translation/main.typ#L63) vitesse et [:204](chapters/cinematique-translation/main.typ#L204) accélération (répétée en [cinetique-translation:88](chapters/cinetique-translation/main.typ#L88)) : paraphrases très proches de Wikipédia. — conservé.
+- [x] P12. [geometrie-des-masses:21](chapters/geometrie-des-masses/main.typ#L21) définition de l'anthropométrie : paraphrase très proche de Wikipédia. — conservé.
+- [x] P13. [la-biomecanique:37](chapters/la-biomecanique/main.typ#L37) cinématique et [:133](chapters/la-biomecanique/main.typ#L133) point d'application du poids : paraphrases proches de Wikipédia (courtes). — conservé.
+- [x] P14. [informations-preliminaires:22](chapters/informations-preliminaires/main.typ#L22) « l'encyclopédie universelle, librement diffusable et disponible sur le Web » : fragment de la description de Wikipédia par elle-même (mineur). — conservé.
+
+*Hors plagiat, relevé en passant*
+- [x] P15. [analyse-blessures:141](chapters/analyse-blessures/main.typ#L141) conseils de l'OPPQ (source citée) : la liste ne correspond plus à l'article actuel (limite 10 à 15 %, pas de courroie de poitrine ni latérales, ajoute « ne jamais porter le sac sur une seule épaule »); la statistique de la l. 137 non plus. Confirme le `#todo` existant. — fait : liste reformulée d'après l'article actuel (titre « Un sac à dos bien ajusté pour un dos en santé »), statistique remplacée par celle de l'OPPQ, nom de l'ordre mis à jour; l'exemple « jusqu'à 20 % (9 kg) » reste sans source, conservé tel quel par l'auteur.
+
 ## Points en suspens d'une revue précédente (2026-12-03, à confirmer s'ils sont réglés)
 
 - [x] Palette « daltonisme » (`common/palette.typ`) pas encore confirmée par l'auteur; paires encore faibles en deutéranopie : or/orange, rouge/magenta. — **fait** (2026-12-10) : magenta #e052b1 et orange brûlé #bd380f choisis par simulation (Machado 2009); écart minimal ΔE ≈ 24 entre toutes les teintes en vision normale, protanopie, deutéranopie et tritanopie (avant ≈ 10). Rendu à valider à l'œil par l'auteur.

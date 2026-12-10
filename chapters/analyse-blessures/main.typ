@@ -134,18 +134,18 @@ De nombreuses indications existent pour améliorer le confort et réduire le str
 
 Le sac à dos pour écoliers est aussi une cause de maux de dos et de problèmes posturaux.
 Malgré l'avancée des technologies et l'apparition des livres électroniques, le sac des écoliers est toujours aussi lourd.
-Un tiers des enfants de 9 ans et la moitié des 13-16 ans se plaignent de maux de dos une fois par mois.
-Pour la moitié des écoliers, le sac est trop lourd; il peut représenter $20%$ de leur masse corporelle (environ #qty[9][kg]).
+Selon l'Ordre professionnel de la physiothérapie du Québec (OPPQ), près d'un adolescent sur trois aurait mal au dos, et le port inapproprié du sac serait l'une des causes.
+Un sac trop lourd peut représenter jusqu'à $20%$ de la masse corporelle d'un écolier (environ #qty[9][kg]).
 Afin de conserver une certaine stabilité, la posture est modifiée avec notamment une flexion du tronc pour ne pas être déséquilibré vers l'arrière et l'élévation d'une scapula pour maintenir le sac sur une seule épaule.
 
-L'Ordre professionnel des physiothérapeutes du Québec a proposé une série de conseils destinés aux enfants et aux parents pour le port du sac#footnote[#link("https://oppq.qc.ca/blogue/maux-de-dos-sac-a-dos/")]#todo(compact: true)[Lien remplacé (l'ancien PDF n'existe plus) : vérifier que les conseils ci-dessous correspondent au nouvel article.]:
-- une masse (sac + contenu) inférieure à $10%$ de la masse corporelle;
-- un dos rembourré;
-- des courroies rembourrées aux épaules, larges sur le dessus et plus étroites sous les bras;
-- un dos pas plus large que celui de l'enfant;
-- de multiples pochettes pour répartir le poids des objets;
-- une courroie à la taille et une à la poitrine;
-- des courroies latérales pour stabiliser les objets.
+L'OPPQ propose des conseils destinés aux enfants et aux parents pour le choix et le port du sac#footnote[OPPQ, #link("https://oppq.qc.ca/blogue/maux-de-dos-sac-a-dos/")["Un sac à dos bien ajusté pour un dos en santé"].]:
+- une masse (sac et contenu) qui ne dépasse pas $10%$ à $15%$ de la masse corporelle, un repère plutôt qu'une limite stricte;
+- un dos rembourré, de la même largeur que le dos de l'enfant;
+- des bretelles larges sur les épaules et plus fines sous les bras, ajustées pour que le sac ne descende pas sur les fesses;
+- plusieurs compartiments pour bien répartir la charge;
+- la ceinture ventrale attachée, pour que la charge repose sur les hanches plutôt que sur les épaules;
+- un sac porté sur les deux épaules, jamais sur une seule ni en bandoulière;
+- un sac porté le moins longtemps possible et vidé régulièrement des objets inutiles.
 
 De plus, il est conseillé de mettre les objets lourds près du dos pour limiter le moment de leur poids, et au bas du sac pour abaisser le centre de masse et permettre un bon appui sur le bassin (@fig:backpack-load-placement).
 Les objets pointus doivent être dirigés vers l'extérieur pour éviter les points de pression.

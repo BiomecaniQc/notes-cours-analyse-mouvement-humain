@@ -4,7 +4,7 @@
 == Généralités
 - https://www.mathematiquesfaciles.com/index.php
 - https://www.ilemaths.net
-- http://mathenligne.free.fr #todo[Lien qui ne fonctionne pas en https]
+// - http://mathenligne.free.fr #todo[Lien qui ne fonctionne pas en https]
 
 // == Conversion d'unités
 

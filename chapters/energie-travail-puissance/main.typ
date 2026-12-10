@@ -206,7 +206,9 @@ $
   W_3 = arrow(F)_3 dot arrow(d) = norm(arrow(F)_3) cos(theta_(d,3)) times norm(arrow(d)) = norm(arrow(F)_3) &times & 0 &times norm(arrow(d))
 $
 
-#figure(caption: [La force $arrow(F)_1$ produit un travail positif (moteur), la force $arrow(F)_2$ un travail négatif (résistant) et la force $arrow(F)_3$ un travail nul.])[
+#figure(
+  caption: [La force $arrow(F)_1$ produit un travail positif (moteur), la force $arrow(F)_2$ un travail négatif (résistant) et la force $arrow(F)_3$ un travail nul.],
+)[
   #scaled-include(path("media/travail-trois-forces.typ"), width: 75%)
 ]<fig:work-of-forces>
 
