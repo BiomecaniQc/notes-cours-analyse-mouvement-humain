@@ -37,3 +37,6 @@ configs/*.local.toml
 
 # Compiled documents
 *.pdf
+
+# Exported figures (scripts/export-figures.py)
+/figures/

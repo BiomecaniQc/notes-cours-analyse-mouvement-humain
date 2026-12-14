@@ -103,6 +103,22 @@ typst compile main.typ --input mannequin-render=none
 Toujours compiler `main.typ` : les chapitres se référencent entre eux et ne peuvent pas être compilés seuls.
 Dans VS Code, épingler `main.typ` comme fichier principal (`Ctrl+Shift+P` → « Typst: Pin the Main file to the currently opened document » depuis `main.typ`) pour que l'aperçu reste sur le document complet pendant l'édition d'un chapitre.
 
+## Exporter les figures
+
+Pour réutiliser les figures ailleurs (diapositives, examens, etc.), `scripts/export-figures.py` compile chaque fichier `chapters/<chapitre>/media/<figure>.typ` séparément, sur une page ajustée au dessin, dans `figures/<chapitre>/` (dossier ignoré par Git).
+Les photos des dossiers `media/` y sont copiées telles quelles.
+
+```bash
+# Toutes les figures, en PNG (300 ppp, fond blanc)
+python scripts/export-figures.py
+
+# En vectoriel, pour un seul chapitre, avec fond transparent
+python scripts/export-figures.py --format svg --chapter frottements --transparent
+```
+
+`python scripts/export-figures.py --help` liste les autres options (`--format pdf`, `--ppi`, `--config`, `--output`, etc.).
+Les figures sont compilées hors du gabarit du livre : leur rendu peut différer légèrement de celui du PDF.
+
 ## Ajouter un chapitre
 
 1. Créer `chapters/<nouveau-chapitre>/main.typ`, en commençant par des imports **relatifs** (jamais `"/common/..."`, qui dépend de la racine choisie) :
