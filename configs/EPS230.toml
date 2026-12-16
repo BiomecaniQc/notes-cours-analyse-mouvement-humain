@@ -13,7 +13,7 @@ title = "Notes de cours"
 lecture-code = "EPS230"
 lecture-title = "Biomécanique de l'activité physique"
 chapter-on-same-page = true
-watermark = "Document de travail"
+watermark = ""
 # Rendu du mannequin : "3d" (lent à compiler), "stick" (en bâtons, rapide,
 # pour le développement) ou "none" (cadre de substitution, le plus rapide)
 mannequin-render = "3d"
