@@ -5,7 +5,6 @@
 
 == Généralités
 - https://orbi.uliege.be/bitstream/2268/178030/1/Principes%20biom%C3%A9caniques%20pour%20le%20sport%20(cours%20ADEPS).pdf (Université de Liège et Adeps : principes biomécaniques appliqués à la performance sportive, cours pour entraineurs)
-- https://www.am-sport.cfwb.be/adeps/pdf/CG2_TH3_Mod3_IntroAnaMouv_20131030.pdf (Université de Liège et Adeps : introduction à l'analyse du mouvement et du geste sportif)
 - https://csb-scb.com/ (Société canadienne de biomécanique)
 - https://isbweb.org/ (International Society of Biomechanics, en anglais)
 - https://isbs.org/ (International Society of Biomechanics in Sports, en anglais)

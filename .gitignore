@@ -1,7 +1,7 @@
 # General
 .vscode/*
 !.vscode/settings.json.default
-!.vscode/tasks.json
+!.vscode/launch.json
 .idea
 _things
 desktop.ini
@@ -37,3 +37,9 @@ configs/*.local.toml
 
 # Compiled documents
 *.pdf
+
+# Exported figures (scripts/main-export-figures.py)
+/figures/
+
+# Python
+__pycache__/

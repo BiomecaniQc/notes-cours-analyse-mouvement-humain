@@ -6,5 +6,10 @@
     "editor.wordWrap": "on"
   },
   "tinymist.formatterPrintWidth": 80,
-  "tinymist.typstExtraArgs": ["--input", "config=configs/<name>.local.toml"]
+  "tinymist.typstExtraArgs": ["--input", "config=configs/<name>.local.toml"],
+  "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+        "editor.rulers": [120],
+    },
 }

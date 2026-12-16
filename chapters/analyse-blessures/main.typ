@@ -102,7 +102,7 @@ Un premier aspect sur lequel l'enseignant d'éducation physique et de santé peu
 Dès que le haut du dos s'arrondit vers l'avant (en position debout ou assise), la force de compression augmente entre les vertèbres lombaires à cause du moment du poids du thorax.
 Par contre, une position assise, dos arrondi et penché vers l'arrière, réduit cette force de compression.
 
-Par ailleurs, l'action de soulever une charge#footnote[N'hésitez pas à visiter ce site de l'IRSST #link("https://www.irsst.qc.ca/manutention/fr/accueil.html")] (#eg, un sac d'école, une boite de papier) peut entrainer des contraintes plus ou moins importantes sur le rachis lombaire en fonction de la technique utilisée.
+Par ailleurs, l'action de soulever une charge#footnote[N'hésitez pas à visiter ce site de l'IRSST #link("https://www.irsst.qc.ca/dossiers-thematiques/manutention")] (#eg, un sac d'école, une boite de papier) peut entrainer des contraintes plus ou moins importantes sur le rachis lombaire en fonction de la technique utilisée.
 Dans la technique dite "stoop" (@fig:stoop-technique), les genoux restent tendus et le dos s'arrondit; deux phénomènes s'additionnent alors.
 D'une part, la charge est loin du rachis (grand bras de levier $d$) : pour équilibrer son moment, les muscles érecteurs du rachis, dont le bras de levier est très court (environ #qty[5][cm]), doivent produire une force très importante, qui comprime fortement les disques intervertébraux.
 D'autre part, la flexion des vertèbres lombaires pince l'avant des disques : leur noyau, de consistance gélatineuse, est poussé vers l'arrière et étire la partie postérieure du disque.

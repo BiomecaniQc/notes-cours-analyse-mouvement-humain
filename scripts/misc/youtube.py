@@ -1,8 +1,7 @@
-#!/usr/bin/env python3
 """Checks that the YouTube videos of a list of addresses are still available.
 
 YouTube answers "200 OK" even for a deleted or private video, so a plain link
-checker sees nothing. Instead, this script queries:
+checker sees nothing. Instead, this module queries:
   1. the oEmbed API: 200 = public video, 404/400 = video does not exist;
      401 = ambiguous (private video, or embedding disabled by the owner);
   2. when ambiguous, the video page, whose `playabilityStatus` field tells
@@ -10,24 +9,18 @@ checker sees nothing. Instead, this script queries:
 If YouTube blocks the request (anti-bot), the video is reported as a warning
 without failing the check.
 
-Usage: check-youtube.py links.txt   (one address per line)
-Exit code 1 if at least one video cannot be found.
-The Markdown summary is appended to $GITHUB_STEP_SUMMARY and to
-$YOUTUBE_REPORT when these variables are set.
+Used by scripts/main-check-links.py. The Markdown summary is appended to
+$GITHUB_STEP_SUMMARY and to $YOUTUBE_REPORT when these variables are set.
 """
 
 import json
 import os
 import re
-import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 
-ID_PATTERN = re.compile(
-    r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|embed/|live/)|youtu\.be/)"
-    r"([\w-]{11})"
-)
+ID_PATTERN = re.compile(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|embed/|live/)|youtu\.be/)" r"([\w-]{11})")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/120.0 Safari/537.36",
@@ -48,10 +41,7 @@ def fetch(url):
 def check(video_id):
     """Returns (state, detail), state being "ok", "broken" or "unknown"."""
     watch = f"https://www.youtube.com/watch?v={video_id}"
-    status, _ = fetch(
-        "https://www.youtube.com/oembed?format=json&url="
-        + urllib.parse.quote(watch, safe="")
-    )
+    status, _ = fetch("https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(watch, safe=""))
     if status == 200:
         return "ok", ""
     if status in (400, 404):
@@ -75,10 +65,8 @@ def check(video_id):
     return "broken", f"{state} : {reason}"
 
 
-def main():
-    with open(sys.argv[1], encoding="utf-8") as file:
-        urls = [line.strip() for line in file if line.strip()]
-
+def check_videos(urls):
+    """Prints the state of every video. Returns True if none is missing."""
     videos = {}
     for url in urls:
         match = ID_PATTERN.search(url)
@@ -102,8 +90,4 @@ def main():
             with open(path, "a", encoding="utf-8") as file:
                 file.write("\n".join(summary) + "\n")
     print(summary[0])
-    sys.exit(1 if broken else 0)
-
-
-if __name__ == "__main__":
-    main()
+    return not broken

@@ -1,0 +1,36 @@
+{
+  // Run with F5, or from the "Run and Debug" view (Ctrl+Shift+D).
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Check links (all configurations)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/main-check-links.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Check links (VS Code preview configuration)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/main-check-links.py",
+      "args": ["--vscode"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Export figures (PNG)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/main-export-figures.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Export figures (custom options)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/main-export-figures.py",
+      "args": "${command:pickArgs}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
