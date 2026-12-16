@@ -1,4 +1,5 @@
 #import "common/lib.typ": *
+#import "common/figure-export.typ": figure-export, figure-export-chapter
 
 // `config` provient de common/config.typ (voir configs/default.toml)
 
@@ -15,9 +16,13 @@
   chapter-on-same-page: config.chapter-on-same-page,
 )
 
+// Only with `--input figure-export=true` (see scripts/main-export-figures.py)
+#show: figure-export
+
 #outlines()
 
 #for chapter in config.at("chapters-to-include", default: ()) {
+  figure-export-chapter(chapter)
   include path("chapters/" + chapter + "/main.typ")
 }
 
@@ -26,6 +31,7 @@
 #if annex-list.len() > 0 [
   #show: annexes
   #for chapter in annex-list {
+    figure-export-chapter(chapter)
     include path("chapters/" + chapter + "/main.typ")
   }
 ]

@@ -15,7 +15,7 @@ chapters/<nom>/media/    Images et autres médias du chapitre
 configs/default.toml     Ordre des chapitres par défaut (partagé)
 configs/<nom>.toml       Configurations personnelles (voir plus bas)
 common/                  Gabarit du livre et variables communes
-.vscode/                 Réglages VS Code par défaut et tâches
+.vscode/                 Réglages VS Code par défaut et lancement des scripts
 ```
 
 ## Première installation
@@ -105,19 +105,21 @@ Dans VS Code, épingler `main.typ` comme fichier principal (`Ctrl+Shift+P` → �
 
 ## Exporter les figures
 
-Pour réutiliser les figures ailleurs (diapositives, examens, etc.), `scripts/export-figures.py` compile chaque fichier `chapters/<chapitre>/media/<figure>.typ` séparément, sur une page ajustée au dessin, dans `figures/<chapitre>/` (dossier ignoré par Git).
-Les photos des dossiers `media/` y sont copiées telles quelles.
+Pour réutiliser les figures ailleurs (diapositives, examens, etc.), `scripts/main-export-figures.py` exporte chaque figure du document dans `figures/<chapitre>/<type>-<numéro>-<étiquette>.<format>` (dossier ignoré par Git), par exemple `figures/frottements/figure-03-coulomb-friction.png`.
+Les figures sont tirées du document compilé, telles qu'elles apparaissent dans le texte (contenu, paramètres, largeur) : chacune est remise sur une page ajustée à sa taille (voir `common/figure-export.typ`).
+Les fichiers de `media/` qui ne sont pas des figures (données partagées, morceaux d'une figure) ne sont donc pas exportés.
+Le document est compilé deux fois (une compilation rapide, sans le rendu des mannequins, pour lister les figures, puis la compilation complète pour les exporter) : l'export prend environ une minute et demie.
 
 ```bash
-# Toutes les figures, en PNG (300 ppp, fond blanc)
-python scripts/export-figures.py
+# Toutes les figures et tous les tableaux, en PNG (300 ppp, fond blanc)
+python scripts/main-export-figures.py
 
 # En vectoriel, pour un seul chapitre, avec fond transparent
-python scripts/export-figures.py --format svg --chapter frottements --transparent
+python scripts/main-export-figures.py --format svg --chapter frottements --transparent
 ```
 
-`python scripts/export-figures.py --help` liste les autres options (`--format pdf`, `--ppi`, `--config`, `--output`, etc.).
-Les figures sont compilées hors du gabarit du livre : leur rendu peut différer légèrement de celui du PDF.
+`python scripts/main-export-figures.py --help` liste les autres options (`--format pdf`, `--kind video`, `--ppi`, `--config`, `--output`, etc.).
+Seul le corps des figures est exporté, sans la légende.
 
 ## Ajouter un chapitre
 
@@ -147,11 +149,11 @@ Deux actions GitHub sont définies dans `.github/workflows/` (en anglais) :
 
 - **Link check** (`link-check.yml`) : à chaque PR et à chaque _push_ sur `main` qui modifie les sources, ainsi que tous les lundis (un lien peut mourir sans que le dépôt change).
   Les adresses web sont extraites du document compilé pour chaque configuration versionnée (`typst eval`), puis vérifiées.
-  Les pages et documents sont testés par [lychee](https://github.com/lycheeverse/lychee); les vidéos YouTube, qui répondent « OK » même supprimées, sont testées à part (`.github/scripts/check-youtube.py`).
+  Les pages et documents sont testés par [lychee](https://github.com/lycheeverse/lychee); les vidéos YouTube, qui répondent « OK » même supprimées, sont testées à part (`scripts/misc/youtube.py`).
   Les liens brisés sont listés dans le résumé de l'action.
   Lors de la vérification hebdomadaire, ils sont aussi signalés dans une _issue_ « Broken links » (créée, ou complétée par un commentaire si elle est déjà ouverte), ce qui avertit toutes les personnes qui suivent le dépôt; l'_issue_ est fermée automatiquement dès que tous les liens fonctionnent de nouveau.
-  Pour faire la même vérification localement : dans VS Code, `Ctrl+Shift+P` → « Tasks: Run Task » → « Check links », ou en ligne de commande `.github/scripts/check-links.sh [configs/<nom>.toml | --vscode]` (`--vscode` : seulement la configuration de l'aperçu, lue dans `.vscode/settings.json`).
-  [lychee](https://lychee.cli.rs) est utilisé s'il est installé; sinon, une vérification simplifiée avec `curl` est faite.
+  Pour faire la même vérification localement : dans VS Code, vue « Run and Debug » (`Ctrl+Shift+D`) → « Check links », puis `F5`, ou en ligne de commande `python scripts/main-check-links.py [configs/<nom>.toml | --vscode]` (`--vscode` : seulement la configuration de l'aperçu, lue dans `.vscode/settings.json`).
+  [lychee](https://lychee.cli.rs) est utilisé s'il est installé; sinon, une vérification simplifiée est faite en Python (sans dépendance), avec les mêmes réglages (`.github/lychee.toml`).
 - **Compilation** (`compilation.yml`) : un PDF est compilé, en parallèle, pour chaque `configs/<nom>.toml` (sauf `default.toml` et `*.local.toml`).
   À chaque PR et à chaque _push_ sur `main`, elle sert de test de compilation : les PDF se téléchargent dans la section **Artifacts** au bas de la page de l'exécution (un par configuration).
   À la publication d'une version (« Release »), les PDF sont aussi ajoutés à la version sous le nom `notes-de-cours-<nom>.pdf`.
