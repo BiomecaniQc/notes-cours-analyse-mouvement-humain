@@ -1,6 +1,6 @@
 # Checks that every web address in the document (pages, PDFs, videos) still
 # responds. Links are extracted from the compiled document for each tracked
-# configuration (see .github/scripts/extract-links.sh), so commented-out links
+# configuration (see scripts/misc/links.py), so commented-out links
 # are ignored and links built by functions or configurations are included.
 name: Link check
 
@@ -10,7 +10,8 @@ on:
       - "**.typ"
       - "configs/**"
       - ".github/lychee.toml"
-      - ".github/scripts/**"
+      - "scripts/main-check-links.py"
+      - "scripts/misc/**"
       - ".github/workflows/link-check.yml"
   push:
     branches: [main]
@@ -42,7 +43,7 @@ jobs:
 
       - name: Extract links from the document
         run: |
-          .github/scripts/extract-links.sh > links.txt
+          python3 scripts/main-check-links.py --only extract > links.txt
           echo "$(wc -l < links.txt) unique addresses found"
 
       - name: Check web pages
@@ -60,7 +61,7 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           YOUTUBE_REPORT: youtube-report.md
-        run: python3 .github/scripts/check-youtube.py links.txt
+        run: python3 scripts/main-check-links.py --links links.txt --only youtube
 
       # Weekly run only: GitHub notifies only the last editor of the cron line
       # about failed scheduled runs, so the result is reported in an issue that

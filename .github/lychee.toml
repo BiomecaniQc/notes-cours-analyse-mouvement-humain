@@ -1,5 +1,5 @@
 # lychee settings, shared by the GitHub action and by
-# .github/scripts/check-links.sh (local check).
+# scripts/main-check-links.py (local check).
 
 no_progress = true
 max_concurrency = 8
@@ -11,5 +11,5 @@ timeout = 30
 accept = ["200..=299", "429"]
 
 # YouTube always answers "200", even for a deleted video: its links are
-# checked by .github/scripts/check-youtube.py.
+# checked by scripts/misc/youtube.py.
 exclude = ['youtube\.com', 'youtu\.be']
