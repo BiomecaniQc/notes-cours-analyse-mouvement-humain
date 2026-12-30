@@ -367,7 +367,7 @@ Le moment d'inertie selon l'axe longitudinal est le plus faible; le simple fait 
 Enfin, le plus grand moment d'inertie est celui selon l'axe antéropostérieur.
 En effet, les masses sont plus éloignées de cet axe que de l'axe transversal.
 Prenons par exemple les épaules; la distance entre l'axe de rotation et l'épaule est plus grande de face que de profil.
-L'Homme est en général plus large qu'épais!
+L'humain est en général plus large qu'épais!
 
 
 #figure(
