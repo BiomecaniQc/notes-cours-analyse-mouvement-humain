@@ -66,7 +66,7 @@
   node((2.8, y1), "animale")[animale]
   leaf((7.4, y1), "vegetale")[végétale]
   leaf((0.4, y2), "autre")[autre]
-  node((4.0, y2), "homme")[homme]
+  node((4.0, y2), "humain")[humain]
   node((8.4, y3), "sport")[sport]
   node((5.6, y4), "blessures")[blessures]
   node((8.4, y4), "performance")[performance]
@@ -76,7 +76,11 @@
 
   branch((5.2, y0 - 0.32), ((2.8, y1 + 0.32), (7.4, y1 + 0.3)), (y0 + y1) / 2)
   branch((2.8, y1 - 0.32), ((0.4, y2 + 0.3), (4.0, y2 + 0.32)), (y1 + y2) / 2)
-  branch((4.0, y2 - 0.32), ((0.9, (y2 + y3) / 2), (8.4, y3 + 0.32)), (y2 + y3) / 2)
+  branch(
+    (4.0, y2 - 0.32),
+    ((0.9, (y2 + y3) / 2), (8.4, y3 + 0.32)),
+    (y2 + y3) / 2,
+  )
   branch(
     (8.4, y3 - 0.32),
     ((5.6, y4 + 0.32), (8.4, y4 + 0.32), (11.2, y4 + 0.32)),
